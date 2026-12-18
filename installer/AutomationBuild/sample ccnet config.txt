@@ -1,0 +1,44 @@
+<cruisecontrol xmlns:cb="urn:ccnet.config.builder">
+	<!-- This is your CruiseControl.NET Server Configuration file. Add your projects below! -->
+	<!--
+		<project name="MyFirstProject" />
+	-->
+  <!--RWEB -->
+  <project name="RWEB">
+    <workingDirectory>F:\AutomationBuild\LOG\working directory</workingDirectory>
+    <artifactDirectory>F:\AutomationBuild\LOG\CC_LOG</artifactDirectory>
+
+    <modificationDelaySeconds>2</modificationDelaySeconds>
+
+    <maxSourceControlRetries>5</maxSourceControlRetries>
+
+    <triggers>
+      <intervalTrigger name="continuous1" seconds="600"/>
+    </triggers>
+
+    <sourcecontrol type="multi">
+
+      <sourceControls>
+        <svn>
+          <trunkUrl>https://rwebdev/svn/RWEB/RWeb/trunk/source/RWEB</trunkUrl>
+          <workingDirectory>E:\RWeb Project\AgileRWeb5Code\Updates_11_02_14\RWEB</workingDirectory>
+          <timeout>1000000</timeout>
+          <autoGetSource>False</autoGetSource>
+        </svn>
+      </sourceControls>
+
+    </sourcecontrol>
+
+    <startupMode>UseInitialState</startupMode>
+
+    <prebuild>
+      <exec>
+        <executable>AutomationBuild.bat</executable>
+        <baseDirectory>F:\AutomationBuild\</baseDirectory>
+        <buildTimeoutSeconds>3600</buildTimeoutSeconds>
+        <successExitCodes>0,1,3,5</successExitCodes>
+      </exec>
+    </prebuild>
+
+  </project>
+</cruisecontrol>

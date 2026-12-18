@@ -1,0 +1,92 @@
+; ------------------------------------------------------------------------------
+; Dependency file for setup wizards.
+
+
+[Version]
+Version=8.5.0.217
+
+; ------------------------------------------------------------------------------
+; Dependencies for CRAXDRT.DLL
+
+
+[CRAXDRT.DLL]
+Dest=$(WinSysPath)
+Register=$(DLLSelfRegister)
+Version=8.5.0.217
+Uses1=IMPLODE.DLL
+Uses2=CRPAIG80.DLL
+Uses3=MSVCRT.DLL
+Uses4=MFC42.DLL
+Uses5=MSVCP60.DLL
+Uses6=\program files\seagate software\shared\SSCSDK80.DLL
+Uses7=\program files\seagate software\shared\PG32CONV.DLL
+
+; Database dlls
+Uses8=P2SMON.DLL
+
+; Export dlls
+Uses?=..\crystal\crxf_RTF.DLL
+Uses?=..\crystal\crxf_PDF.DLL
+
+; Additional
+;Uses?=CRXLAT32.DLL
+
+[IMPLODE.DLL]
+Dest=$(WinSysPath)
+Uses1=
+
+[CRPAIG80.DLL]
+Dest=$(WinSysPath)
+Uses1=
+
+[MSVCRT.DLL]
+Dest=$(WinSysPath)
+Uses1=
+
+[MFC42.DLL]
+Dest=$(WinSysPath)
+Uses1=
+
+[MSVCP60.DLL]
+Dest=$(WinSysPath)
+Uses1=
+
+[SSCSDK80.DLL]
+Dest=$(WinSysPath)
+Uses1=
+
+[PG32CONV.DLL]
+Dest=$(WinSysPath)
+Uses1=
+
+; Database dlls
+
+[P2SMON.DLL]
+Dest=$(WinSysPath)
+Uses1=
+
+; Export dlls
+
+[CRXF_RTF.DLL]
+Dest=$(WinSysPath)
+Uses1=crtslv.dll
+Uses2=exportmodeller.dll
+
+[CRXF_PDF.DLL]
+Dest=$(WinSysPath)
+Uses1=crtslv.dll
+Uses2=exportmodeller.dll
+
+[CRTSLV.DLL]
+Dest=$(WinSysPath)
+Uses1=
+
+[EXPORTMODELLER.DLL]
+Dest=$(WinSysPath)
+Uses1=
+
+; Additional
+
+[CRXLAT32.DLL]
+Dest=$(WinSysPath)
+Uses1=

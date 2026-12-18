@@ -1,0 +1,23 @@
+07-Sep-2004 10:46:51 Error: -2147217887 from frmDiscussion.UpdateDiscussionItem(): Multiple-step operation generated errors. Check each status value.
+07-Sep-2004 10:47:15 Error: -2147217887 from frmDiscussion.UpdateDiscussionItem(): Multiple-step operation generated errors. Check each status value.
+07-Sep-2004 10:48:00 Error: -2147217887 from frmDiscussion.UpdateDiscussionItem(): Multiple-step operation generated errors. Check each status value.
+24-Sep-2004 10:22:54 Error: -2147217887 from frmDiscussion.UpdateDiscussionItem(): Multiple-step operation generated errors. Check each status value.
+24-Sep-2004 10:23:06 Error: -2147217887 from frmDiscussion.UpdateDiscussionItem(): Multiple-step operation generated errors. Check each status value.
+24-Sep-2004 10:23:32 Error: -2147217887 from frmDiscussion.UpdateDiscussionItem(): Multiple-step operation generated errors. Check each status value.
+24-Sep-2004 11:46:06 Error: 383 from frmDiscussion.tbrDiscuss_ButtonClick(): Property is read-only
+24-Sep-2004 11:46:10 Error: 383 from frmDiscussion.tbrDiscuss_ButtonClick(): Property is read-only
+19-Sep-2005 14:03:54 Error: -2147217871 from frmDiscussion.UpdateDiscussionItem(): Timeout expired
+19-Sep-2005 14:56:18 Error: 94 from frmDiscussion.GetDiscussionItem(): Invalid use of Null
+19-Sep-2005 14:56:33 Error: 94 from frmDiscussion.GetDiscussionItem(): Invalid use of Null
+19-Sep-2005 15:24:11 Error: 94 from frmDiscussion.GetDiscussionItem(): Invalid use of Null
+19-Sep-2005 16:15:06 Error: 94 from frmDiscussion.GetDiscussionItem(): Invalid use of Null
+19-Sep-2005 16:15:52 Error: 94 from frmDiscussion.GetDiscussionItem(): Invalid use of Null
+19-Sep-2005 16:21:40 Error: 75 from frmDiscussion.tbrDiscuss_ButtonClick(): Path/File access error
+19-Sep-2005 16:21:53 Error: 75 from frmDiscussion.tbrDiscuss_ButtonClick(): Path/File access error
+19-Sep-2005 16:22:11 Error: 75 from frmDiscussion.tbrDiscuss_ButtonClick(): Path/File access error
+19-Sep-2005 16:22:28 Error: 75 from frmDiscussion.tbrDiscuss_ButtonClick(): Path/File access error
+19-Sep-2005 16:22:50 Error: 75 from frmDiscussion.tbrDiscuss_ButtonClick(): Path/File access error
+19-Sep-2005 16:24:08 Error: 75 from frmDiscussion.tbrDiscuss_ButtonClick(): Path/File access error
+20-Sep-2005 10:38:47 Error: 13 from frmDiscussion.UpdateDiscussionItem(): Type mismatch
+20-Sep-2005 11:03:35 Error: 380 from frmDiscussion.UpdateDiscussionItem(): Invalid property value
+20-Sep-2005 11:34:49 Error: 5 from frmDiscussion.UpdateDiscussionItem(): Invalid procedure call or argument

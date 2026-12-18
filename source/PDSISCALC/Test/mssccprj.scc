@@ -1,0 +1,13 @@
+SCC = This is a Source Code Control file
+
+[Import.vbp]
+SCC_Aux_Path = "\\192.168.16.1\development\VSS"
+SCC_Project_Name = "$/Utilities/PDSISCALC/Test", YOJAAAAA
+
+[Survey_Test.vbp]
+SCC_Aux_Path = "\\192.168.16.1\development\VSS"
+SCC_Project_Name = "$/Utilities/PDSISCALC/Test", YOJAAAAA
+
+[Test.vbp]
+SCC_Aux_Path = "\\192.168.16.1\development\VSS"
+SCC_Project_Name = "$/Utilities/PDSISCALC/Test", YOJAAAAA

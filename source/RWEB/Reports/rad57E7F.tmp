@@ -1,0 +1,260 @@
+Name: {@Longitude}, Text: If {Well_Table.Long_Deg} >= 0 Then
+    ToText(Abs({Well_Table.Long_Deg}),0) + "° " + ToText({Well_Table.Long_Min},0) + "' " + ToText({Well_Table.Long_Sec},3) + '"' + " E"
+Else
+    ToText(Abs({Well_Table.Long_Deg}),0) + "° " + ToText({Well_Table.Long_Min},0) + "' " + ToText({Well_Table.Long_Sec},3) + '"' + " W"
+
+
+Name: {@Latitude}, Text: IF {Well_Table.Lat_Deg} >= 0 Then
+    ToText(Abs({Well_Table.Lat_Deg}),0) + "° " + ToText({Well_Table.Lat_Min},0) + "' " + ToText({Well_Table.Lat_Sec},3) + '"' + " N"
+Else
+    ToText(Abs({Well_Table.Lat_Deg}),0) + "° " + ToText({Well_Table.Lat_Min},0) + "' " + ToText({Well_Table.Lat_Sec},3) + '"' + " S"
+
+
+Name: {@DepthRefElev}, Text: ToText(UNITSuomGetUnit ("Well_Table","Rig_RT_above_Datum",{Well_Table.Rig_RT_above_Datum}),1) + " (" + UNITSuomlabel ("Well_Table","Rig_RT_above_Datum") + ")"
+
+Name: {@WaterDepth}, Text: ToText(UNITSuomGetUnit ("Well_Table","Water_Depth",{Well_Table.Water_Depth}),1) + " (" + UNITSuomlabel ("Well_Table","Water_Depth") + ")"
+
+Name: {@GLElevation}, Text: ToText(UNITSuomGetUnit ("Well_Table","GL_Elevation",{Well_Table.GL_Elevation}),1) + " (" + UNITSuomlabel ("Well_Table","GL_Elevation") + ")"
+
+Name: {@HoleSize}, Text: ToText(UNITSuomGetUnit ("BitRunData","BitSize",{BitRunData.BitSize}),1)
+Name: {@WellName}, Text: If {tblSideTrack.WellType} = "Main" Then
+{Well_Table.Well}
+Else
+{Well_Table.Well} + {tblSideTrack.WellType}
+
+Name: {@MWLabel}, Text: "(" + UNITSuomlabel ("MUD_DATA","MudWeight") + ")"
+
+Name: {@MudWeight}, Text: UNITSuomGetUnit ("MUD_DATA","MudWeight",{MUD_DATA.MudWeight})
+
+Name: {@FVLabel}, Text: "( " + UNITSuomlabel ("MUD_DATA","FViscosity") + ")"
+
+Name: {@FV}, Text: UNITSuomGetUnit ("MUD_DATA", "FViscosity", {MUD_DATA.FViscosity})
+
+Name: {@Chlorides}, Text: UNITSuomGetUnit ("MUD_DATA","Chlorides",{MUD_DATA.Chlorides})
+
+Name: {@Rmc}, Text: ToText(UNITSuomGetUnit ("MUD_DATA","Rmc",{MUD_DATA.Rmc}),3) + " @ " +
+ToText(UNITSuomGetUnit ("MUD_DATA","Rmc_Temp",{MUD_DATA.Rmc_Temp}),2) + " " + UNITSuomlabel ("MUD_DATA","Rmc_Temp")
+
+Name: {@Rm}, Text: ToText(UNITSuomGetUnit ("MUD_DATA","Rm",{MUD_DATA.Rm}),3) + " @ " +
+ToText(UNITSuomGetUnit ("MUD_DATA","Rm_Temp",{MUD_DATA.Rm_Temp}),2) + " " + UNITSuomlabel ("MUD_DATA","Rm_Temp")
+
+Name: {@Rmf}, Text: ToText(UNITSuomGetUnit ("MUD_DATA","Rmf",{MUD_DATA.Rmf}),3) + " @ " +
+ToText(UNITSuomGetUnit ("MUD_DATA","Rmf_Temp",{MUD_DATA.Rmf_Temp}),2) + " " + UNITSuomlabel ("MUD_DATA","Rmf_Temp")
+
+Name: {@RmfLabel}, Text: "(" + UNITSuomlabel ("MUD_DATA","Rmf") + ")"
+
+Name: {@ViscLabel}, Text: "(" + UNITSuomlabel ("MUD_DATA","FViscosity") + ")"
+
+Name: {@ChloridesLabel}, Text: "(" + UNITSuomlabel ("MUD_DATA","Chlorides") + ")"
+
+Name: {@SolidsLabel}, Text: "(" + UNITSuomlabel ("MUD_DATA","Corr_Solids_pc") + ")"
+
+Name: {@KCLLabel}, Text: "(" + UNITSuomlabel ("MUD_DATA","KCL_pc") + ")"
+
+Name: {@Corr_Solids}, Text: UNITSuomGetUnit ("MUD_DATA","Corr_Solids_pc",{MUD_DATA.Corr_Solids_pc})
+
+Name: {@KCL}, Text: UNITSuomGetUnit("MUD_DATA","KCL_pc", {MUD_DATA.KCL_pc}) 
+
+Name: {@HoleSizeLabel}, Text: " (" + UNITSuomlabel("BitRunData","BitSize") + ")"
+
+Name: {@IncLabel}, Text: "(" + UNITSuomlabel ("LWD_HOLE_DATA","InclStart") + ")"
+
+Name: {@AzLabel}, Text: "(" + UNITSuomlabel ("LWD_HOLE_DATA","AzStart") + ")"
+
+Name: {@PipTagLabel}, Text: "(" + UNITSuomlabel ("LWD_HEADER","LWDpipTag") + ")"
+
+Name: {@CsgLabel}, Text: "(" + UNITSuomlabel ("LWD_HEADER","LWDCsgShoe") + ")"
+
+Name: {@MaxBHTLabel}, Text: "(" + UNITSuomlabel ("LWD_HEADER","MaxCircBHT") + ")"
+
+Name: {@InclStart}, Text: UNITSuomGetUnit ("LWD_HOLE_DATA","InclStart",{LWD_HOLE_DATA.InclStart})
+
+Name: {@InclEnd}, Text: UNITSuomGetUnit ("LWD_HOLE_DATA","InclEnd",{LWD_HOLE_DATA.InclEnd} )
+
+Name: {@AzStart}, Text: UNITSuomGetUnit ("LWD_HOLE_DATA","AzStart",{LWD_HOLE_DATA.AzStart} )
+
+Name: {@AzEnd}, Text: UNITSuomGetUnit ("LWD_HOLE_DATA","AzEnd",{LWD_HOLE_DATA.AzEnd})
+
+Name: {@PipTagDepth}, Text: UNITSuomGetUnit ("LWD_HEADER","LWDpipTag",{LWD_HEADER.LWDpipTag} )
+
+Name: {@CsgDepth}, Text: UNITSuomGetUnit ("LWD_HEADER","LWDCsgShoe",{LWD_HEADER.LWDCsgShoe} )
+
+Name: {@MaxBHT}, Text: UNITSuomGetUnit ("LWD_HEADER","MaxCircBHT",{LWD_HEADER.MaxCircBHT} )
+
+Name: {@DrilledLabel}, Text: "(" + UNITSuomlabel ("BitRunData","DepthIn") + ")"
+
+Name: {@DepthInLabel}, Text: "(" + UNITSuomlabel ("BitRunData","DepthIn") + ")"
+
+Name: {@DepthIn}, Text: UNITSuomGetUnit ("BitRunData","DepthIn" ,{BitRunData.DepthIn} )
+
+Name: {@DepthOut}, Text: UNITSuomGetUnit ("BitRunData","DepthOut",{BitRunData.DepthOut} )
+
+Name: {@Drilled}, Text: {@DepthOut} - {@DepthIn}
+
+Name: {@ROPLabel}, Text: "(" + UNITSuomlabel ("BitRunData","Avg_ROP" ) + ")"
+
+Name: {@WOBLabel}, Text: "(" + UNITSuomlabel ("BitRunData","Avg_WOB" ) + ")"
+
+Name: {@TorqLabel}, Text: "(" + UNITSuomlabel ("BitRunData","Avg_Torq" ) + ")"
+
+Name: {@FRateLabel}, Text: "(" + UNITSuomlabel ("BitRunData","Avg_FlowRate") + ")"
+
+Name: {@SPPLabel}, Text: "(" + UNITSuomlabel ("BitRunData","Avg_SPP") + ")"
+
+Name: {@ROP}, Text: UNITSuomGetUnit ("BitRunData","Avg_ROP",{BitRunData.Avg_ROP} )
+
+Name: {@WOB}, Text: UNITSuomGetUnit ("BitRunData","Avg_WOB",{BitRunData.Avg_WOB} )
+
+Name: {@Torq}, Text: UNITSuomGetUnit ("BitRunData","Avg_Torq",{BitRunData.Avg_Torq} )
+
+Name: {@FRate}, Text: UNITSuomGetUnit ("BitRunData","Avg_FlowRate",{BitRunData.Avg_FlowRate} )
+
+Name: {@SPP}, Text: UNITSuomGetUnit ("BitRunData","Avg_SPP",{BitRunData.Avg_SPP} )
+
+Name: {@PulserPower}, Text: If {LWD_TELEMETRY.PulserPowerType} = False Then
+"Turbine"
+Else IF {LWD_TELEMETRY.PulserPowerType} = True Then
+"Battery"
+Else
+"N/A"
+
+Name: {@ToolPower}, Text: If {LWD_TELEMETRY.ToolPower} = False Then
+"Turbine"
+Else If {LWD_TELEMETRY.ToolPower} = True Then
+"Battery"
+Else
+""
+
+Name: {@PulserFreqLabel}, Text: "(" + UNITSuomlabel ("LWD_TELEMETRY","PulserFreq") + ")"
+
+Name: {@ToolBatteryAmpHrsInLabel}, Text: "(" + UNITSuomlabel ("LWD_TELEMETRY","ToolBatteryAh_In") + ")"
+
+Name: {@ToolBatteryAmpHrsIn}, Text: If {@ToolPower} = "Battery" Then
+    ToText(UNITSuomGetUnit ("LWD_TELEMETRY","ToolBatteryAh_In",{LWD_TELEMETRY.ToolBatteryAh_In}),1)
+Else
+    "N/A"
+
+Name: {@ToolBatteryAmpHrsOut}, Text: If {@ToolPower} = "Battery" Then
+    ToText(UNITSuomGetUnit ("LWD_TELEMETRY","ToolBatteryAh_Out",{LWD_TELEMETRY.ToolBatteryAh_Out}),1)
+Else
+    "N/A"
+Name: {@TimeDelayLabel}, Text: "(" + UNITSuomlabel ("LWD_TELEMETRY","StartTimeDelay") + ")"
+
+Name: {@TimeDelay}, Text: UNITSuomGetUnit ("LWD_TELEMETRY","StartTimeDelay",{LWD_TELEMETRY.StartTimeDelay})
+
+Name: {@MinFRLabel}, Text: "(" + UNITSuomlabel ("LWD_TELEMETRY","MinFlowRate") + ")"
+
+Name: {@MinFR}, Text: UNITSuomGetUnit ("LWD_TELEMETRY","MinFlowRate",{LWD_TELEMETRY.MinFlowRate})
+
+Name: {@ExpectedFRLabel}, Text: "(" + UNITSuomlabel ("LWD_TELEMETRY","ExpectedFlowRate") + ")"
+
+Name: {@ExpectedFR}, Text: UNITSuomGetUnit ("LWD_TELEMETRY","ExpectedFlowRate",{LWD_TELEMETRY.ExpectedFlowRate})
+
+Name: {@PressureDropLabel}, Text: "(" + UNITSuomlabel ("LWD_TELEMETRY","PressureDrop") + ")"
+
+Name: {@PressureDrop}, Text: UNITSuomGetUnit ("LWD_TELEMETRY","PressureDrop",{LWD_TELEMETRY.PressureDrop})
+
+Name: {@RestrictorSizeLabel}, Text: "(" + UNITSuomlabel ("LWD_TELEMETRY","ChokeSize") + ")"
+
+Name: {@RestrictorSize}, Text: UNITSuomGetUnit ("LWD_TELEMETRY","ChokeSize",{LWD_TELEMETRY.ChokeSize})
+
+Name: {@MaxExpectedROPLabel}, Text: "(" + UNITSuomlabel ("LWD_TELEMETRY","MaxExpectedROP") + ")"
+
+Name: {@MaxExpectedROP}, Text: UNITSuomGetUnit ("LWD_TELEMETRY","MaxExpectedROP",{LWD_TELEMETRY.MaxExpectedROP})
+
+Name: {@PulserFreq}, Text: UNITSuomGetUnit ("LWD_TELEMETRY","PulserFreq",{LWD_TELEMETRY.PulserFreq})
+
+Name: {@PulserAH_In}, Text: If {@PulserPower} = "Battery" Then
+    ToText(UNITSuomGetUnit ("LWD_TELEMETRY","PulserAh_In",{LWD_TELEMETRY.PulserAh_In}),2)
+Else
+"N/A"
+
+Name: {@PulserAH_In_Label}, Text: "(" + UNITSuomlabel ("LWD_TELEMETRY","PulserAh_In") + ")"
+
+Name: {@PulserAH_Out}, Text: UNITSuomGetUnit ("LWD_TELEMETRY","PulserAh_Out",{LWD_TELEMETRY.PulserAh_Out})
+
+Name: {@TotalTimeInHole}, Text: (DTDiffToSeconds({LWD_TIME_DATA.DateTimeIn},{LWD_TIME_DATA.DateTimeOut}))/3600
+
+Name: {@TotalDrillingTimeLabel}, Text: "(" + UNITSuomlabel ("LWD_TIME_DATA","TotDrillingTime") + ")"
+
+Name: {@DrillingTime}, Text: UNITSuomGetUnit ("LWD_TIME_DATA","TotDrillingTime",{LWD_TIME_DATA.TotDrillingTime})
+
+Name: {@TotalWipeTime}, Text: UNITSuomGetUnit ("LWD_TIME_DATA","TotWipingTime",{LWD_TIME_DATA.TotWipingTime})
+
+Name: {@TotalTripTime}, Text: UNITSuomGetUnit ("LWD_TIME_DATA","TotTrippingTime",{LWD_TIME_DATA.TotTrippingTime})
+
+Name: {@TotalPumpTime}, Text: UNITSuomGetUnit ("LWD_TIME_DATA","TotPumpTime",{LWD_TIME_DATA.TotPumpTime})
+
+Name: {@TotalDownTime}, Text: UNITSuomGetUnit ("LWD_TIME_DATA","TotDownTime",{LWD_TIME_DATA.TotDownTime})
+
+Name: {@TotalLostTime}, Text: UNITSuomGetUnit ("LWD_TIME_DATA","TotLostTime",{LWD_TIME_DATA.TotLostTime})
+
+Name: {@ElectricalStability}, Text: "(" + UNITSuomlabel ("MUD_DATA","ElectricalStability") + ")"
+
+Name: {@ElectricalStabilityValue}, Text: UNITSuomGetUnit ("MUD_DATA","ElectricalStability",{MUD_DATA.ElectricalStability})
+
+Name: {@WPSLabel}, Text: "(" + UNITSuomlabel ("MUD_DATA","WaterPhaseSal") + ")"
+
+Name: {@WPSValue}, Text: UNITSuomGetUnit ("MUD_DATA","WaterPhaseSal",{MUD_DATA.WaterPhaseSal})
+
+Name: {@CaCl2Label}, Text: "(" + UNITSuomlabel ("MUD_DATA","CaCl2") + ")"
+
+Name: {@CaCl2Value}, Text: UNITSuomGetUnit ("MUD_DATA","CaCl2",{MUD_DATA.CaCl2})
+
+Name: {@HotMWLabel}, Text: "(" + UNITSuomlabel ("MUD_DATA","HotMudWeight") + ")"
+
+Name: {@HotMWValue}, Text: UNITSuomGetUnit ("MUD_DATA","HotMudWeight",{MUD_DATA.HotMudWeight})
+
+Subreport:
+Name: {@Value}, Text: {LU_LWD_TOOL_SPECS.ParameterValue}
+
+Name: {@DistToBitLabel}, Text: "(" + UNITSuomlabel ("LWD_TOOLS","DistanceToBit") + ")"
+
+Name: {@DistanceToBit}, Text: UNITSuomGetUnit ("LWD_TOOLS","DistanceToBit",{LWD_TOOLS.DistanceToBit})
+
+Name: {@DataRateLabel}, Text: "(" + UNITSuomlabel ("LWD_TOOLS","DataRate") + ")"
+
+Name: {@DataRate}, Text: UNITSuomGetUnit ("LWD_TOOLS","DataRate",{LWD_TOOLS.DataRate})
+
+Name: {@DataDensityLabel}, Text: "(Points / " + UNITSuomlabel ("LWD_TOOLS","DataDensity") + ")"
+
+Name: {@DataDensity}, Text: UNITSuomGetUnit ("LWD_TOOLS","DataDensity",{LWD_TOOLS.DataDensity})
+
+
+Subreport:
+Name: {@StartDepthLabel}, Text: "(" + UNITSuomlabel ("LWD_DATA_ACQUISITION","Start_Interval") + ")"
+
+Name: {@EndDepthLabel}, Text: "(" + UNITSuomlabel ("LWD_DATA_ACQUISITION","End_Interval") + ")"
+
+Name: {@StartDepth}, Text: UNITSuomGetUnit ("LWD_DATA_ACQUISITION","Start_Interval",{LWD_DATA_ACQUISITION.Start_Interval} )
+
+Name: {@EndDepth}, Text: UNITSuomGetUnit ("LWD_DATA_ACQUISITION","End_Interval",{LWD_DATA_ACQUISITION.End_Interval} )
+
+Name: {@IntervalLabel}, Text: "(" + UNITSuomlabel ("LWD_DATA_ACQUISITION","Start_Interval") + ")"
+
+Name: {@Interval}, Text: {@EndDepth} - {@StartDepth}
+
+Name: {@LoggingMode}, Text: If {LWD_DATA_ACQUISITION.LoggingMode} = False Then
+"Drilling"
+Else If {LWD_DATA_ACQUISITION.LoggingMode} = True Then
+"Wiping"
+Else
+""
+
+Name: {@LoggingType}, Text: If {LWD_DATA_ACQUISITION.LoggingType} = False Then
+"RealTime"
+Else If {LWD_DATA_ACQUISITION.LoggingType} = True Then
+"Recorded"
+Else
+""
+
+Subreport:
+Name: {@DateFrom}, Text: Date({LWD_OPS.DateTimeStart})
+
+Name: {@TimeFrom}, Text: Time({LWD_OPS.DateTimeStart})
+
+Name: {@TimeTo}, Text: Time({LWD_OPS.DateTimeEnd})
+
+Name: {@ElapsedTime}, Text: DTDiffToSeconds({LWD_OPS.DateTimeStart},{LWD_OPS.DateTimeEnd})/3600
+
+

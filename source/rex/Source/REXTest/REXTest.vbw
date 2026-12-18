@@ -1,0 +1,10 @@
+frmMain = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+FileHelper = 0, 0, 0, 0, C
+frmDlgFolder = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+AppMain = 22, 22, 809, 464, Z
+Constants = 0, 0, 0, 0, C
+WinAPI32 = 0, 0, 0, 0, C
+TextBoxHelper = 0, 0, 0, 0, C
+WinProc = 0, 0, 0, 0, C
+Setting = 0, 0, 0, 0, C
+frmDlgDB = 0, 0, 0, 0, C, 0, 0, 0, 0, C

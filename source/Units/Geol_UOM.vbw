@@ -1,0 +1,13 @@
+Utilities = 110, 110, 856, 389, I
+modSettingsFile = 88, 88, 809, 530, Z
+HandyConversion = 88, 88, 835, 530, C
+ChangeUnits = 0, 0, 0, 0, C
+frmSetUnitsProgrammer = 44, 44, 746, 365, , 110, 110, 857, 552, C
+frmAddCategory = 0, 0, 0, 0, C, 132, 132, 879, 574, C
+frmAddUnit = 66, 66, 768, 387, , 154, 154, 901, 596, C
+frmIntegrity = 44, 44, 789, 396, C, 176, 176, 923, 618, C
+frmSetCategoryUnits = 0, 0, 0, 0, C, 198, 198, 945, 640, C
+frmTestConversion = 0, 0, 0, 0, C, 0, 0, 747, 442, C
+frmAddPosc = 0, 0, 0, 0, C, 22, 22, 769, 464, C
+uom = 66, 66, 809, 444, C
+uomsi = 88, 88, 809, 530, C

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Lithotypes>
+  <Lithotype FTIR="Sandstone" Long_Desc="Sandstone" Litho_Type_Id = "40" />
+  <Lithotype FTIR="Claystone" Long_Desc="Claystone" Litho_Type_Id = "40" />
+  <Lithotype FTIR="Limestone" Long_Desc="Limestone" Litho_Type_Id = "4" />
+  <Lithotype FTIR="Dolomite" Long_Desc="Dolomite" Litho_Type_Id = "4" />
+  <Lithotype FTIR="Anhydrite" Long_Desc="Anhydrite" Litho_Type_Id = "4" />
+  <Lithotype FTIR="Siltstone" Long_Desc="Siltstone" Litho_Type_Id = "40" />
+  <Lithotype FTIR="calcitic sandstone" Long_Desc="Calcarenite" Litho_Type_Id = "4" />
+  <Lithotype FTIR="calcitic siltstone" Long_Desc="Calcisiltite" Litho_Type_Id = "4" />
+  <Lithotype FTIR="calcitic claystone" Long_Desc="Calcilutite" Litho_Type_Id = "4" />
+  <Lithotype FTIR="calciticdolomitic sandstone" Long_Desc="Marl" Litho_Type_Id = "4" />
+  <Lithotype FTIR="calciticdolomitic siltstone" Long_Desc="Marl" Litho_Type_Id = "4" />
+  <Lithotype FTIR="calciticdolomitic claystone" Long_Desc="Marl" Litho_Type_Id = "4" />
+  <Lithotype FTIR="dolomitic sandstone" Long_Desc="Dolomitic Sandstone" Litho_Type_Id = "40" />
+  <Lithotype FTIR="dolomitic siltstone" Long_Desc= "Dolomitic Siltstone" Litho_Type_Id = "40"/>
+  <Lithotype FTIR="dolomitic claystone" Long_Desc="Dolomitic Claystone" Litho_Type_Id = "40" />  
+</Lithotypes>

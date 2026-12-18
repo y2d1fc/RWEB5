@@ -1,0 +1,88 @@
+Attribute VB_Name = "DBUpdateTo5_11_2"
+Private Const UPGRADE_SCRIPT_FILENAME As String = "RWeb_5_11_1_to_5_11_2.sql"
+
+
+Public Sub UpgradeDatabase(ByRef Server As SQLDMO.SQLServer2, ByRef Database As SQLDMO.Database2)
+
+    'Get database version
+    Dim ver As Version
+    ver = RWEBDBUtility.GetRWEBDatabaseVersion(Database)
+    
+    If ver.Major = 5 Then
+        If ver.Minor = 11 Then
+            If ver.Build = 2 Then
+                Err.Raise vbObjectError + 100, "UpgradeDatabase", "Database doesn't need an upgrade."
+            End If
+        End If
+    End If
+    
+    'This update only create new entry in LU_Reports for security report
+    UpdateDatabaseContents Server, Database
+    
+    modMain.AddToStatus ("-- Upgraded to version 5.11.2 successfully --")
+End Sub
+
+Private Sub UpdateDatabaseContents(ByRef Server As SQLDMO.SQLServer2, ByRef Database As SQLDMO.Database2)
+  Dim fso As New FileSystemObject
+  Dim ts As TextStream
+  Dim SQLUpgradeScript As String
+  Dim SQLTransactedQuery() As String
+  Dim splitter As String
+  Dim i As Integer
+  
+  SQLUpgradeScript = ""
+  splitter = Trim(vbCrLf & "GO" & vbCrLf)
+  
+  If (Not fso.FileExists(App.Path & "\" & UPGRADE_SCRIPT_FILENAME)) Then
+    Err.Raise 551, , "Error: Unable to locate upgrade script file. Upgrade fails."
+  End If
+  
+  Set ts = fso.OpenTextFile(App.Path & "\" & UPGRADE_SCRIPT_FILENAME, ForReading, False)
+  
+  SQLUpgradeScript = ts.ReadAll
+  
+  ts.Close
+  Set ts = Nothing
+  Set fso = Nothing
+
+  If (SQLUpgradeScript <> "") Then
+    Dim adc As ADODB.Connection
+    Set adc = CreateADOConnection(Server, Database)
+        
+'    adc.BeginTrans
+'    On Error GoTo Upgrade_Fails
+'    adc.Execute SQLUpgradeScript
+'    adc.CommitTrans
+
+    SQLTransactedQuery = Split(SQLUpgradeScript, splitter, , vbTextCompare)
+
+    On Error GoTo Upgrade_Fails
+    For i = 0 To UBound(SQLTransactedQuery)
+        If InStr(SQLTransactedQuery(i), "BEGIN TRANSACTION") > 0 Or InStr(SQLTransactedQuery(i), "BEGIN TRAN") > 0 Then
+            adc.BeginTrans
+            adc.Execute Replace(SQLTransactedQuery(i), "GO", "")
+            adc.CommitTrans
+        Else
+            adc.Execute Replace(SQLTransactedQuery(i), "GO", "")
+        End If
+    Next
+      
+    adc.Close
+    Set adc = Nothing
+    On Error GoTo 0
+  End If
+
+  GoTo exit_sub
+
+Upgrade_Fails:
+  adc.RollbackTrans
+  adc.Close
+  Set adc = Nothing
+   
+  Err.Raise 550, , "Unable to upgrade database. There is a problem with the upgrade script." & vbCrLf & "Detail Error: " & Err.Number & ", " & Err.Description
+  
+  GoTo exit_sub
+  
+exit_sub:
+
+End Sub

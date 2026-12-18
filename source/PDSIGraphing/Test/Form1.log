@@ -1,0 +1,4 @@
+Line 15: Class TrueDBGrid60.TDBGrid of control grdTimeDepth was not a loaded control class.
+Line 24: Class TrueDBGrid60.TDBGrid of control grdHeader was not a loaded control class.
+Line 18: The property name OleObjectBlob in grdTimeDepth is invalid.
+Line 27: The property name OleObjectBlob in grdHeader is invalid.

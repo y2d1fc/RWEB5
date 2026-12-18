@@ -1,0 +1,14 @@
+modMain = 198, 198, 945, 640, 
+frmImportSelectFile = -95, 109, 712, 478, , 75, 75, 882, 444, C
+CMud = 0, 0, 0, 0, C
+CMuds = 0, 0, 0, 0, C
+CGases = 0, 0, 0, 0, C
+CGas = 0, 0, 1254, 502, 
+frmImportPreview = 50, 50, 924, 419, , 150, 150, 957, 468, C
+CSurveyPt = 110, 110, 812, 431, 
+frmImportAdditionalParams = 0, 0, 807, 369, , 125, 125, 932, 494, C
+frmImportDefinition = 25, 25, 899, 394, , 0, 0, 807, 369, C
+frmImportMatch = 150, 150, 957, 519, , 50, 50, 857, 419, C
+StdFunctions = 135, 79, 942, 448, 
+frmImportFinish = 75, 75, 949, 444, , 25, 25, 832, 394, C
+modSettingsFile = 22, 29, 811, 485, 

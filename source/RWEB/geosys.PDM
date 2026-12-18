@@ -1,0 +1,3104 @@
+[Root]
+Most Recent Package=Standard Setup Package 4
+
+
+[Package|Dep File 1|Root]
+SubWizProgID=PDWizard.DepPkgSubWiz
+BuildFolder=D:\Development\R-Web\Source
+
+[Package|Dep File 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Dep File 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Dep File 1|Files Found]
+Autotext.mdb=D:\Development\R-Web\Source\Autotext.mdb
+p2bbde.dll=D:\Development\R-Web\Binary\p2bbde.dll
+DGR.dot=D:\Development\R-Web\Data\DGR.dot
+PERT.HLP=D:\Development\R-Web\Binary\PERT.HLP
+pg32conv.dll=D:\Development\R-Web\Binary\pg32conv.dll
+u25store.dll=D:\Development\R-Web\Binary\u25store.dll
+u25total.dll=D:\Development\R-Web\Binary\u25total.dll
+u2lbar.dll=D:\Development\R-Web\Binary\u2lbar.dll
+
+[Package|Dep File 1|Files Released]
+SSCSDK80.DLL=
+Crystal=
+
+[Package|Dep File 1|Missing Dependency Information]
+
+[Package|Dep File 1|Out-of-Date Dependency Information]
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=
+C:\WINDOWS\SYSTEM\tdbgpp.dll=
+
+[Package|Dep File 1|Files Added]
+autotext.mdb=
+dgr.dot=
+pg32conv.dll=
+d:\development\r-web\binary\u2ldtdif.dll=
+d:\development\r-web\binary\ufldtdif.dll=
+
+[Package|Dep File 1|Files Removed]
+d:\development\r-web\source\dgr.dot=
+
+[Package|Dep File 1|Files In Project]
+C:\WINDOWS\SYSTEM\msvbvm60.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files\Seagate Software\Shared\Cdo32.dll=Yes
+C:\WINDOWS\SYSTEM\cpeaut32.dll=Yes
+C:\WINDOWS\SYSTEM\crpe32.dll=Yes
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=Yes
+C:\WINDOWS\SYSTEM\Crpaig80.dll=Yes
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=Yes
+C:\WINDOWS\SYSTEM\MFC42.DLL=Yes
+C:\WINDOWS\Crystal\Crxlat32.dll=Yes
+C:\WINDOWS\SYSTEM\P2bbnd.dll=Yes
+C:\WINDOWS\SYSTEM\p2bdao.dll=Yes
+C:\WINDOWS\Crystal\p2bxbse.dll=Yes
+C:\WINDOWS\SYSTEM\p2ctdao.dll=Yes
+C:\WINDOWS\SYSTEM\p2irdao.dll=Yes
+C:\WINDOWS\Crystal\p2sifmx.dll=Yes
+C:\WINDOWS\SYSTEM\P2smon.dll=Yes
+C:\WINDOWS\SYSTEM\p2sodbc.dll=Yes
+C:\WINDOWS\Crystal\p2sora7.dll=Yes
+C:\WINDOWS\Crystal\p2ssql.dll=Yes
+C:\WINDOWS\Crystal\p2ssyb10.dll=Yes
+C:\WINDOWS\Crystal\p2soledb.dll=Yes
+C:\WINDOWS\Crystal\u2ddisk.dll=Yes
+C:\WINDOWS\Crystal\u2dmapi.dll=Yes
+C:\WINDOWS\Crystal\u2dnotes.dll=Yes
+C:\WINDOWS\Crystal\u2dpost.dll=Yes
+C:\WINDOWS\Crystal\u2dvim.dll=Yes
+C:\WINDOWS\Crystal\u2dapp.dll=Yes
+C:\WINDOWS\Crystal\u2fcr.dll=Yes
+C:\WINDOWS\Crystal\u2fhtml.dll=Yes
+C:\WINDOWS\Crystal\u2fodbc.dll=Yes
+C:\WINDOWS\Crystal\u2frec.dll=Yes
+C:\WINDOWS\Crystal\u2frtf.dll=Yes
+C:\WINDOWS\Crystal\u2fsepv.dll=Yes
+C:\WINDOWS\Crystal\u2ftext.dll=Yes
+C:\WINDOWS\Crystal\u2fwks.dll=Yes
+C:\WINDOWS\Crystal\u2fwordw.dll=Yes
+C:\WINDOWS\Crystal\u2fxls.dll=Yes
+C:\WINDOWS\Crystal\u25dts.dll=Yes
+C:\WINDOWS\Crystal\u2l2000.dll=Yes
+C:\WINDOWS\Crystal\u2lcom.dll=Yes
+C:\WINDOWS\Crystal\u2ldts.dll=Yes
+C:\WINDOWS\Crystal\u2lsamp1.dll=Yes
+C:\WINDOWS\Crystal\u252000.dll=Yes
+C:\Program Files\Accessories\WORDPAD.EXE=Yes
+C:\Program Files\Common Files\SYSTEM\ADO\msado25.tlb=Yes
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=Yes
+C:\Program Files\Common Files\designer\MSDERUN.DLL=Yes
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=Yes
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=Yes
+C:\WINDOWS\SYSTEM\xarray32.ocx=Yes
+C:\WINDOWS\SYSTEM\xarraydb.ocx=Yes
+C:\Program Files\Common Files\Microsoft Shared\DAO\dao360.dll=Yes
+C:\WINDOWS\SYSTEM\msjet40.dll=Yes
+C:\WINDOWS\SYSTEM\msjter40.dll=Yes
+C:\WINDOWS\SYSTEM\msjint40.dll=Yes
+C:\WINDOWS\SYSTEM\vbajet32.dll=Yes
+C:\WINDOWS\SYSTEM\expsrv.dll=Yes
+C:\WINDOWS\SYSTEM\mswstr10.dll=Yes
+C:\WINDOWS\SYSTEM\mswdat10.dll=Yes
+C:\WINDOWS\SYSTEM\msrd2x40.dll=Yes
+C:\WINDOWS\SYSTEM\msrd3x40.dll=Yes
+C:\WINDOWS\SYSTEM\msrepl40.dll=Yes
+C:\WINDOWS\SYSTEM\msjtes40.dll=Yes
+C:\WINDOWS\SYSTEM\VB5DB.DLL=Yes
+C:\Program Files\Common Files\SYSTEM\ADO\msjro.dll=Yes
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=Yes
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=Yes
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=Yes
+C:\WINDOWS\SYSTEM\PICCLP32.OCX=Yes
+C:\WINDOWS\SYSTEM\tdbg6.ocx=Yes
+C:\WINDOWS\SYSTEM\tdbgpp.dll=Yes
+C:\WINDOWS\SYSTEM\COMCT232.OCX=Yes
+C:\WINDOWS\SYSTEM\Crystl32.OCX=Yes
+C:\Program Files\Microsoft Office\Office\MSCAL.OCX=Yes
+C:\WINDOWS\SYSTEM\COMDLG32.OCX=Yes
+C:\WINDOWS\SYSTEM\RICHTX32.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\WINDOWS\SYSTEM\COMCTL32.OCX=Yes
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=Yes
+C:\WINDOWS\SYSTEM\COMCT332.OCX=Yes
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=Yes
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=Yes
+C:\WINDOWS\SYSTEM\MSADODC.OCX=Yes
+C:\WINDOWS\SYSTEM\FM20.DLL=Yes
+C:\WINDOWS\SYSTEM\MSFLXGRD.OCX=Yes
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=Yes
+D:\Development\R-Web\Source\PERT.exe=Yes
+D:\Development\R-Web\Binary\p2bbde.dll=Yes
+D:\Development\R-Web\Binary\u25store.dll=Yes
+D:\Development\R-Web\Binary\u25total.dll=Yes
+D:\Development\R-Web\Binary\u2lbar.dll=Yes
+D:\Development\R-Web\Binary\PERT.HLP=Yes
+D:\Development\R-Web\Source\Autotext.mdb=Yes
+D:\Development\R-Web\Binary\pg32conv.dll=Yes
+\program files\seagate software\shared\SSCSDK80.DLL=Yes
+D:\Development\R-Web\Data\DGR.dot=Yes
+D:\Development\R-Web\Binary\u2ldtdif.dll=Yes
+D:\Development\R-Web\Binary\Ufldtdif.dll=Yes
+C:\Program Files\Common Files\SYSTEM\ADO\msado15.dll=Yes
+
+[Package|Dep File 1|Configure Registry Files]
+Applicable=No
+
+[Package|Dep File 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Dep File 1|Install Locations]
+D:\Development\Source\PERT.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Seagate Software\Shared\Cdo32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\cpeaut32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\crpe32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Crpaig80.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MFC42.DLL=$(WinSysPath)
+C:\WINDOWS\Crystal\Crxlat32.dll=$(WinSysPath)
+D:\Development\Binary\p2bbde.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2bbnd.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2bdao.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\p2bxbse.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2ctdao.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2irdao.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\p2sifmx.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2smon.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2sodbc.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\p2sora7.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\p2ssql.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\p2ssyb10.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\p2soledb.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2ddisk.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2dmapi.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2dnotes.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2dpost.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2dvim.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2dapp.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fcr.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fhtml.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fodbc.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2frec.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2frtf.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fsepv.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2ftext.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fwks.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fwordw.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fxls.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u25dts.dll=$(WinSysPath)
+D:\Development\Binary\u25store.dll=$(AppPath)
+D:\Development\Binary\u25total.dll=$(AppPath)
+C:\WINDOWS\Crystal\u2l2000.dll=$(WinSysPath)
+D:\Development\Binary\u2lbar.dll=$(AppPath)
+C:\WINDOWS\Crystal\u2lcom.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2ldts.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2lsamp1.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u252000.dll=$(WinSysPath)
+C:\Program Files\Accessories\WORDPAD.EXE=$(AppPath)
+C:\Program Files\Common Files\SYSTEM\ADO\msado25.tlb=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=$(WinSysPath)
+C:\Program Files\Common Files\designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=$(WinSysPath)
+C:\WINDOWS\SYSTEM\xarray32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\xarraydb.ocx=$(WinSysPath)
+C:\Program Files\Common Files\Microsoft Shared\DAO\dao360.dll=$(MSDAOPath)
+C:\WINDOWS\SYSTEM\msjet40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjter40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjint40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\expsrv.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\mswstr10.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\mswdat10.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrd2x40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrd3x40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrepl40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjtes40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VB5DB.DLL=$(WinSysPath)
+C:\Program Files\Common Files\SYSTEM\ADO\msjro.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\PICCLP32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\tdbg6.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\tdbgpp.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\COMCT232.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Crystl32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSCAL.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMDLG32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\COMCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCT332.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\FM20.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSFLXGRD.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=$(WinSysPath)
+D:\Development\Binary\PERT.HLP=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+D:\Development\Source\Autotext.mdb=$(AppPath)
+\program files\seagate software\shared\SSCSDK80.DLL=$(WinSysPath)
+D:\Development\Binary\DGR.dot=$(AppPath)
+D:\Development\Binary\pg32conv.dll=$(AppPath)
+D:\Development\R-Web\Source\PERT.exe=$(AppPath)
+D:\Development\R-Web\Binary\p2bbde.dll=$(WinSysPath)
+D:\Development\R-Web\Binary\u25store.dll=$(WinSysPath)
+D:\Development\R-Web\Binary\u25total.dll=$(WinSysPath)
+D:\Development\R-Web\Binary\u2lbar.dll=$(WinSysPath)
+D:\Development\R-Web\Binary\PERT.HLP=$(AppPath)
+D:\Development\R-Web\Source\Autotext.mdb=$(AppPath)
+D:\Development\R-Web\Binary\pg32conv.dll=$(WinSysPath)
+D:\Development\R-Web\Data\DGR.dot=$(AppPath)
+D:\Development\R-Web\Binary\u2ldtdif.dll=$(WinSysPath)
+D:\Development\R-Web\Binary\Ufldtdif.dll=$(WinSysPath)
+C:\Program Files\Common Files\SYSTEM\ADO\msado15.dll=$(CommonFilesSys)\ADO
+
+[Package|Dep File 1|Configure Shared Files]
+Applicable=Yes
+D:\Development\Source\PERT.exe=No
+D:\Development\Binary\u25store.dll=No
+D:\Development\Binary\u25total.dll=No
+D:\Development\Binary\u2lbar.dll=No
+C:\Program Files\Accessories\WORDPAD.EXE=No
+D:\Development\Binary\PERT.HLP=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+D:\Development\Source\Autotext.mdb=No
+D:\Development\Binary\DGR.dot=No
+D:\Development\Binary\pg32conv.dll=No
+D:\Development\R-Web\Source\PERT.exe=No
+D:\Development\R-Web\Binary\PERT.HLP=No
+D:\Development\R-Web\Source\Autotext.mdb=No
+D:\Development\R-Web\Data\DGR.dot=No
+
+[Package|Dep File 1|Distribution]
+Type=multi
+Size=1.44 MB
+Title=PERT 4.0
+
+[Package|Dep File 1|IconGroups]
+Group0=PERT 4.0
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Dep File 1|PERT 4.0]
+Icon1=PERT.exe
+Title1=PERT 4.0
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Dep File 1|DepFile]
+DepCabFile=PERT.CAB
+DepCabRun=PERT.INF
+
+[Package|Dep File 1|Package]
+PackageFolder=D:\Development\R-Web\Source
+ProjectFolder=D:\Development\R-Web\Source
+ServerSideCab=
+File1=D:\Development\R-Web\Source\PERT.DEP
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Standard Setup Package Pert 4.0|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=D:\Development\R-Web\Package
+
+[Package|Standard Setup Package Pert 4.0|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package Pert 4.0|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package Pert 4.0|Files Found]
+Autotext.mdb=D:\Development\R-Web\Source\Autotext.mdb
+p2bbde.dll=D:\Development\R-Web\Binary\p2bbde.dll
+DGR.dot=D:\Development\R-Web\Data\DGR.dot
+PERT.HLP=D:\Development\R-Web\Binary\PERT.HLP
+pg32conv.dll=D:\Development\R-Web\Binary\pg32conv.dll
+u25store.dll=D:\Development\R-Web\Binary\u25store.dll
+u25total.dll=D:\Development\R-Web\Binary\u25total.dll
+u2lbar.dll=D:\Development\R-Web\Binary\u2lbar.dll
+
+[Package|Standard Setup Package Pert 4.0|Files Released]
+SSCSDK80.DLL=
+Crystal=
+
+[Package|Standard Setup Package Pert 4.0|Missing Dependency Information]
+C:\WINDOWS\SYSTEM\msdart.dll=
+
+[Package|Standard Setup Package Pert 4.0|Out-of-Date Dependency Information]
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=
+C:\WINDOWS\SYSTEM\tdbgpp.dll=
+
+[Package|Standard Setup Package Pert 4.0|Files Added]
+autotext.mdb=
+dgr.dot=
+pg32conv.dll=
+d:\development\r-web\binary\u2ldtdif.dll=
+d:\development\r-web\binary\ufldtdif.dll=
+c:\windows\system\msdart.dll=
+
+[Package|Standard Setup Package Pert 4.0|Files Removed]
+d:\development\r-web\source\dgr.dot=
+
+[Package|Standard Setup Package Pert 4.0|Files In Project]
+C:\WINDOWS\SYSTEM\msvbvm60.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\SYSTEM\cpeaut32.dll=Yes
+C:\WINDOWS\SYSTEM\crpe32.dll=Yes
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=Yes
+C:\WINDOWS\SYSTEM\Crpaig80.dll=Yes
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=Yes
+C:\WINDOWS\SYSTEM\MFC42.DLL=Yes
+C:\WINDOWS\Crystal\Crxlat32.dll=Yes
+C:\WINDOWS\SYSTEM\P2bbnd.dll=Yes
+C:\WINDOWS\SYSTEM\p2bdao.dll=Yes
+C:\WINDOWS\Crystal\p2bxbse.dll=Yes
+C:\WINDOWS\SYSTEM\p2ctdao.dll=Yes
+C:\WINDOWS\SYSTEM\p2irdao.dll=Yes
+C:\WINDOWS\Crystal\p2sifmx.dll=Yes
+C:\WINDOWS\SYSTEM\P2smon.dll=Yes
+C:\WINDOWS\SYSTEM\p2sodbc.dll=Yes
+C:\WINDOWS\Crystal\p2sora7.dll=Yes
+C:\WINDOWS\Crystal\p2ssql.dll=Yes
+C:\WINDOWS\Crystal\p2ssyb10.dll=Yes
+C:\WINDOWS\Crystal\p2soledb.dll=Yes
+C:\WINDOWS\Crystal\u2ddisk.dll=Yes
+C:\WINDOWS\Crystal\u2dmapi.dll=Yes
+C:\WINDOWS\Crystal\u2dnotes.dll=Yes
+C:\WINDOWS\Crystal\u2dpost.dll=Yes
+C:\WINDOWS\Crystal\u2dvim.dll=Yes
+C:\WINDOWS\Crystal\u2dapp.dll=Yes
+C:\WINDOWS\Crystal\u2fcr.dll=Yes
+C:\WINDOWS\Crystal\u2fhtml.dll=Yes
+C:\WINDOWS\Crystal\u2fodbc.dll=Yes
+C:\WINDOWS\Crystal\u2frec.dll=Yes
+C:\WINDOWS\Crystal\u2frtf.dll=Yes
+C:\WINDOWS\Crystal\u2fsepv.dll=Yes
+C:\WINDOWS\Crystal\u2ftext.dll=Yes
+C:\WINDOWS\Crystal\u2fwks.dll=Yes
+C:\WINDOWS\Crystal\u2fwordw.dll=Yes
+C:\WINDOWS\Crystal\u2fxls.dll=Yes
+C:\WINDOWS\Crystal\u25dts.dll=Yes
+C:\WINDOWS\Crystal\u2l2000.dll=Yes
+C:\WINDOWS\Crystal\u2lcom.dll=Yes
+C:\WINDOWS\Crystal\u2ldts.dll=Yes
+C:\WINDOWS\Crystal\u2lsamp1.dll=Yes
+C:\WINDOWS\Crystal\u252000.dll=Yes
+C:\Program Files\Accessories\WORDPAD.EXE=Yes
+C:\Program Files\Common Files\SYSTEM\ADO\msado25.tlb=Yes
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=Yes
+C:\Program Files\Common Files\designer\MSDERUN.DLL=Yes
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=Yes
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=Yes
+C:\WINDOWS\SYSTEM\xarray32.ocx=Yes
+C:\WINDOWS\SYSTEM\xarraydb.ocx=Yes
+C:\Program Files\Common Files\Microsoft Shared\DAO\dao360.dll=Yes
+C:\WINDOWS\SYSTEM\msjet40.dll=Yes
+C:\WINDOWS\SYSTEM\msjter40.dll=Yes
+C:\WINDOWS\SYSTEM\msjint40.dll=Yes
+C:\WINDOWS\SYSTEM\vbajet32.dll=Yes
+C:\WINDOWS\SYSTEM\expsrv.dll=Yes
+C:\WINDOWS\SYSTEM\mswstr10.dll=Yes
+C:\WINDOWS\SYSTEM\mswdat10.dll=Yes
+C:\WINDOWS\SYSTEM\msrd2x40.dll=Yes
+C:\WINDOWS\SYSTEM\msrd3x40.dll=Yes
+C:\WINDOWS\SYSTEM\msrepl40.dll=Yes
+C:\WINDOWS\SYSTEM\msjtes40.dll=Yes
+C:\WINDOWS\SYSTEM\VB5DB.DLL=Yes
+C:\Program Files\Common Files\SYSTEM\ADO\msjro.dll=Yes
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=Yes
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=Yes
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=Yes
+C:\WINDOWS\SYSTEM\PICCLP32.OCX=Yes
+C:\WINDOWS\SYSTEM\tdbg6.ocx=Yes
+C:\WINDOWS\SYSTEM\tdbgpp.dll=Yes
+C:\WINDOWS\SYSTEM\COMCT232.OCX=Yes
+C:\WINDOWS\SYSTEM\Crystl32.OCX=Yes
+C:\Program Files\Microsoft Office\Office\MSCAL.OCX=Yes
+C:\WINDOWS\SYSTEM\COMDLG32.OCX=Yes
+C:\WINDOWS\SYSTEM\RICHTX32.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\WINDOWS\SYSTEM\COMCTL32.OCX=Yes
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=Yes
+C:\WINDOWS\SYSTEM\COMCT332.OCX=Yes
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=Yes
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=Yes
+C:\WINDOWS\SYSTEM\MSADODC.OCX=Yes
+C:\WINDOWS\SYSTEM\FM20.DLL=Yes
+C:\WINDOWS\SYSTEM\MSFLXGRD.OCX=Yes
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+D:\Development\R-Web\Source\PERT.exe=Yes
+D:\Development\R-Web\Binary\p2bbde.dll=Yes
+D:\Development\R-Web\Binary\u25store.dll=Yes
+D:\Development\R-Web\Binary\u25total.dll=Yes
+D:\Development\R-Web\Binary\u2lbar.dll=Yes
+D:\Development\R-Web\Binary\PERT.HLP=Yes
+D:\Development\R-Web\Source\Autotext.mdb=Yes
+D:\Development\R-Web\Binary\pg32conv.dll=Yes
+\program files\seagate software\shared\SSCSDK80.DLL=Yes
+D:\Development\R-Web\Data\DGR.dot=Yes
+D:\Development\R-Web\Binary\u2ldtdif.dll=Yes
+D:\Development\R-Web\Binary\Ufldtdif.dll=Yes
+C:\WINDOWS\SYSTEM\msdart.dll=Yes
+
+[Package|Standard Setup Package Pert 4.0|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package Pert 4.0|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package Pert 4.0|Install Locations]
+D:\Development\Source\PERT.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Seagate Software\Shared\Cdo32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\cpeaut32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\crpe32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Crpaig80.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MFC42.DLL=$(WinSysPath)
+C:\WINDOWS\Crystal\Crxlat32.dll=$(WinSysPath)
+D:\Development\Binary\p2bbde.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2bbnd.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2bdao.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\p2bxbse.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2ctdao.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2irdao.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\p2sifmx.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2smon.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\p2sodbc.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\p2sora7.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\p2ssql.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\p2ssyb10.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\p2soledb.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2ddisk.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2dmapi.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2dnotes.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2dpost.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2dvim.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2dapp.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fcr.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fhtml.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fodbc.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2frec.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2frtf.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fsepv.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2ftext.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fwks.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fwordw.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2fxls.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u25dts.dll=$(WinSysPath)
+D:\Development\Binary\u25store.dll=$(AppPath)
+D:\Development\Binary\u25total.dll=$(AppPath)
+C:\WINDOWS\Crystal\u2l2000.dll=$(WinSysPath)
+D:\Development\Binary\u2lbar.dll=$(AppPath)
+C:\WINDOWS\Crystal\u2lcom.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2ldts.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u2lsamp1.dll=$(WinSysPath)
+C:\WINDOWS\Crystal\u252000.dll=$(WinSysPath)
+C:\Program Files\Accessories\WORDPAD.EXE=$(AppPath)
+C:\Program Files\Common Files\SYSTEM\ADO\msado25.tlb=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=$(WinSysPath)
+C:\Program Files\Common Files\designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=$(WinSysPath)
+C:\WINDOWS\SYSTEM\xarray32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\xarraydb.ocx=$(WinSysPath)
+C:\Program Files\Common Files\Microsoft Shared\DAO\dao360.dll=$(MSDAOPath)
+C:\WINDOWS\SYSTEM\msjet40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjter40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjint40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\expsrv.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\mswstr10.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\mswdat10.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrd2x40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrd3x40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrepl40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjtes40.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VB5DB.DLL=$(WinSysPath)
+C:\Program Files\Common Files\SYSTEM\ADO\msjro.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\PICCLP32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\tdbg6.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\tdbgpp.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\COMCT232.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Crystl32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSCAL.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMDLG32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\COMCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCT332.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\FM20.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSFLXGRD.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=$(WinSysPath)
+D:\Development\Binary\PERT.HLP=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+D:\Development\Source\Autotext.mdb=$(AppPath)
+\program files\seagate software\shared\SSCSDK80.DLL=$(WinSysPath)
+D:\Development\Binary\DGR.dot=$(AppPath)
+D:\Development\Binary\pg32conv.dll=$(AppPath)
+D:\Development\R-Web\Source\PERT.exe=$(AppPath)
+D:\Development\R-Web\Binary\p2bbde.dll=$(WinSysPath)
+D:\Development\R-Web\Binary\u25store.dll=$(WinSysPath)
+D:\Development\R-Web\Binary\u25total.dll=$(WinSysPath)
+D:\Development\R-Web\Binary\u2lbar.dll=$(WinSysPath)
+D:\Development\R-Web\Binary\PERT.HLP=$(AppPath)
+D:\Development\R-Web\Source\Autotext.mdb=$(AppPath)
+D:\Development\R-Web\Binary\pg32conv.dll=$(WinSysPath)
+D:\Development\R-Web\Data\DGR.dot=$(AppPath)
+D:\Development\R-Web\Binary\u2ldtdif.dll=$(WinSysPath)
+D:\Development\R-Web\Binary\Ufldtdif.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\msdart.dll=$(WinSysPath)
+
+[Package|Standard Setup Package Pert 4.0|Configure Shared Files]
+Applicable=Yes
+D:\Development\Source\PERT.exe=No
+D:\Development\Binary\u25store.dll=No
+D:\Development\Binary\u25total.dll=No
+D:\Development\Binary\u2lbar.dll=No
+C:\Program Files\Accessories\WORDPAD.EXE=No
+D:\Development\Binary\PERT.HLP=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+D:\Development\Source\Autotext.mdb=No
+D:\Development\Binary\DGR.dot=No
+D:\Development\Binary\pg32conv.dll=No
+D:\Development\R-Web\Source\PERT.exe=No
+D:\Development\R-Web\Binary\PERT.HLP=No
+D:\Development\R-Web\Source\Autotext.mdb=No
+D:\Development\R-Web\Data\DGR.dot=No
+
+[Package|Standard Setup Package Pert 4.0|Distribution]
+Type=multi
+Size=1.44 MB
+Title=PERT 4.0
+
+[Package|Standard Setup Package Pert 4.0|Package]
+PackageFolder=D:\Development\R-Web\Package
+ProjectFolder=D:\Development\R-Web\Source
+ServerSideCab=
+File1=D:\Development\R-Web\Package\setup.exe
+File2=D:\Development\R-Web\Package\Setup.Lst
+File3=D:\Development\R-Web\Package\PERT1.CAB
+File4=D:\Development\R-Web\Package\PERT2.CAB
+File5=D:\Development\R-Web\Package\PERT3.CAB
+File6=D:\Development\R-Web\Package\PERT4.CAB
+File7=D:\Development\R-Web\Package\PERT5.CAB
+File8=D:\Development\R-Web\Package\PERT6.CAB
+File9=D:\Development\R-Web\Package\PERT7.CAB
+File10=D:\Development\R-Web\Package\PERT8.CAB
+File11=D:\Development\R-Web\Package\PERT9.CAB
+File12=D:\Development\R-Web\Package\PERT10.CAB
+File13=D:\Development\R-Web\Package\PERT11.CAB
+File14=D:\Development\R-Web\Package\PERT12.CAB
+File15=D:\Development\R-Web\Package\PERT13.CAB
+File16=D:\Development\R-Web\Package\PERT14.CAB
+File17=D:\Development\R-Web\Package\PERT15.CAB
+File18=D:\Development\R-Web\Package\PERT16.CAB
+File19=D:\Development\R-Web\Package\PERT17.CAB
+File20=D:\Development\R-Web\Package\PERT18.CAB
+Handler1=PDWizard.FloppyDplySubWiz
+Handler2=PDWizard.FolderDplySubWiz
+Handler3=PDWizard.WebPostDplySubWiz
+
+[Package|Standard Setup Package Pert 4.0|IconGroups]
+Group0=PERT 4.0
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Standard Setup Package Pert 4.0|PERT 4.0]
+Icon1=PERT.exe
+Title1=PERT 4.0
+StartIn1=$(AppPath)
+Key1=Icon1
+
+
+[Package|Standard Setup Package 1|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\RWeb\Package
+
+[Package|Standard Setup Package 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package 1|Files Found]
+
+[Package|Standard Setup Package 1|Files Released]
+Pert.hlp=
+WORDPAD.EXE=
+u2LBAR.DLL=
+u25TOTAL.DLL=
+u25STORE.DLL=
+p2BBND.DLL=
+p2BBDE.DLL=
+Crystal=
+
+[Package|Standard Setup Package 1|Missing Dependency Information]
+C:\WINNT\system32\FM20.DLL=
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=
+C:\development\Utilities\Login\Geol_Security.dll=
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=
+C:\Program Files\Common Files\System\ado\msado25.tlb=
+
+[Package|Standard Setup Package 1|Out-of-Date Dependency Information]
+C:\WINNT\system32\Mscomctl.ocx=
+C:\WINNT\system32\tdbgpp.dll=
+
+[Package|Standard Setup Package 1|Files Added]
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=
+
+[Package|Standard Setup Package 1|Files Removed]
+
+[Package|Standard Setup Package 1|Files In Project]
+C:\development\R-Web SQL\SOURCE2\RWEB.exe=Yes
+C:\WINNT\system32\msvbvm60.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\crpe32.dll=Yes
+C:\WINNT\system32\Implode.dll=Yes
+C:\WINNT\system32\Crpaig80.dll=Yes
+C:\WINNT\system32\msvcrt.dll=Yes
+C:\WINNT\system32\mfc42.dll=Yes
+C:\WINNT\Crystal\Crxlat32.dll=Yes
+C:\WINNT\system32\p2bdao.dll=Yes
+C:\WINNT\Crystal\p2bxbse.dll=Yes
+C:\WINNT\system32\p2ctdao.dll=Yes
+C:\WINNT\system32\p2irdao.dll=Yes
+C:\WINNT\Crystal\p2sifmx.dll=Yes
+C:\WINNT\system32\P2smon.dll=Yes
+C:\WINNT\system32\p2sodbc.dll=Yes
+C:\WINNT\Crystal\p2sora7.dll=Yes
+C:\WINNT\Crystal\p2ssql.dll=Yes
+C:\WINNT\Crystal\p2ssyb10.dll=Yes
+C:\WINNT\Crystal\p2soledb.dll=Yes
+C:\WINNT\Crystal\u2ddisk.dll=Yes
+C:\WINNT\Crystal\u2dmapi.dll=Yes
+C:\WINNT\Crystal\u2dnotes.dll=Yes
+C:\WINNT\Crystal\u2dpost.dll=Yes
+C:\WINNT\Crystal\u2dvim.dll=Yes
+C:\WINNT\Crystal\u2dapp.dll=Yes
+C:\WINNT\Crystal\u2fcr.dll=Yes
+C:\WINNT\Crystal\u2fhtml.dll=Yes
+C:\WINNT\Crystal\u2fodbc.dll=Yes
+C:\WINNT\Crystal\u2frec.dll=Yes
+C:\WINNT\Crystal\u2frtf.dll=Yes
+C:\WINNT\Crystal\u2fsepv.dll=Yes
+C:\WINNT\Crystal\u2ftext.dll=Yes
+C:\WINNT\Crystal\u2fwks.dll=Yes
+C:\WINNT\Crystal\u2fwordw.dll=Yes
+C:\WINNT\Crystal\u2fxls.dll=Yes
+C:\WINNT\Crystal\u25dts.dll=Yes
+C:\WINNT\Crystal\u2l2000.dll=Yes
+C:\WINNT\Crystal\u2lcom.dll=Yes
+C:\WINNT\Crystal\u2ldts.dll=Yes
+C:\WINNT\Crystal\u2lsamp1.dll=Yes
+C:\WINNT\Crystal\u252000.dll=Yes
+\program files\seagate software\shared\SSCSDK80.DLL=Yes
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=Yes
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=Yes
+C:\WINNT\system32\xarraydb.ocx=Yes
+C:\development\Utilities\Login\Geol_Security.dll=Yes
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=Yes
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=Yes
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=Yes
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=Yes
+C:\WINNT\system32\TABCTL32.OCX=Yes
+C:\WINNT\system32\MSMASK32.OCX=Yes
+C:\WINNT\system32\PICCLP32.OCX=Yes
+C:\WINNT\system32\tdbg6.ocx=Yes
+C:\WINNT\system32\tdbgpp.dll=Yes
+C:\WINNT\system32\Crystl32.OCX=Yes
+C:\Program Files\Microsoft Office\Office\MSCAL.OCX=Yes
+C:\WINNT\system32\COMDLG32.OCX=Yes
+C:\WINNT\system32\RICHTX32.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\WINNT\system32\MSCOMCT2.OCX=Yes
+C:\WINNT\system32\COMCT332.OCX=Yes
+C:\WINNT\system32\FM20.DLL=Yes
+C:\WINNT\system32\Mscomctl.ocx=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\WINNT\system32\MSBIND.DLL=Yes
+C:\WINNT\system32\MSSTDFMT.DLL=Yes
+
+[Package|Standard Setup Package 1|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package 1|Install Locations]
+C:\development\R-Web SQL\SOURCE2\RWEB.exe=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\cpeaut32.dll=$(WinSysPath)
+C:\WINNT\system32\crpe32.dll=$(WinSysPath)
+C:\WINNT\system32\Implode.dll=$(AppPath)
+C:\WINNT\system32\Crpaig80.dll=$(WinSysPath)
+C:\WINNT\system32\msvcrt.dll=$(WinSysPath)
+C:\WINNT\system32\mfc42.dll=$(WinSysPath)
+C:\WINNT\Crystal\Crxlat32.dll=$(WinSysPath)
+C:\WINNT\system32\p2bdao.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2bxbse.dll=$(WinSysPath)
+C:\WINNT\system32\p2ctdao.dll=$(WinSysPath)
+C:\WINNT\system32\p2irdao.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2sifmx.dll=$(WinSysPath)
+C:\WINNT\system32\P2smon.dll=$(WinSysPath)
+C:\WINNT\system32\p2sodbc.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2sora7.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2ssql.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2ssyb10.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2soledb.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2ddisk.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dmapi.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dnotes.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dpost.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dvim.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dapp.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fcr.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fhtml.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fodbc.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2frec.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2frtf.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fsepv.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2ftext.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fwks.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fwordw.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fxls.dll=$(WinSysPath)
+C:\WINNT\Crystal\u25dts.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2l2000.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2lcom.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2ldts.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2lsamp1.dll=$(WinSysPath)
+C:\WINNT\Crystal\u252000.dll=$(WinSysPath)
+\program files\seagate software\shared\SSCSDK80.DLL=$(WinSysPath)
+C:\Program Files\Common Files\System\ado\msado25.tlb=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=$(WinSysPath)
+C:\WINNT\system32\xarraydb.ocx=$(WinSysPath)
+C:\development\Utilities\Login\Geol_Security.dll=$(WinSysPath)
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=$(WinSysPath)
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=$(CommonFilesSys)\Ole DB
+C:\WINNT\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINNT\system32\PICCLP32.OCX=$(WinSysPath)
+C:\WINNT\system32\tdbg6.ocx=$(WinSysPath)
+C:\WINNT\system32\tdbgpp.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\Crystl32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSCAL.OCX=$(WinSysPath)
+C:\WINNT\system32\COMDLG32.OCX=$(WinSysPath)
+C:\WINNT\system32\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINNT\system32\COMCT332.OCX=$(WinSysPath)
+C:\WINNT\system32\FM20.DLL=$(WinSysPath)
+C:\WINNT\system32\Mscomctl.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+
+[Package|Standard Setup Package 1|Configure Shared Files]
+Applicable=Yes
+C:\development\R-Web SQL\SOURCE2\RWEB.exe=No
+C:\WINNT\system32\Implode.dll=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+
+[Package|Standard Setup Package 1|Distribution]
+Type=single
+Size=
+Title=RWEB
+
+[Package|Standard Setup Package 1|Package]
+PackageFolder=C:\RWeb\Package
+ProjectFolder=C:\development\R-Web SQL\SOURCE2
+ServerSideCab=
+File1=C:\RWeb\Package\setup.exe
+File2=C:\RWeb\Package\Setup.Lst
+File3=C:\RWeb\Package\RWEB.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|Standard Setup Package 1|IconGroups]
+Group0=RWEB
+PrivateGroup0=0
+Parent0=$(Programs)
+
+[Package|Standard Setup Package 1|RWEB]
+Icon1=RWEB.exe
+Title1=RWEB
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|RWEB Setup Package|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\RWeb\Package
+
+[Package|RWEB Setup Package|Configure DAO ISAMs]
+Applicable=No
+
+[Package|RWEB Setup Package|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|RWEB Setup Package|Files Found]
+
+[Package|RWEB Setup Package|Files Released]
+Pert.hlp=
+WORDPAD.EXE=
+u2LBAR.DLL=
+u25TOTAL.DLL=
+u25STORE.DLL=
+p2BBND.DLL=
+p2BBDE.DLL=
+Crystal=
+
+[Package|RWEB Setup Package|Missing Dependency Information]
+C:\WINNT\system32\FM20.DLL=
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=
+C:\development\Utilities\Login\Geol_Security.dll=
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=
+C:\Program Files\Common Files\System\ado\msado25.tlb=
+C:\Program Files\Common Files\Microsoft Shared\Triedit\DTCRT.DLL=
+C:\Program Files\Seagate Software\Report Designer Component\craxddt.dll=
+
+[Package|RWEB Setup Package|Out-of-Date Dependency Information]
+C:\WINNT\system32\Mscomctl.ocx=
+C:\WINNT\system32\tdbgpp.dll=
+C:\WINNT\system32\MSCAL.OCX=
+
+[Package|RWEB Setup Package|Files Added]
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=
+c:\development\r-web sql\data\wlpressures.xls=
+c:\development\r-web sql\data\horner.xls=
+c:\development\r-web sql\data\lqc.rpt=
+c:\development\r-web sql\data\wlpressures.rpt=
+c:\development\r-web sql\data\cuttings.rpt=
+c:\development\r-web sql\data\dgr.rpt=
+c:\development\r-web sql\data\diary.rpt=
+c:\development\r-web sql\data\opsdiary.rpt=
+c:\development\r-web sql\data\swcdescp.rpt=
+c:\development\r-web sql\data\swcshots.rpt=
+c:\development\r-web sql\data\tops.rpt=
+c:\development\r-web sql\data\coredesc.rpt=
+c:\development\r-web sql\data\dgr.dot=
+
+[Package|RWEB Setup Package|Files Removed]
+c:\program files\common files\system\ole db\oledb32.dll=
+c:\winnt\system32\crystl32.ocx=
+
+[Package|RWEB Setup Package|Files In Project]
+C:\development\R-Web SQL\SOURCE2\RWEB.exe=Yes
+C:\WINNT\system32\msvbvm60.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINNT\system32\crpe32.dll=Yes
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=Yes
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=Yes
+C:\WINNT\system32\xarraydb.ocx=Yes
+C:\development\Utilities\Login\Geol_Security.dll=Yes
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=Yes
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=Yes
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=Yes
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=No
+C:\WINNT\system32\TABCTL32.OCX=Yes
+C:\WINNT\system32\MSMASK32.OCX=Yes
+C:\WINNT\system32\PICCLP32.OCX=Yes
+C:\WINNT\system32\tdbg6.ocx=Yes
+C:\WINNT\system32\tdbgpp.dll=Yes
+C:\WINNT\system32\Crystl32.OCX=No
+C:\WINNT\system32\COMDLG32.OCX=Yes
+C:\WINNT\system32\RICHTX32.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\WINNT\system32\MSCOMCT2.OCX=Yes
+C:\WINNT\system32\COMCT332.OCX=Yes
+C:\WINNT\system32\Mscomctl.ocx=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\WINNT\system32\MSBIND.DLL=Yes
+C:\WINNT\system32\MSSTDFMT.DLL=Yes
+C:\development\R-Web SQL\Data\WLPressures.xls=Yes
+C:\development\R-Web SQL\Data\Horner.xls=Yes
+C:\development\R-Web SQL\Data\lqc.rpt=Yes
+C:\development\R-Web SQL\Data\WLPressures.rpt=Yes
+C:\development\R-Web SQL\Data\cuttings.rpt=Yes
+C:\development\R-Web SQL\Data\DGR.rpt=Yes
+C:\development\R-Web SQL\Data\diary.rpt=Yes
+C:\development\R-Web SQL\Data\OpsDiary.rpt=Yes
+C:\development\R-Web SQL\Data\swcdescp.rpt=Yes
+C:\development\R-Web SQL\Data\SWCShots.rpt=Yes
+C:\development\R-Web SQL\Data\Tops.rpt=Yes
+C:\development\R-Web SQL\Data\CoreDesc.rpt=Yes
+C:\development\R-Web SQL\Data\DGR.dot=Yes
+C:\Program Files\Common Files\Microsoft Shared\Triedit\DTCRT.DLL=Yes
+C:\WINNT\system32\MSCAL.OCX=Yes
+
+[Package|RWEB Setup Package|Configure Registry Files]
+Applicable=No
+
+[Package|RWEB Setup Package|Configure Remote Servers]
+Applicable=No
+
+[Package|RWEB Setup Package|Install Locations]
+C:\development\R-Web SQL\SOURCE2\RWEB.exe=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\cpeaut32.dll=$(WinSysPath)
+C:\WINNT\system32\crpe32.dll=$(WinSysPath)
+C:\WINNT\system32\Implode.dll=$(AppPath)
+C:\WINNT\system32\Crpaig80.dll=$(WinSysPath)
+C:\WINNT\system32\msvcrt.dll=$(WinSysPath)
+C:\WINNT\system32\mfc42.dll=$(WinSysPath)
+C:\WINNT\Crystal\Crxlat32.dll=$(WinSysPath)
+C:\WINNT\system32\p2bdao.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2bxbse.dll=$(WinSysPath)
+C:\WINNT\system32\p2ctdao.dll=$(WinSysPath)
+C:\WINNT\system32\p2irdao.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2sifmx.dll=$(WinSysPath)
+C:\WINNT\system32\P2smon.dll=$(WinSysPath)
+C:\WINNT\system32\p2sodbc.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2sora7.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2ssql.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2ssyb10.dll=$(WinSysPath)
+C:\WINNT\Crystal\p2soledb.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2ddisk.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dmapi.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dnotes.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dpost.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dvim.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2dapp.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fcr.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fhtml.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fodbc.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2frec.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2frtf.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fsepv.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2ftext.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fwks.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fwordw.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2fxls.dll=$(WinSysPath)
+C:\WINNT\Crystal\u25dts.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2l2000.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2lcom.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2ldts.dll=$(WinSysPath)
+C:\WINNT\Crystal\u2lsamp1.dll=$(WinSysPath)
+C:\WINNT\Crystal\u252000.dll=$(WinSysPath)
+\program files\seagate software\shared\SSCSDK80.DLL=$(WinSysPath)
+C:\Program Files\Common Files\System\ado\msado25.tlb=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=$(WinSysPath)
+C:\WINNT\system32\xarraydb.ocx=$(WinSysPath)
+C:\development\Utilities\Login\Geol_Security.dll=$(AppPath)
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=$(AppPath)
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=$(WinSysPath)
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=$(CommonFilesSys)\Ole DB
+C:\WINNT\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINNT\system32\PICCLP32.OCX=$(WinSysPath)
+C:\WINNT\system32\tdbg6.ocx=$(WinSysPath)
+C:\WINNT\system32\tdbgpp.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\Crystl32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSCAL.OCX=$(WinSysPath)
+C:\WINNT\system32\COMDLG32.OCX=$(WinSysPath)
+C:\WINNT\system32\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINNT\system32\COMCT332.OCX=$(WinSysPath)
+C:\WINNT\system32\FM20.DLL=$(WinSysPath)
+C:\WINNT\system32\Mscomctl.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\development\R-Web SQL\Data\WLPressures.xls=$(AppPath)\Data
+C:\development\R-Web SQL\Data\Horner.xls=$(AppPath)\Data
+C:\development\R-Web SQL\Data\lqc.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\WLPressures.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\cuttings.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\DGR.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\diary.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\OpsDiary.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\swcdescp.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\SWCShots.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\Tops.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\CoreDesc.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\DGR.dot=$(AppPath)\Data
+C:\Program Files\Seagate Software\Report Designer Component\craxddt.dll=$(WinSysPath)
+C:\Program Files\Common Files\Microsoft Shared\Triedit\DTCRT.DLL=$(WinSysPath)
+C:\Program Files\Seagate Software\Report Designer Component\craxddrt.dll=$(WinSysPath)
+\program files\seagate software\shared\PG32CONV.DLL=$(AppPath)
+C:\Program Files\Seagate Software\Report Designer Component\CRDesignerCtrl.DLL=$(WinSysPath)
+C:\WINNT\system32\MSCAL.OCX=$(WinSysPath)
+
+[Package|RWEB Setup Package|Configure Shared Files]
+Applicable=Yes
+C:\development\R-Web SQL\SOURCE2\RWEB.exe=No
+C:\WINNT\system32\Implode.dll=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+C:\development\R-Web SQL\Data\WLPressures.xls=No
+C:\development\R-Web SQL\Data\Horner.xls=No
+C:\development\R-Web SQL\Data\lqc.rpt=No
+C:\development\R-Web SQL\Data\WLPressures.rpt=No
+C:\development\R-Web SQL\Data\cuttings.rpt=No
+C:\development\R-Web SQL\Data\DGR.rpt=No
+C:\development\R-Web SQL\Data\diary.rpt=No
+C:\development\R-Web SQL\Data\OpsDiary.rpt=No
+C:\development\R-Web SQL\Data\swcdescp.rpt=No
+C:\development\R-Web SQL\Data\SWCShots.rpt=No
+C:\development\R-Web SQL\Data\Tops.rpt=No
+C:\development\R-Web SQL\Data\CoreDesc.rpt=No
+C:\development\R-Web SQL\Data\DGR.dot=No
+C:\development\Utilities\Login\Geol_Security.dll=Yes
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=Yes
+\program files\seagate software\shared\PG32CONV.DLL=No
+
+[Package|RWEB Setup Package|Distribution]
+Type=single
+Size=
+Title=RWEB
+
+[Package|RWEB Setup Package|Package]
+PackageFolder=C:\RWeb\Package
+ProjectFolder=C:\development\R-Web SQL\SOURCE2
+ServerSideCab=
+File1=C:\RWeb\Package\setup.exe
+File2=C:\RWeb\Package\Setup.Lst
+File3=C:\RWeb\Package\RWEB.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|RWEB Setup Package|IconGroups]
+Group0=RWEB
+PrivateGroup0=0
+Parent0=$(Programs)
+
+[Package|RWEB Setup Package|RWEB]
+Icon1=RWEB.exe
+Title1=RWEB
+StartIn1=$(AppPath)
+Key1=Icon1
+
+
+[Package|RWEB Standard Setup Package 2|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\RWEBDist
+
+[Package|RWEB Standard Setup Package 2|Configure DAO ISAMs]
+Applicable=No
+
+[Package|RWEB Standard Setup Package 2|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|RWEB Standard Setup Package 2|Files Found]
+
+[Package|RWEB Standard Setup Package 2|Files Released]
+Pert.hlp=
+WORDPAD.EXE=
+
+[Package|RWEB Standard Setup Package 2|Missing Dependency Information]
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=
+C:\Program Files\Common Files\Microsoft Shared\Triedit\DTCRT.DLL=
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=
+C:\development\Utilities\Login\Geol_Security.dll=
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=
+C:\Program Files\Seagate Software\Shared\sscsdk80.dll=
+C:\WINNT\system32\mfc42.dll=
+C:\WINNT\system32\msvcrt.dll=
+C:\WINNT\system32\cpeaut32.dll=
+C:\development\R-Web SQL\SOURCE2\CGLocaleSettings.dll=
+C:\MSSQL7\Binn\Resources\1033\sqldmo.rll=
+C:\development\R-Web SQL\SOURCE2\ReplSub.exe=
+C:\WINNT\system32\Crpaig80.dll=
+C:\WINNT\system32\MSVCP60.DLL=
+C:\WINNT\system32\msvcirt.dll=
+C:\WINNT\system32\exlate32.dll=
+C:\Program Files\Seagate Software\Shared\crtslv.dll=
+C:\Program Files\Seagate Software\Shared\ExportModeller.dll=
+C:\WINNT\Crystal\Crxlat32.dll=
+C:\WINNT\Crystal\crxf_rtf.dll=
+C:\WINNT\Crystal\crxf_pdf.dll=
+C:\WINNT\Crystal\u2dvim.dll=
+C:\WINNT\Crystal\u25dts.dll=
+C:\WINNT\Crystal\u2dapp.dll=
+C:\WINNT\Crystal\u2ddisk.dll=
+C:\WINNT\Crystal\u2dmapi.dll=
+C:\WINNT\Crystal\u2dnotes.dll=
+C:\WINNT\Crystal\u2dpost.dll=
+C:\WINNT\Crystal\u252000.dll=
+C:\WINNT\Crystal\u2fxls.dll=
+C:\WINNT\Crystal\u2fdif.dll=
+C:\WINNT\Crystal\u2fhtml.dll=
+C:\WINNT\Crystal\u2fodbc.dll=
+C:\WINNT\Crystal\u2frec.dll=
+C:\WINNT\Crystal\u2fsepv.dll=
+C:\WINNT\Crystal\u2ftext.dll=
+C:\WINNT\Crystal\u2fwks.dll=
+C:\WINNT\Crystal\u2fwordw.dll=
+C:\WINNT\Crystal\u2fcr.dll=
+C:\WINNT\Crystal\u2lsamp1.dll=
+C:\WINNT\Crystal\u2l2000.dll=
+C:\WINNT\Crystal\u2lcom.dll=
+C:\WINNT\Crystal\u2ldts.dll=
+C:\WINNT\Crystal\u2lexch.dll=
+C:\WINNT\Crystal\u2lfinra.dll=
+C:\WINNT\Crystal\u2fxml.dll=
+C:\development\R-Web SQL\SOURCE2\CRUFLUNITS.dll=
+C:\WINNT\Crystal\p2soledb.dll=
+
+[Package|RWEB Standard Setup Package 2|Out-of-Date Dependency Information]
+C:\WINNT\system32\Mscomctl.ocx=
+C:\WINNT\system32\MSCAL.OCX=
+C:\WINNT\system32\tdbgpp.dll=
+C:\WINNT\system32\scrrun.dll=
+
+[Package|RWEB Standard Setup Package 2|Files Added]
+c:\program files\seagate software\shared\sscsdk80.dll=
+c:\program files\seagate software\shared\pg32conv.dll=
+c:\winnt\system32\implode.dll=
+c:\winnt\system32\mfc42.dll=
+c:\winnt\system32\msvcrt.dll=
+c:\development\r-web sql\data\wlpressures.xls=
+c:\development\r-web sql\data\cuttings.rpt=
+c:\development\r-web sql\data\dgr.dot=
+c:\development\r-web sql\data\dgr.rpt=
+c:\development\r-web sql\data\diary.rpt=
+c:\development\r-web sql\data\horner.xls=
+c:\development\r-web sql\data\lqc.rpt=
+c:\development\r-web sql\data\opsdiary.rpt=
+c:\development\r-web sql\data\swcdescp.rpt=
+c:\development\r-web sql\data\swcshots.rpt=
+c:\development\r-web sql\data\tops.rpt=
+c:\development\r-web sql\data\wlpressures.rpt=
+c:\development\r-web sql\data\coredesc.rpt=
+c:\winnt\system32\cpeaut32.dll=
+c:\development\r-web sql\source2\replsub.exe=
+c:\winnt\system32\crpaig80.dll=
+c:\winnt\system32\msvcp60.dll=
+c:\winnt\system32\msvcirt.dll=
+c:\winnt\system32\exlate32.dll=
+c:\program files\seagate software\shared\crtslv.dll=
+c:\program files\seagate software\shared\exportmodeller.dll=
+c:\winnt\crystal\crxlat32.dll=
+c:\winnt\crystal\crxf_rtf.dll=
+c:\winnt\crystal\crxf_pdf.dll=
+c:\winnt\crystal\u2dvim.dll=
+c:\winnt\crystal\u25dts.dll=
+c:\winnt\crystal\u2dapp.dll=
+c:\winnt\crystal\u2ddisk.dll=
+c:\winnt\crystal\u2dmapi.dll=
+c:\winnt\crystal\u2dnotes.dll=
+c:\winnt\crystal\u2dpost.dll=
+c:\winnt\crystal\u252000.dll=
+c:\winnt\crystal\u2fxls.dll=
+c:\winnt\crystal\u2fdif.dll=
+c:\winnt\crystal\u2fhtml.dll=
+c:\winnt\crystal\u2fodbc.dll=
+c:\winnt\crystal\u2frdef.dll=
+c:\winnt\crystal\u2frec.dll=
+c:\winnt\crystal\u2fsepv.dll=
+c:\winnt\crystal\u2ftext.dll=
+c:\winnt\crystal\u2fwks.dll=
+c:\winnt\crystal\u2fwordw.dll=
+c:\winnt\crystal\u2fcr.dll=
+c:\winnt\crystal\u2lsamp1.dll=
+c:\winnt\crystal\u2l2000.dll=
+c:\winnt\crystal\u2lcom.dll=
+c:\winnt\crystal\u2ldts.dll=
+c:\winnt\crystal\u2lexch.dll=
+c:\winnt\crystal\u2lfinra.dll=
+c:\winnt\crystal\u2fxml.dll=
+c:\development\r-web sql\source2\cruflunits.dll=
+c:\winnt\crystal\p2soledb.dll=
+C:\development\R-Web SQL\Data\OpsSummary.rpt=
+C:\development\R-Web SQL\Data\RSWCDesc.rpt=
+C:\development\R-Web SQL\Data\RSWCData.rpt=
+C:\development\R-Web SQL\Data\scr_WIS.rpt=
+
+[Package|RWEB Standard Setup Package 2|Files Removed]
+c:\winnt\system32\crystl32.ocx=
+
+[Package|RWEB Standard Setup Package 2|Files In Project]
+C:\development\R-Web SQL\SOURCE2\RWEB.exe=Yes
+C:\WINNT\system32\msvbvm60.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=Yes
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=Yes
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=Yes
+C:\WINNT\system32\xarraydb.ocx=Yes
+C:\development\Utilities\Login\Geol_Security.dll=Yes
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=Yes
+C:\WINNT\system32\MSBIND.DLL=Yes
+C:\WINNT\system32\MSSTDFMT.DLL=Yes
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=Yes
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=Yes
+C:\WINNT\system32\TABCTL32.OCX=Yes
+C:\WINNT\system32\MSMASK32.OCX=Yes
+C:\WINNT\system32\PICCLP32.OCX=Yes
+C:\WINNT\system32\tdbg6.ocx=Yes
+C:\WINNT\system32\tdbgpp.dll=Yes
+C:\WINNT\system32\MSCAL.OCX=Yes
+C:\WINNT\system32\COMDLG32.OCX=Yes
+C:\WINNT\system32\RICHTX32.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\WINNT\system32\MSCOMCT2.OCX=Yes
+C:\WINNT\system32\COMCT332.OCX=Yes
+C:\WINNT\system32\Mscomctl.ocx=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Program Files\Seagate Software\Shared\sscsdk80.dll=Yes
+C:\Program Files\Seagate Software\Shared\pg32conv.dll=Yes
+C:\WINNT\system32\Implode.dll=Yes
+C:\WINNT\system32\mfc42.dll=Yes
+C:\WINNT\system32\msvcrt.dll=Yes
+C:\development\R-Web SQL\Data\WLPressures.xls=Yes
+C:\development\R-Web SQL\Data\cuttings.rpt=Yes
+C:\development\R-Web SQL\Data\DGR.dot=Yes
+C:\development\R-Web SQL\Data\DGR.rpt=Yes
+C:\development\R-Web SQL\Data\diary.rpt=Yes
+C:\development\R-Web SQL\Data\Horner.xls=Yes
+C:\development\R-Web SQL\Data\lqc.rpt=Yes
+C:\development\R-Web SQL\Data\OpsDiary.rpt=Yes
+C:\development\R-Web SQL\Data\swcdescp.rpt=Yes
+C:\development\R-Web SQL\Data\SWCShots.rpt=Yes
+C:\development\R-Web SQL\Data\Tops.rpt=Yes
+C:\development\R-Web SQL\Data\WLPressures.rpt=Yes
+C:\development\R-Web SQL\Data\CoreDesc.rpt=Yes
+C:\WINNT\system32\cpeaut32.dll=Yes
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=Yes
+C:\WINNT\system32\Crystl32.OCX=No
+C:\WINNT\system32\crpe32.dll=Yes
+C:\WINNT\system32\scrrun.dll=Yes
+C:\MSSQL7\Binn\Resources\1033\sqldmo.rll=Yes
+C:\development\R-Web SQL\SOURCE2\CGLocaleSettings.dll=Yes
+C:\development\R-Web SQL\SOURCE2\ReplSub.exe=Yes
+C:\WINNT\system32\Crpaig80.dll=Yes
+C:\WINNT\system32\MSVCP60.DLL=Yes
+C:\WINNT\system32\msvcirt.dll=Yes
+C:\WINNT\system32\exlate32.dll=Yes
+C:\Program Files\Seagate Software\Shared\crtslv.dll=Yes
+C:\Program Files\Seagate Software\Shared\ExportModeller.dll=Yes
+C:\WINNT\Crystal\Crxlat32.dll=Yes
+C:\WINNT\Crystal\crxf_rtf.dll=Yes
+C:\WINNT\Crystal\crxf_pdf.dll=Yes
+C:\WINNT\Crystal\u2dvim.dll=Yes
+C:\WINNT\Crystal\u25dts.dll=Yes
+C:\WINNT\Crystal\u2dapp.dll=Yes
+C:\WINNT\Crystal\u2ddisk.dll=Yes
+C:\WINNT\Crystal\u2dmapi.dll=Yes
+C:\WINNT\Crystal\u2dnotes.dll=Yes
+C:\WINNT\Crystal\u2dpost.dll=Yes
+C:\WINNT\Crystal\u252000.dll=Yes
+C:\WINNT\Crystal\u2fxls.dll=Yes
+C:\WINNT\Crystal\u2fdif.dll=Yes
+C:\WINNT\Crystal\u2fhtml.dll=Yes
+C:\WINNT\Crystal\u2fodbc.dll=Yes
+C:\WINNT\Crystal\u2frdef.dll=Yes
+C:\WINNT\Crystal\u2frec.dll=Yes
+C:\WINNT\Crystal\u2fsepv.dll=Yes
+C:\WINNT\Crystal\u2ftext.dll=Yes
+C:\WINNT\Crystal\u2fwks.dll=Yes
+C:\WINNT\Crystal\u2fwordw.dll=Yes
+C:\WINNT\Crystal\u2fcr.dll=Yes
+C:\WINNT\Crystal\u2lsamp1.dll=Yes
+C:\WINNT\Crystal\u2l2000.dll=Yes
+C:\WINNT\Crystal\u2lcom.dll=Yes
+C:\WINNT\Crystal\u2ldts.dll=Yes
+C:\WINNT\Crystal\u2lexch.dll=Yes
+C:\WINNT\Crystal\u2lfinra.dll=Yes
+C:\WINNT\Crystal\u2fxml.dll=Yes
+C:\development\R-Web SQL\SOURCE2\CRUFLUNITS.dll=Yes
+C:\WINNT\Crystal\p2soledb.dll=Yes
+C:\development\R-Web SQL\Data\OpsSummary.rpt=Yes
+C:\development\R-Web SQL\Data\RSWCDesc.rpt=Yes
+C:\development\R-Web SQL\Data\RSWCData.rpt=Yes
+C:\development\R-Web SQL\Data\scr_WIS.rpt=Yes
+
+[Package|RWEB Standard Setup Package 2|Configure Registry Files]
+Applicable=No
+
+[Package|RWEB Standard Setup Package 2|Configure Remote Servers]
+Applicable=No
+
+[Package|RWEB Standard Setup Package 2|Install Locations]
+C:\development\R-Web SQL\SOURCE2\RWEB.exe=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=$(WinSysPath)
+C:\WINNT\system32\xarraydb.ocx=$(WinSysPath)
+C:\development\Utilities\Login\Geol_Security.dll=$(AppPath)
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=$(WinSysPath)
+C:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\Program Files\Common Files\Microsoft Shared\Triedit\DTCRT.DLL=$(WinSysPath)
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=$(AppPath)
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=$(ProgramFiles)\Seagate Software\Viewers\ActiveX Viewer
+C:\WINNT\system32\Implode.dll=$(AppPath)
+C:\WINNT\system32\Crpaig80.dll=$(WinSysPath)
+C:\WINNT\system32\msvcrt.dll=$(WinSysPath)
+C:\WINNT\system32\mfc42.dll=$(WinSysPath)
+\program files\seagate software\shared\SSCSDK80.DLL=$(WinSysPath)
+\program files\seagate software\shared\PG32CONV.DLL=$(AppPath)
+C:\WINNT\system32\P2smon.dll=$(WinSysPath)
+C:\WINNT\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINNT\system32\PICCLP32.OCX=$(WinSysPath)
+C:\WINNT\system32\tdbg6.ocx=$(WinSysPath)
+C:\WINNT\system32\tdbgpp.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\MSCAL.OCX=$(WinSysPath)
+C:\WINNT\system32\COMDLG32.OCX=$(WinSysPath)
+C:\WINNT\system32\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINNT\system32\COMCT332.OCX=$(WinSysPath)
+C:\WINNT\system32\Mscomctl.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Program Files\Seagate Software\Shared\sscsdk80.dll=$(ProgramFiles)\Seagate Software\Shared
+C:\Program Files\Seagate Software\Shared\pg32conv.dll=$(ProgramFiles)\Seagate Software\Shared
+C:\development\R-Web SQL\Data\WLPressures.xls=$(AppPath)\Data
+C:\development\R-Web SQL\Data\cuttings.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\DGR.dot=$(AppPath)\Data
+C:\development\R-Web SQL\Data\DGR.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\diary.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\Horner.xls=$(AppPath)\Data
+C:\development\R-Web SQL\Data\lqc.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\OpsDiary.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\swcdescp.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\SWCShots.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\Tops.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\WLPressures.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\CoreDesc.rpt=$(AppPath)\Data
+C:\WINNT\system32\cpeaut32.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=$(ProgramFiles)\Seagate Software\Report Designer Component
+C:\WINNT\system32\Crystl32.OCX=$(WinSysPath)
+C:\development\R-Web SQL\SOURCE2\Crystal\crpe32.dll=$(WinSysPath)
+C:\WINNT\system32\crpe32.dll=$(WinSysPath)
+C:\WINNT\system32\scrrun.dll=$(WinSysPath)
+C:\MSSQL7\Binn\Resources\1033\sqldmo.rll=$(AppPath)
+C:\development\R-Web SQL\SOURCE2\CGLocaleSettings.dll=$(AppPath)
+C:\development\R-Web SQL\SOURCE2\ReplSub.exe=$(AppPath)
+C:\WINNT\system32\MSVCP60.DLL=$(WinSysPath)
+C:\WINNT\system32\msvcirt.dll=$(WinSysPath)
+C:\WINNT\system32\exlate32.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Shared\crtslv.dll=$(ProgramFiles)\Seagate Software\Shared
+C:\Program Files\Seagate Software\Shared\ExportModeller.dll=$(ProgramFiles)\Seagate Software\Shared
+C:\WINNT\Crystal\Crxlat32.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\crxf_rtf.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\crxf_pdf.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2dvim.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u25dts.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2dapp.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2ddisk.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2dmapi.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2dnotes.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2dpost.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u252000.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fxls.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fdif.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fhtml.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fodbc.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2frdef.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2frec.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fsepv.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2ftext.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fwks.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fwordw.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fcr.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2lsamp1.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2l2000.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2lcom.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2ldts.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2lexch.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2lfinra.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fxml.dll=$(WinPath)\Crystal
+C:\development\R-Web SQL\SOURCE2\CRUFLUNITS.dll=$(AppPath)
+C:\WINNT\Crystal\p2soledb.dll=$(WinPath)\Crystal
+C:\development\R-Web SQL\Data\OpsSummary.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\RSWCDesc.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\RSWCData.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\scr_WIS.rpt=$(AppPath)\Data
+
+[Package|RWEB Standard Setup Package 2|Configure Shared Files]
+Applicable=Yes
+C:\development\R-Web SQL\SOURCE2\RWEB.exe=No
+C:\WINNT\system32\Implode.dll=No
+\program files\seagate software\shared\PG32CONV.DLL=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+C:\Program Files\Seagate Software\Shared\pg32conv.dll=No
+C:\development\R-Web SQL\Data\WLPressures.xls=No
+C:\development\R-Web SQL\Data\cuttings.rpt=No
+C:\development\R-Web SQL\Data\DGR.dot=No
+C:\development\R-Web SQL\Data\DGR.rpt=No
+C:\development\R-Web SQL\Data\diary.rpt=No
+C:\development\R-Web SQL\Data\Horner.xls=No
+C:\development\R-Web SQL\Data\lqc.rpt=No
+C:\development\R-Web SQL\Data\OpsDiary.rpt=No
+C:\development\R-Web SQL\Data\swcdescp.rpt=No
+C:\development\R-Web SQL\Data\SWCShots.rpt=No
+C:\development\R-Web SQL\Data\Tops.rpt=No
+C:\development\R-Web SQL\Data\WLPressures.rpt=No
+C:\development\R-Web SQL\Data\CoreDesc.rpt=No
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=Yes
+C:\MSSQL7\Binn\Resources\1033\sqldmo.rll=No
+C:\Program Files\Seagate Software\Shared\sscsdk80.dll=Yes
+C:\development\R-Web SQL\SOURCE2\ReplSub.exe=No
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=Yes
+C:\Program Files\Seagate Software\Shared\crtslv.dll=Yes
+C:\Program Files\Seagate Software\Shared\ExportModeller.dll=Yes
+C:\development\Utilities\Login\Geol_Security.dll=Yes
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=Yes
+C:\development\R-Web SQL\SOURCE2\CGLocaleSettings.dll=Yes
+C:\development\R-Web SQL\SOURCE2\CRUFLUNITS.dll=Yes
+C:\development\R-Web SQL\Data\OpsSummary.rpt=No
+C:\development\R-Web SQL\Data\RSWCDesc.rpt=No
+C:\development\R-Web SQL\Data\RSWCData.rpt=No
+C:\development\R-Web SQL\Data\scr_WIS.rpt=No
+
+[Package|RWEB Standard Setup Package 2|Distribution]
+Type=single
+Size=
+Title=RWEB
+
+[Package|RWEB Standard Setup Package 2|Package]
+PackageFolder=C:\RWEBDist
+ProjectFolder=C:\development\R-Web SQL\SOURCE2
+ServerSideCab=
+File1=C:\RWEBDist\setup.exe
+File2=C:\RWEBDist\Setup.Lst
+File3=C:\RWEBDist\RWEB.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|RWEB Standard Setup Package 2|IconGroups]
+Group0=RWEB
+PrivateGroup0=0
+Parent0=$(Programs)
+
+[Package|RWEB Standard Setup Package 2|RWEB]
+Icon1=RWEB.exe
+Title1=RWEB
+StartIn1=$(AppPath)
+Key1=Icon1
+Icon2=ReplSub.exe
+Title2=Subscription Manager
+StartIn2=$(AppPath)
+Key2=Icon2
+
+
+[Package|RWEB Standard Setup Package Jeff|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\RWEBDist
+
+[Package|RWEB Standard Setup Package Jeff|Configure DAO ISAMs]
+Applicable=No
+
+[Package|RWEB Standard Setup Package Jeff|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|RWEB Standard Setup Package Jeff|Files Found]
+
+[Package|RWEB Standard Setup Package Jeff|Files Released]
+Pert.hlp=
+WORDPAD.EXE=
+mfc42.dll=
+implode.dll=
+pg32conv.dll=
+sscsdk80.dll=
+
+[Package|RWEB Standard Setup Package Jeff|Missing Dependency Information]
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=
+C:\Program Files\Common Files\Microsoft Shared\Triedit\DTCRT.DLL=
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=
+C:\development\Utilities\Login\Geol_Security.dll=
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=
+C:\Program Files\Seagate Software\Shared\sscsdk80.dll=
+C:\WINNT\system32\mfc42.dll=
+C:\WINNT\system32\msvcrt.dll=
+C:\WINNT\system32\cpeaut32.dll=
+C:\development\R-Web SQL\SOURCE2\CGLocaleSettings.dll=
+C:\MSSQL7\Binn\Resources\1033\sqldmo.rll=
+C:\development\R-Web SQL\SOURCE2\ReplSub.exe=
+C:\WINNT\system32\Crpaig80.dll=
+C:\WINNT\system32\MSVCP60.DLL=
+C:\WINNT\system32\msvcirt.dll=
+C:\WINNT\system32\exlate32.dll=
+C:\Program Files\Seagate Software\Shared\crtslv.dll=
+C:\Program Files\Seagate Software\Shared\ExportModeller.dll=
+C:\WINNT\Crystal\Crxlat32.dll=
+C:\WINNT\Crystal\crxf_rtf.dll=
+C:\WINNT\Crystal\crxf_pdf.dll=
+C:\WINNT\Crystal\u2dvim.dll=
+C:\WINNT\Crystal\u25dts.dll=
+C:\WINNT\Crystal\u2dapp.dll=
+C:\WINNT\Crystal\u2ddisk.dll=
+C:\WINNT\Crystal\u2dmapi.dll=
+C:\WINNT\Crystal\u2dnotes.dll=
+C:\WINNT\Crystal\u2dpost.dll=
+C:\WINNT\Crystal\u252000.dll=
+C:\WINNT\Crystal\u2fxls.dll=
+C:\WINNT\Crystal\u2fdif.dll=
+C:\WINNT\Crystal\u2fhtml.dll=
+C:\WINNT\Crystal\u2fodbc.dll=
+C:\WINNT\Crystal\u2frec.dll=
+C:\WINNT\Crystal\u2fsepv.dll=
+C:\WINNT\Crystal\u2ftext.dll=
+C:\WINNT\Crystal\u2fwks.dll=
+C:\WINNT\Crystal\u2fwordw.dll=
+C:\WINNT\Crystal\u2fcr.dll=
+C:\WINNT\Crystal\u2lsamp1.dll=
+C:\WINNT\Crystal\u2l2000.dll=
+C:\WINNT\Crystal\u2lcom.dll=
+C:\WINNT\Crystal\u2ldts.dll=
+C:\WINNT\Crystal\u2lexch.dll=
+C:\WINNT\Crystal\u2lfinra.dll=
+C:\WINNT\Crystal\u2fxml.dll=
+C:\development\R-Web SQL\SOURCE2\CRUFLUNITS.dll=
+C:\WINNT\Crystal\p2soledb.dll=
+C:\Windows\SysWOW64\tdbg8.ocx=
+C:\Windows\SysWOW64\todg8.ocx=
+C:\Program Files (x86)\RWEB5\PDSIGraphing.ocx=
+C:\Windows\SysWOW64\xadb8.ocx=
+C:\Program Files (x86)\RWEB5\PDSISecurity2.dll=
+C:\Windows\System32\msxml3.dll=
+C:\Program Files (x86)\RWEB5\PDSIPaste.dll=
+C:\Windows\SysWOW64\CrypKeyCOM.dll=
+C:\Program Files (x86)\RWEB5\PDSIImport.dll=
+C:\Program Files (x86)\RWEB5\PDSIDiscuss.dll=
+C:\Program Files (x86)\RWEB5\PDSILocaleSettings.dll=
+C:\Program Files (x86)\RWEB5\PDSIUOM.dll=
+C:\Program Files (x86)\RWEB5\PDSISCalc.dll=
+C:\Program Files (x86)\RWEB5\PDSIExport.dll=
+C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=
+C:\Program Files (x86)\Common Files\microsoft shared\OFFICE14\MSO.DLL=
+C:\Program Files (x86)\Common Files\System\ado\msadox.dll=
+C:\Program Files (x86)\Common Files\System\ado\msado26.tlb=
+C:\Windows\SysWOW64\msstdfmt.dll=
+C:\Program Files (x86)\Common Files\System\Ole DB\oledb32.dll=
+C:\Program Files (x86)\Seagate Software\Report Designer Component\craxdrt.dll=
+C:\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=
+C:\Windows\System32\crpe32.dll=
+C:\Windows\System32\shfolder.dll=
+
+[Package|RWEB Standard Setup Package Jeff|Out-of-Date Dependency Information]
+C:\WINNT\system32\Mscomctl.ocx=
+C:\WINNT\system32\MSCAL.OCX=
+C:\WINNT\system32\tdbgpp.dll=
+C:\WINNT\system32\scrrun.dll=
+C:\Windows\SysWOW64\MSCOMCTL.OCX=
+C:\Windows\SysWOW64\comct332.ocx=
+C:\Windows\SysWOW64\mscomct2.ocx=
+C:\Windows\SysWOW64\richtx32.ocx=
+C:\Windows\SysWOW64\comdlg32.ocx=
+C:\Windows\SysWOW64\msmask32.ocx=
+C:\Windows\SysWOW64\tabctl32.ocx=
+C:\Windows\SysWOW64\scrrun.dll=
+C:\Windows\SysWOW64\msbind.dll=
+
+[Package|RWEB Standard Setup Package Jeff|Files Added]
+sscsdk80.dll=
+pg32conv.dll=
+implode.dll=
+mfc42.dll=
+c:\winnt\system32\msvcrt.dll=
+c:\development\r-web sql\data\wlpressures.xls=
+c:\development\r-web sql\data\cuttings.rpt=
+c:\development\r-web sql\data\dgr.dot=
+c:\development\r-web sql\data\dgr.rpt=
+c:\development\r-web sql\data\diary.rpt=
+c:\development\r-web sql\data\horner.xls=
+c:\development\r-web sql\data\lqc.rpt=
+c:\development\r-web sql\data\opsdiary.rpt=
+c:\development\r-web sql\data\swcdescp.rpt=
+c:\development\r-web sql\data\swcshots.rpt=
+c:\development\r-web sql\data\tops.rpt=
+c:\development\r-web sql\data\wlpressures.rpt=
+c:\development\r-web sql\data\coredesc.rpt=
+c:\winnt\system32\cpeaut32.dll=
+c:\development\r-web sql\source2\replsub.exe=
+c:\winnt\system32\crpaig80.dll=
+c:\winnt\system32\msvcp60.dll=
+c:\winnt\system32\msvcirt.dll=
+c:\winnt\system32\exlate32.dll=
+c:\program files\seagate software\shared\crtslv.dll=
+c:\program files\seagate software\shared\exportmodeller.dll=
+c:\winnt\crystal\crxlat32.dll=
+c:\winnt\crystal\crxf_rtf.dll=
+c:\winnt\crystal\crxf_pdf.dll=
+c:\winnt\crystal\u2dvim.dll=
+c:\winnt\crystal\u25dts.dll=
+c:\winnt\crystal\u2dapp.dll=
+c:\winnt\crystal\u2ddisk.dll=
+c:\winnt\crystal\u2dmapi.dll=
+c:\winnt\crystal\u2dnotes.dll=
+c:\winnt\crystal\u2dpost.dll=
+c:\winnt\crystal\u252000.dll=
+c:\winnt\crystal\u2fxls.dll=
+c:\winnt\crystal\u2fdif.dll=
+c:\winnt\crystal\u2fhtml.dll=
+c:\winnt\crystal\u2fodbc.dll=
+c:\winnt\crystal\u2frdef.dll=
+c:\winnt\crystal\u2frec.dll=
+c:\winnt\crystal\u2fsepv.dll=
+c:\winnt\crystal\u2ftext.dll=
+c:\winnt\crystal\u2fwks.dll=
+c:\winnt\crystal\u2fwordw.dll=
+c:\winnt\crystal\u2fcr.dll=
+c:\winnt\crystal\u2lsamp1.dll=
+c:\winnt\crystal\u2l2000.dll=
+c:\winnt\crystal\u2lcom.dll=
+c:\winnt\crystal\u2ldts.dll=
+c:\winnt\crystal\u2lexch.dll=
+c:\winnt\crystal\u2lfinra.dll=
+c:\winnt\crystal\u2fxml.dll=
+c:\development\r-web sql\source2\cruflunits.dll=
+c:\winnt\crystal\p2soledb.dll=
+C:\development\R-Web SQL\Data\OpsSummary.rpt=
+C:\development\R-Web SQL\Data\RSWCDesc.rpt=
+C:\development\R-Web SQL\Data\RSWCData.rpt=
+C:\development\R-Web SQL\Data\scr_WIS.rpt=
+
+[Package|RWEB Standard Setup Package Jeff|Files Removed]
+c:\winnt\system32\crystl32.ocx=
+
+[Package|RWEB Standard Setup Package Jeff|Files In Project]
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\RWEB_5.11.3.exe=Yes
+C:\Windows\System32\msvbvm60.dll=Yes
+C:\Windows\System32\oleaut32.dll=Yes
+C:\Windows\System32\olepro32.dll=Yes
+C:\Windows\System32\asycfilt.dll=Yes
+C:\Windows\System32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Windows\System32\shfolder.dll=Yes
+C:\Windows\System32\hhctrl.ocx=Yes
+C:\Windows\System32\itss.dll=Yes
+C:\Windows\System32\itircl.dll=Yes
+C:\Windows\System32\hh.exe=Yes
+C:\Windows\System32\crpe32.dll=Yes
+C:\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=Yes
+C:\Program Files (x86)\Seagate Software\Report Designer Component\craxdrt.dll=Yes
+C:\Program Files (x86)\Common Files\System\Ole DB\oledb32.dll=Yes
+C:\Windows\SysWOW64\msbind.dll=Yes
+C:\Windows\SysWOW64\msstdfmt.dll=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado26.tlb=Yes
+C:\Program Files (x86)\Seagate Software\Viewers\activexviewer\crviewer.dll=Yes
+C:\Windows\SysWOW64\scrrun.dll=Yes
+C:\Windows\SysWOW64\msvcrt.dll=Yes
+C:\Program Files (x86)\Common Files\System\ado\msadox.dll=Yes
+C:\Program Files (x86)\Common Files\microsoft shared\OFFICE14\MSO.DLL=Yes
+C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=Yes
+C:\Program Files (x86)\RWEB5\PDSIExport.dll=Yes
+C:\Program Files (x86)\RWEB5\PDSISCalc.dll=Yes
+C:\Program Files (x86)\RWEB5\PDSIUOM.dll=Yes
+C:\Program Files (x86)\RWEB5\PDSILocaleSettings.dll=Yes
+C:\Program Files (x86)\RWEB5\PDSIDiscuss.dll=Yes
+C:\Program Files (x86)\RWEB5\PDSIImport.dll=Yes
+C:\Windows\SysWOW64\CrypKeyCOM.dll=Yes
+C:\Program Files (x86)\RWEB5\PDSIPaste.dll=Yes
+C:\Windows\System32\msxml3.dll=Yes
+C:\Program Files (x86)\RWEB5\PDSISecurity2.dll=Yes
+C:\Windows\SysWOW64\xadb8.ocx=Yes
+C:\Windows\SysWOW64\tabctl32.ocx=Yes
+C:\Windows\SysWOW64\msmask32.ocx=Yes
+C:\Windows\SysWOW64\comdlg32.ocx=Yes
+C:\Windows\SysWOW64\richtx32.ocx=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\Windows\SysWOW64\mscomct2.ocx=Yes
+C:\Windows\SysWOW64\comct332.ocx=Yes
+C:\Windows\SysWOW64\MSCOMCTL.OCX=Yes
+C:\Program Files (x86)\RWEB5\PDSIGraphing.ocx=Yes
+C:\Windows\SysWOW64\todg8.ocx=Yes
+C:\Windows\SysWOW64\tdbg8.ocx=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Windows\System32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|RWEB Standard Setup Package Jeff|Configure Registry Files]
+Applicable=No
+
+[Package|RWEB Standard Setup Package Jeff|Configure Remote Servers]
+Applicable=No
+
+[Package|RWEB Standard Setup Package Jeff|Install Locations]
+C:\development\R-Web SQL\SOURCE2\RWEB.exe=$(AppPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Office\Office\MSOUTL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\GRAPH9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSO9.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSWORD9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\MSACC9.OLB=$(WinSysPath)
+C:\WINNT\system32\xarraydb.ocx=$(WinSysPath)
+C:\development\Utilities\Login\Geol_Security.dll=$(AppPath)
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=$(WinSysPath)
+C:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\Program Files\Common Files\Microsoft Shared\Triedit\DTCRT.DLL=$(WinSysPath)
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=$(AppPath)
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=$(ProgramFiles)\Seagate Software\Viewers\ActiveX Viewer
+C:\WINNT\system32\Implode.dll=$(AppPath)
+C:\WINNT\system32\Crpaig80.dll=$(WinSysPath)
+C:\WINNT\system32\msvcrt.dll=$(WinSysPath)
+C:\WINNT\system32\mfc42.dll=$(WinSysPath)
+\program files\seagate software\shared\SSCSDK80.DLL=$(WinSysPath)
+\program files\seagate software\shared\PG32CONV.DLL=$(AppPath)
+C:\WINNT\system32\P2smon.dll=$(WinSysPath)
+C:\WINNT\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINNT\system32\PICCLP32.OCX=$(WinSysPath)
+C:\WINNT\system32\tdbg6.ocx=$(WinSysPath)
+C:\WINNT\system32\tdbgpp.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\MSCAL.OCX=$(WinSysPath)
+C:\WINNT\system32\COMDLG32.OCX=$(WinSysPath)
+C:\WINNT\system32\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINNT\system32\COMCT332.OCX=$(WinSysPath)
+C:\WINNT\system32\Mscomctl.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Program Files\Seagate Software\Shared\sscsdk80.dll=$(ProgramFiles)\Seagate Software\Shared
+C:\Program Files\Seagate Software\Shared\pg32conv.dll=$(ProgramFiles)\Seagate Software\Shared
+C:\development\R-Web SQL\Data\WLPressures.xls=$(AppPath)\Data
+C:\development\R-Web SQL\Data\cuttings.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\DGR.dot=$(AppPath)\Data
+C:\development\R-Web SQL\Data\DGR.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\diary.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\Horner.xls=$(AppPath)\Data
+C:\development\R-Web SQL\Data\lqc.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\OpsDiary.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\swcdescp.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\SWCShots.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\Tops.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\WLPressures.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\CoreDesc.rpt=$(AppPath)\Data
+C:\WINNT\system32\cpeaut32.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=$(ProgramFiles)\Seagate Software\Report Designer Component
+C:\WINNT\system32\Crystl32.OCX=$(WinSysPath)
+C:\development\R-Web SQL\SOURCE2\Crystal\crpe32.dll=$(WinSysPath)
+C:\WINNT\system32\crpe32.dll=$(WinSysPath)
+C:\WINNT\system32\scrrun.dll=$(WinSysPath)
+C:\MSSQL7\Binn\Resources\1033\sqldmo.rll=$(AppPath)
+C:\development\R-Web SQL\SOURCE2\CGLocaleSettings.dll=$(AppPath)
+C:\development\R-Web SQL\SOURCE2\ReplSub.exe=$(AppPath)
+C:\WINNT\system32\MSVCP60.DLL=$(WinSysPath)
+C:\WINNT\system32\msvcirt.dll=$(WinSysPath)
+C:\WINNT\system32\exlate32.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Shared\crtslv.dll=$(ProgramFiles)\Seagate Software\Shared
+C:\Program Files\Seagate Software\Shared\ExportModeller.dll=$(ProgramFiles)\Seagate Software\Shared
+C:\WINNT\Crystal\Crxlat32.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\crxf_rtf.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\crxf_pdf.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2dvim.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u25dts.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2dapp.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2ddisk.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2dmapi.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2dnotes.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2dpost.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u252000.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fxls.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fdif.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fhtml.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fodbc.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2frdef.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2frec.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fsepv.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2ftext.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fwks.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fwordw.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fcr.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2lsamp1.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2l2000.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2lcom.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2ldts.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2lexch.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2lfinra.dll=$(WinPath)\Crystal
+C:\WINNT\Crystal\u2fxml.dll=$(WinPath)\Crystal
+C:\development\R-Web SQL\SOURCE2\CRUFLUNITS.dll=$(AppPath)
+C:\WINNT\Crystal\p2soledb.dll=$(WinPath)\Crystal
+C:\development\R-Web SQL\Data\OpsSummary.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\RSWCDesc.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\RSWCData.rpt=$(AppPath)\Data
+C:\development\R-Web SQL\Data\scr_WIS.rpt=$(AppPath)\Data
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\RWEB_5.11.3.exe=$(AppPath)
+C:\Windows\System32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Windows\System32\oleaut32.dll=$(WinSysPathSysFile)
+C:\Windows\System32\olepro32.dll=$(WinSysPathSysFile)
+C:\Windows\System32\asycfilt.dll=$(WinSysPathSysFile)
+C:\Windows\System32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Windows\System32\shfolder.dll=$(WinSysPath)
+C:\Windows\System32\hhctrl.ocx=$(WinSysPath)
+C:\Windows\System32\itss.dll=$(WinSysPath)
+C:\Windows\System32\itircl.dll=$(WinSysPath)
+C:\Windows\System32\hh.exe=$(WinSysPath)
+C:\Windows\System32\crpe32.dll=$(AppPath)
+C:\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=$(WinSysPath)
+C:\Program Files (x86)\Seagate Software\Report Designer Component\craxdrt.dll=$(WinSysPath)
+C:\Program Files (x86)\Common Files\System\Ole DB\oledb32.dll=$(WinSysPath)
+C:\Windows\SysWOW64\msbind.dll=$(WinSysPath)
+C:\Windows\SysWOW64\msstdfmt.dll=$(WinSysPath)
+C:\Program Files (x86)\Common Files\System\ado\msado26.tlb=$(WinSysPath)
+C:\Program Files (x86)\Seagate Software\Viewers\activexviewer\crviewer.dll=$(WinSysPath)
+C:\Windows\SysWOW64\scrrun.dll=$(WinSysPath)
+C:\Windows\SysWOW64\msvcrt.dll=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msadox.dll=$(WinSysPath)
+C:\Program Files (x86)\Common Files\microsoft shared\OFFICE14\MSO.DLL=$(WinSysPath)
+C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=$(AppPath)
+C:\Program Files (x86)\RWEB5\PDSIExport.dll=$(WinSysPath)
+C:\Program Files (x86)\RWEB5\PDSISCalc.dll=$(WinSysPath)
+C:\Program Files (x86)\RWEB5\PDSIUOM.dll=$(WinSysPath)
+C:\Program Files (x86)\RWEB5\PDSILocaleSettings.dll=$(WinSysPath)
+C:\Program Files (x86)\RWEB5\PDSIDiscuss.dll=$(WinSysPath)
+C:\Program Files (x86)\RWEB5\PDSIImport.dll=$(WinSysPath)
+C:\Windows\SysWOW64\CrypKeyCOM.dll=$(WinSysPath)
+C:\Program Files (x86)\RWEB5\PDSIPaste.dll=$(WinSysPath)
+C:\Windows\System32\msxml3.dll=$(WinSysPath)
+C:\Program Files (x86)\RWEB5\PDSISecurity2.dll=$(WinSysPath)
+C:\Windows\SysWOW64\xadb8.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\tabctl32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\msmask32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\comdlg32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\richtx32.ocx=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\Windows\SysWOW64\mscomct2.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\comct332.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSCOMCTL.OCX=$(WinSysPath)
+C:\Program Files (x86)\RWEB5\PDSIGraphing.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\todg8.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\tdbg8.ocx=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\Windows\System32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|RWEB Standard Setup Package Jeff|Configure Shared Files]
+Applicable=Yes
+C:\development\R-Web SQL\SOURCE2\RWEB.exe=No
+C:\WINNT\system32\Implode.dll=No
+\program files\seagate software\shared\PG32CONV.DLL=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+C:\Program Files\Seagate Software\Shared\pg32conv.dll=No
+C:\development\R-Web SQL\Data\WLPressures.xls=No
+C:\development\R-Web SQL\Data\cuttings.rpt=No
+C:\development\R-Web SQL\Data\DGR.dot=No
+C:\development\R-Web SQL\Data\DGR.rpt=No
+C:\development\R-Web SQL\Data\diary.rpt=No
+C:\development\R-Web SQL\Data\Horner.xls=No
+C:\development\R-Web SQL\Data\lqc.rpt=No
+C:\development\R-Web SQL\Data\OpsDiary.rpt=No
+C:\development\R-Web SQL\Data\swcdescp.rpt=No
+C:\development\R-Web SQL\Data\SWCShots.rpt=No
+C:\development\R-Web SQL\Data\Tops.rpt=No
+C:\development\R-Web SQL\Data\WLPressures.rpt=No
+C:\development\R-Web SQL\Data\CoreDesc.rpt=No
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=Yes
+C:\MSSQL7\Binn\Resources\1033\sqldmo.rll=No
+C:\Program Files\Seagate Software\Shared\sscsdk80.dll=Yes
+C:\development\R-Web SQL\SOURCE2\ReplSub.exe=No
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=Yes
+C:\Program Files\Seagate Software\Shared\crtslv.dll=Yes
+C:\Program Files\Seagate Software\Shared\ExportModeller.dll=Yes
+C:\development\Utilities\Login\Geol_Security.dll=Yes
+C:\development\R-Web SQL\SOURCE2\Geol_UOM.dll=Yes
+C:\development\R-Web SQL\SOURCE2\CGLocaleSettings.dll=Yes
+C:\development\R-Web SQL\SOURCE2\CRUFLUNITS.dll=Yes
+C:\development\R-Web SQL\Data\OpsSummary.rpt=No
+C:\development\R-Web SQL\Data\RSWCDesc.rpt=No
+C:\development\R-Web SQL\Data\RSWCData.rpt=No
+C:\development\R-Web SQL\Data\scr_WIS.rpt=No
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\RWEB_5.11.3.exe=No
+C:\Windows\System32\crpe32.dll=No
+C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=No
+
+[Package|RWEB Standard Setup Package Jeff|Distribution]
+Type=single
+Size=
+Title=RWEB
+
+[Package|RWEB Standard Setup Package Jeff|IconGroups]
+Group0=RWEB
+PrivateGroup0=False
+Parent0=$(Programs)
+
+[Package|RWEB Standard Setup Package Jeff|RWEB]
+Icon1=RWEB.exe
+Title1=RWEB
+StartIn1=$(AppPath)
+Key1=Icon1
+Icon2=ReplSub.exe
+Title2=Subscription Manager
+StartIn2=$(AppPath)
+Key2=Icon2
+
+[Package|RWEB Standard Setup Package Jeff|Package]
+PackageFolder=C:\RWEBDist
+ProjectFolder=C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source
+ServerSideCab=
+File1=C:\RWEBDist\setup.exe
+File2=C:\RWEBDist\Setup.Lst
+File3=C:\RWEBDist\RWEB_5.11.3.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Dep File 2|Root]
+SubWizProgID=PDWizard.DepPkgSubWiz
+BuildFolder=C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source
+
+[Package|Dep File 2|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Dep File 2|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Dep File 2|Files Found]
+msado26.tlb=C:\Program Files (x86)\Common Files\System\ado\msado26.tlb
+wordpad.exe=C:\Program Files\Windows NT\Accessories\wordpad.exe
+
+[Package|Dep File 2|Files Released]
+
+[Package|Dep File 2|Missing Dependency Information]
+C:\Windows\SysWOW64\tdbg8.ocx=
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\PDSIGraphing.ocx=
+C:\Windows\System32\msxml3.dll=
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\PDSIImport.dll=
+C:\Program Files (x86)\RWEB5\PDSISecurity2.dll=
+C:\Program Files (x86)\RWEB5\PDSIPaste.dll=
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\PDSIDiscuss.dll=
+C:\Program Files (x86)\RWEB5\PDSILocaleSettings.dll=
+C:\Program Files (x86)\RWEB5\PDSISCalc.dll=
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIExport\PDSIExport.dll=
+C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=
+C:\Program Files (x86)\Common Files\System\Ole DB\oledb32.dll=
+C:\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=
+C:\Windows\System32\shfolder.dll=
+
+[Package|Dep File 2|Out-of-Date Dependency Information]
+C:\Windows\SysWOW64\MSCOMCTL.OCX=
+C:\Windows\SysWOW64\scrrun.dll=
+C:\Windows\SysWOW64\msstdfmt.dll=
+
+[Package|Dep File 2|Files Added]
+
+[Package|Dep File 2|Files Removed]
+
+[Package|Dep File 2|Files In Project]
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\RWEB_5.11.3.exe=Yes
+C:\Windows\System32\msvbvm60.dll=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Windows\System32\shfolder.dll=Yes
+C:\Windows\System32\hhctrl.ocx=Yes
+C:\Windows\System32\itss.dll=Yes
+C:\Windows\System32\itircl.dll=Yes
+C:\Windows\System32\hh.exe=Yes
+C:\Windows\System32\crpe32.dll=Yes
+C:\Program Files\Windows NT\Accessories\wordpad.exe=Yes
+C:\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=Yes
+C:\Program Files (x86)\Seagate Software\Report Designer Component\craxdrt.dll=Yes
+C:\Program Files (x86)\Common Files\System\Ole DB\oledb32.dll=Yes
+C:\Windows\SysWOW64\msbind.dll=Yes
+C:\Windows\SysWOW64\msstdfmt.dll=Yes
+C:\Program Files (x86)\Seagate Software\Viewers\activexviewer\crviewer.dll=Yes
+C:\Windows\SysWOW64\scrrun.dll=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msadox.dll=Yes
+C:\Program Files (x86)\Common Files\microsoft shared\OFFICE14\MSO.DLL=Yes
+C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=Yes
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIExport\PDSIExport.dll=Yes
+C:\Program Files (x86)\RWEB5\PDSISCalc.dll=Yes
+C:\Program Files (x86)\RWEB5\PDSILocaleSettings.dll=Yes
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\PDSIDiscuss.dll=Yes
+C:\Program Files (x86)\RWEB5\PDSIPaste.dll=Yes
+C:\Program Files (x86)\RWEB5\PDSISecurity2.dll=Yes
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\PDSIImport.dll=Yes
+C:\Windows\SysWOW64\CrypKeyCOM.dll=Yes
+C:\Windows\System32\msxml3.dll=Yes
+C:\Windows\SysWOW64\xadb8.ocx=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado27.tlb=Yes
+C:\RWeb InitialData\Rweb5\source\Utilities\Units\PDSIUOM.dll=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado26.tlb=Yes
+C:\Windows\System32\msflxgrd.ocx=Yes
+C:\Windows\System32\todg8.ocx=Yes
+C:\Windows\SysWOW64\tabctl32.ocx=Yes
+C:\Windows\SysWOW64\msmask32.ocx=Yes
+C:\Windows\SysWOW64\comdlg32.ocx=Yes
+C:\Windows\SysWOW64\richtx32.ocx=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\Windows\SysWOW64\mscomct2.ocx=Yes
+C:\Windows\SysWOW64\comct332.ocx=Yes
+C:\Windows\SysWOW64\MSCOMCTL.OCX=Yes
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\PDSIGraphing.ocx=Yes
+C:\Windows\SysWOW64\tdbg8.ocx=Yes
+
+[Package|Dep File 2|Configure Registry Files]
+Applicable=
+
+[Package|Dep File 2|Configure Remote Servers]
+Applicable=
+
+[Package|Dep File 2|Install Locations]
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\RWEB_5.11.3.exe=$(AppPath)
+C:\Windows\System32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Windows\System32\shfolder.dll=$(WinSysPath)
+C:\Windows\System32\hhctrl.ocx=$(WinSysPath)
+C:\Windows\System32\itss.dll=$(WinSysPath)
+C:\Windows\System32\itircl.dll=$(WinSysPath)
+C:\Windows\System32\hh.exe=$(WinSysPath)
+C:\Windows\System32\crpe32.dll=$(WinSysPath)
+C:\Program Files\Windows NT\Accessories\wordpad.exe=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=$(WinSysPath)
+C:\Program Files (x86)\Seagate Software\Report Designer Component\craxdrt.dll=$(ProgramFiles)\Seagate Software\Report Designer component
+C:\Program Files (x86)\Common Files\System\Ole DB\oledb32.dll=$(WinSysPath)
+C:\Windows\SysWOW64\msbind.dll=$(WinSysPath)
+C:\Windows\SysWOW64\msstdfmt.dll=$(WinSysPath)
+C:\Program Files (x86)\Seagate Software\Viewers\activexviewer\crviewer.dll=$(WinSysPath)
+C:\Windows\SysWOW64\scrrun.dll=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msadox.dll=$(CommonFilesSys)\ado
+C:\Program Files (x86)\Common Files\microsoft shared\OFFICE14\MSO.DLL=$(CommonFiles)\Microsoft Shared\OFFICE14
+C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=$(AppPath)
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIExport\PDSIExport.dll=$(WinSysPath)
+C:\Program Files (x86)\RWEB5\PDSISCalc.dll=$(WinSysPath)
+C:\Program Files (x86)\RWEB5\PDSILocaleSettings.dll=$(WinSysPath)
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\PDSIDiscuss.dll=$(WinSysPath)
+C:\Program Files (x86)\RWEB5\PDSIPaste.dll=$(WinSysPath)
+C:\Program Files (x86)\RWEB5\PDSISecurity2.dll=$(WinSysPath)
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\PDSIImport.dll=$(WinSysPath)
+C:\Windows\SysWOW64\CrypKeyCOM.dll=$(WinSysPath)
+C:\Windows\System32\msxml3.dll=$(WinSysPath)
+C:\Windows\SysWOW64\xadb8.ocx=$(WinSysPath)
+C:\Program Files (x86)\Common Files\System\ado\msado27.tlb=$(CommonFilesSys)\ado
+C:\RWeb InitialData\Rweb5\source\Utilities\Units\PDSIUOM.dll=$(AppPath)
+C:\Program Files (x86)\Common Files\System\ado\msado26.tlb=$(CommonFilesSys)\ado
+C:\Windows\System32\msflxgrd.ocx=$(WinSysPath)
+C:\Windows\System32\todg8.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\tabctl32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\msmask32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\comdlg32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\richtx32.ocx=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\Windows\SysWOW64\mscomct2.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\comct332.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSCOMCTL.OCX=$(WinSysPath)
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\PDSIGraphing.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\tdbg8.ocx=$(WinSysPath)
+
+[Package|Dep File 2|Configure Shared Files]
+Applicable=
+
+[Package|Dep File 2|DepFile]
+DepCabFile=RWEB_5.11.3.CAB
+DepCabRun=RWEB_5.11.3.INF
+
+[Package|Dep File 2|Package]
+PackageFolder=C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source
+ProjectFolder=C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source
+ServerSideCab=
+File1=C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\RWEB_5.11.3.DEP
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Standard Setup Package 2|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\Package
+
+[Package|Standard Setup Package 2|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package 2|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package 2|Files Found]
+PDSIQry.dll=C:\RWeb InitialData\Rweb6\REX\Source\RWebQry\PDSIQry.dll
+msado26.tlb=C:\Program Files (x86)\Common Files\System\ado\msado26.tlb
+RWEB-5.chm=C:\RWeb InitialData\Rweb5\Doc\Help\RWEB-5 Help\RWEB-5.chm
+RWEB-REX.chm=C:\RWeb InitialData\Rweb6\REX\Document\RWEB-REX.chm
+
+[Package|Standard Setup Package 2|Files Released]
+RWEB-REX.CHI=
+PDSIGraphing.CHI=
+RWEB-5.CHI=
+WORDPAD.EXE=
+
+[Package|Standard Setup Package 2|Missing Dependency Information]
+
+[Package|Standard Setup Package 2|Out-of-Date Dependency Information]
+C:\Windows\System32\MSCOMCTL.OCX=
+C:\RWeb InitialData\Rweb5\source\Utilities\Units\PDSIUOM.dll=
+C:\Windows\SysWOW64\scrrun.dll=
+C:\Windows\SysWOW64\msstdfmt.dll=
+
+[Package|Standard Setup Package 2|Files Added]
+
+[Package|Standard Setup Package 2|Files Removed]
+
+[Package|Standard Setup Package 2|Files In Project]
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\RWEB_5.11.3.exe=Yes
+C:\Windows\System32\msvbvm60.dll=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Windows\System32\shfolder.dll=Yes
+C:\Windows\System32\hhctrl.ocx=Yes
+C:\Windows\System32\itss.dll=Yes
+C:\Windows\System32\itircl.dll=Yes
+C:\Windows\System32\hh.exe=Yes
+C:\Windows\System32\crpe32.dll=Yes
+C:\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=Yes
+C:\Program Files (x86)\Seagate Software\Report Designer Component\craxdrt.dll=Yes
+C:\Program Files (x86)\Common Files\System\Ole DB\oledb32.dll=Yes
+C:\Windows\SysWOW64\msbind.dll=Yes
+C:\Windows\SysWOW64\msstdfmt.dll=Yes
+C:\Program Files (x86)\Seagate Software\Viewers\activexviewer\crviewer.dll=Yes
+C:\Windows\SysWOW64\scrrun.dll=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msadox.dll=Yes
+C:\Program Files (x86)\Common Files\microsoft shared\OFFICE14\MSO.DLL=Yes
+C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=Yes
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIExport\PDSIExport.dll=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado26.tlb=Yes
+C:\Windows\System32\xadb8.ocx=Yes
+C:\RWeb InitialData\Rweb5\source\Utilities\Units\PDSIUOM.dll=Yes
+C:\Windows\System32\msflxgrd.ocx=Yes
+C:\Windows\System32\todg8.ocx=Yes
+C:\Windows\System32\tdbg8.ocx=Yes
+C:\Windows\System32\comdlg32.ocx=Yes
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIPaste\PDSIPaste.dll=Yes
+C:\Windows\System32\xarraydb.ocx=Yes
+C:\Windows\System32\MSCOMCTL.OCX=Yes
+C:\Windows\System32\tdbg6.ocx=Yes
+C:\Windows\SysWOW64\CrypKeyCOM.dll=Yes
+C:\Windows\System32\msxml3.dll=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado27.tlb=Yes
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIDiscuss\PDSIDiscuss.dll=Yes
+C:\Windows\System32\richtx32.ocx=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\RWeb InitialData\Rweb5\Doc\Help\RWEB-5 Help\RWEB-5.chm=Yes
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIImport\PDSIImport.dll=Yes
+C:\RWeb InitialData\Rweb5\source\Utilities\Login\PDSISecurity2.dll=Yes
+C:\Windows\System32\activeds.tlb=Yes
+C:\RWeb InitialData\Rweb6\REX\Source\RWebQry\PDSIQry.dll=Yes
+C:\Windows\System32\msadodc.ocx=Yes
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSISCALC\PDSISCalc.dll=Yes
+C:\RWeb InitialData\Rweb5\source\Utilities\Locale\PDSILocaleSettings.dll=Yes
+C:\Windows\SysWOW64\tabctl32.ocx=Yes
+C:\Windows\SysWOW64\msmask32.ocx=Yes
+C:\Windows\SysWOW64\mscomct2.ocx=Yes
+C:\Windows\SysWOW64\comct332.ocx=Yes
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIGraphing\PDSIGraphing.ocx=Yes
+C:\Windows\System32\comctl32.dll=Yes
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIGraphing\PDSIGraphing.chm=Yes
+C:\Windows\System32\msstkprp.dll=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Windows\System32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\RWeb InitialData\Rweb6\REX\Document\RWEB-REX.chm=Yes
+
+[Package|Standard Setup Package 2|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package 2|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package 2|Install Locations]
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\RWEB_5.11.3.exe=$(AppPath)
+C:\Windows\System32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Windows\System32\shfolder.dll=$(WinSysPath)
+C:\Windows\System32\hhctrl.ocx=$(WinSysPath)
+C:\Windows\System32\itss.dll=$(WinSysPath)
+C:\Windows\System32\itircl.dll=$(WinSysPath)
+C:\Windows\System32\hh.exe=$(WinSysPath)
+C:\Windows\System32\crpe32.dll=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=$(WinSysPath)
+C:\Program Files (x86)\Seagate Software\Report Designer Component\craxdrt.dll=$(ProgramFiles)\Seagate Software\Report Designer component
+C:\Program Files (x86)\Common Files\System\Ole DB\oledb32.dll=$(WinSysPath)
+C:\Windows\SysWOW64\msbind.dll=$(WinSysPath)
+C:\Windows\SysWOW64\msstdfmt.dll=$(WinSysPath)
+C:\Program Files (x86)\Seagate Software\Viewers\activexviewer\crviewer.dll=$(WinSysPath)
+C:\Windows\SysWOW64\scrrun.dll=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msadox.dll=$(CommonFilesSys)\ado
+C:\Program Files (x86)\Common Files\microsoft shared\OFFICE14\MSO.DLL=$(CommonFiles)\Microsoft Shared\OFFICE14
+C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=$(AppPath)
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIExport\PDSIExport.dll=$(AppPath)
+C:\Program Files (x86)\Common Files\System\ado\msado26.tlb=$(CommonFilesSys)\ado
+C:\Windows\System32\xadb8.ocx=$(WinSysPath)
+C:\RWeb InitialData\Rweb5\source\Utilities\Units\PDSIUOM.dll=$(AppPath)
+C:\Windows\System32\msflxgrd.ocx=$(WinSysPath)
+C:\Windows\System32\todg8.ocx=$(WinSysPath)
+C:\Windows\System32\tdbg8.ocx=$(WinSysPath)
+C:\Windows\System32\comdlg32.ocx=$(WinSysPath)
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIPaste\PDSIPaste.dll=$(AppPath)
+C:\Windows\System32\xarraydb.ocx=$(WinSysPath)
+C:\Windows\System32\MSCOMCTL.OCX=$(WinSysPath)
+C:\Windows\System32\tdbg6.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\CrypKeyCOM.dll=$(WinSysPath)
+C:\Windows\System32\msxml3.dll=$(WinSysPath)
+C:\Program Files (x86)\Common Files\System\ado\msado27.tlb=$(CommonFilesSys)\ado
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIDiscuss\PDSIDiscuss.dll=$(AppPath)
+C:\Windows\System32\richtx32.ocx=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\RWeb InitialData\Rweb5\Doc\Help\RWEB-5 Help\RWEB-5.chm=$(AppPath)
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIImport\PDSIImport.dll=$(AppPath)
+C:\RWeb InitialData\Rweb5\source\Utilities\Login\PDSISecurity2.dll=$(AppPath)
+C:\Windows\System32\activeds.tlb=$(WinSysPath)
+C:\RWeb InitialData\Rweb6\REX\Source\RWebQry\PDSIQry.dll=$(AppPath)
+C:\Windows\System32\msadodc.ocx=$(WinSysPath)
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSISCALC\PDSISCalc.dll=$(AppPath)
+C:\RWeb InitialData\Rweb5\source\Utilities\Locale\PDSILocaleSettings.dll=$(AppPath)
+C:\Windows\SysWOW64\tabctl32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\msmask32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\mscomct2.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\comct332.ocx=$(WinSysPath)
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIGraphing\PDSIGraphing.ocx=$(AppPath)
+C:\Windows\System32\comctl32.dll=$(WinSysPath)
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIGraphing\PDSIGraphing.chm=$(AppPath)
+C:\Windows\System32\msstkprp.dll=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\Windows\System32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\RWeb InitialData\Rweb6\REX\Document\RWEB-REX.chm=$(AppPath)
+
+[Package|Standard Setup Package 2|Configure Shared Files]
+Applicable=Yes
+C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\RWEB_5.11.3.exe=No
+C:\Program Files (x86)\Seagate Software\Report Designer Component\craxdrt.dll=No
+C:\Program Files (x86)\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=No
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIExport\PDSIExport.dll=No
+C:\RWeb InitialData\Rweb5\source\Utilities\Units\PDSIUOM.dll=No
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIPaste\PDSIPaste.dll=No
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIDiscuss\PDSIDiscuss.dll=No
+C:\RWeb InitialData\Rweb5\Doc\Help\RWEB-5 Help\RWEB-5.chm=No
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIImport\PDSIImport.dll=No
+C:\RWeb InitialData\Rweb5\source\Utilities\Login\PDSISecurity2.dll=No
+C:\RWeb InitialData\Rweb6\REX\Source\RWebQry\PDSIQry.dll=No
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSISCALC\PDSISCalc.dll=No
+C:\RWeb InitialData\Rweb5\source\Utilities\Locale\PDSILocaleSettings.dll=No
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIGraphing\PDSIGraphing.ocx=No
+C:\RWeb InitialData\Rweb5\source\Utilities\PDSIGraphing\PDSIGraphing.chm=No
+C:\RWeb InitialData\Rweb6\REX\Document\RWEB-REX.chm=No
+
+[Package|Standard Setup Package 2|Distribution]
+Type=single
+Size=
+Title=R-WEB
+
+[Package|Standard Setup Package 2|Package]
+PackageFolder=C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\Package
+ProjectFolder=C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source
+ServerSideCab=
+File1=C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\Package\setup.exe
+File2=C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\Package\Setup.Lst
+File3=C:\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\Package\RWEB_5.11.3.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|Standard Setup Package 2|IconGroups]
+Group0=R-WEB
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Standard Setup Package 2|R-WEB]
+Icon1=RWEB_5.11.3.exe
+Title1=R-WEB
+StartIn1=$(AppPath)
+Key1=Icon1
+
+
+[Package|Standard Setup Package 3|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=c:\RWEBDist
+
+[Package|Standard Setup Package 3|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package 3|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package 3|Files Found]
+crpe32.dll=C:\Program Files\Business Objects\Common\2.8\bin\crpe32.dll
+msado26.tlb=C:\Program Files\Common Files\System\ado\msado26.tlb
+PDSIGraphing.chm=\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSIGraphing\PDSIGraphing.chm
+PDSIQry.dll=\\tsclient\C\RWeb InitialData\Rweb6\REX\Source\RWebQry\PDSIQry.dll
+RWEB-5.chm=\\tsclient\C\RWeb InitialData\Rweb5\Doc\Help\RWEB-5 Help\RWEB-5.chm
+RWEB-REX.chm=\\tsclient\C\RWeb InitialData\Rweb6\REX\Document\RWEB-REX.chm
+tdbg6.ocx=\\tsclient\C\Windows\SysWOW64\tdbg6.ocx
+
+[Package|Standard Setup Package 3|Files Released]
+RWEB-REX.CHI=
+RWEB-5.CHI=
+PDSIGraphing.CHI=
+WORDPAD.EXE=
+
+[Package|Standard Setup Package 3|Missing Dependency Information]
+C:\Program Files\Common Files\System\ado\msado26.tlb=
+C:\Program Files\Business Objects\Common\2.8\bin\crpe32.dll=
+C:\WINDOWS\system32\activeds.tlb=
+C:\Program Files\Common Files\System\ado\msado27.tlb=
+C:\WINDOWS\system32\msxml3.dll=
+C:\Program Files\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=
+C:\Program Files\Common Files\Microsoft Shared\Office10\MSO.DLL=
+C:\WINDOWS\system32\msstdfmt.dll=
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=
+\\tsclient\C\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=
+C:\WINDOWS\system32\shfolder.dll=
+C:\WINDOWS\system32\crviewer.dll=
+C:\Program Files\Common Files\Seagate Software\craxdrt.dll=
+C:\Program Files\Microsoft Office\OFFICE11\MSWORD.OLB=
+
+[Package|Standard Setup Package 3|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\comctl32.dll=
+C:\WINDOWS\system32\COMCT332.OCX=
+C:\WINDOWS\system32\msmask32.ocx=
+C:\WINDOWS\system32\MSCOMCTL.OCX=
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\Units\PDSIUOM.dll=
+C:\WINDOWS\system32\scrrun.dll=
+C:\RWEBSource\PDSISecurity2\PDSISecurity2.dll=
+C:\RWEBSource\PDSIUOM\PDSIUOM.dll=
+
+[Package|Standard Setup Package 3|Files Added]
+
+[Package|Standard Setup Package 3|Files Removed]
+
+[Package|Standard Setup Package 3|Files In Project]
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\shfolder.dll=Yes
+C:\WINDOWS\system32\hhctrl.ocx=Yes
+C:\WINDOWS\system32\itss.dll=Yes
+C:\WINDOWS\system32\itircl.dll=Yes
+C:\WINDOWS\hh.exe=Yes
+C:\Program Files\Business Objects\Common\2.8\bin\crpe32.dll=Yes
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=Yes
+C:\WINDOWS\system32\MSBIND.DLL=Yes
+C:\WINDOWS\system32\msstdfmt.dll=Yes
+C:\WINDOWS\system32\scrrun.dll=Yes
+C:\WINDOWS\system32\msvcrt.dll=Yes
+C:\Program Files\Common Files\Microsoft Shared\Office10\MSO.DLL=Yes
+C:\Program Files\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=Yes
+C:\Program Files\Common Files\System\ado\msado26.tlb=Yes
+C:\WINDOWS\system32\COMDLG32.OCX=Yes
+C:\WINDOWS\system32\MSCOMCTL.OCX=Yes
+C:\WINDOWS\system32\msxml3.dll=Yes
+C:\Program Files\Common Files\System\ado\msado27.tlb=Yes
+C:\WINDOWS\system32\RICHTX32.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+\\tsclient\C\RWeb InitialData\Rweb5\Doc\Help\RWEB-5 Help\RWEB-5.chm=Yes
+C:\WINDOWS\system32\MSFLXGRD.OCX=Yes
+C:\WINDOWS\system32\activeds.tlb=Yes
+\\tsclient\C\RWeb InitialData\Rweb6\REX\Source\RWebQry\PDSIQry.dll=Yes
+C:\WINDOWS\system32\MSADODC.OCX=Yes
+C:\WINDOWS\system32\TABCTL32.OCX=Yes
+C:\WINDOWS\system32\msmask32.ocx=Yes
+C:\WINDOWS\system32\MSCOMCT2.OCX=Yes
+C:\WINDOWS\system32\COMCT332.OCX=Yes
+C:\WINDOWS\system32\comctl32.dll=Yes
+C:\WINDOWS\system32\msstkprp.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+\\tsclient\C\RWeb InitialData\Rweb6\REX\Document\RWEB-REX.chm=Yes
+C:\RWEBSource\RWEB\RWEB_5.11.3.exe=Yes
+C:\Program Files\Microsoft Office\OFFICE11\MSWORD.OLB=Yes
+C:\Program Files\Common Files\Seagate Software\craxdrt.dll=Yes
+C:\WINDOWS\system32\crviewer.dll=Yes
+C:\Program Files\Common Files\System\ado\msadox.dll=Yes
+C:\RWEBSource\PDSIExport\PDSIExport.dll=Yes
+C:\WINDOWS\system32\xadb8.ocx=Yes
+C:\RWEBSource\PDSIUOM\PDSIUOM.dll=Yes
+C:\WINDOWS\system32\tdbg8.ocx=Yes
+C:\RWEBSource\PDSIPaste\PDSIPaste.dll=Yes
+C:\RWEBSource\PDSIDiscuss\PDSIDiscuss.dll=Yes
+C:\RWEBSource\PDSIImport\PDSIImport.dll=Yes
+C:\RWEBSource\PDSILocaleSettings\PDSILocaleSettings.dll=Yes
+C:\RWEBSource\PDSISecurity2\PDSISecurity2.dll=Yes
+C:\WINDOWS\system32\todg8.ocx=Yes
+C:\RWEBSource\PDSISCALC\PDSISCalc.dll=Yes
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.ocx=Yes
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.chm=Yes
+
+[Package|Standard Setup Package 3|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package 3|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package 3|Install Locations]
+\\tsclient\C\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\RWEB_5.11.3.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\shfolder.dll=$(WinSysPath)
+C:\WINDOWS\system32\hhctrl.ocx=$(WinSysPath)
+C:\WINDOWS\system32\itss.dll=$(WinSysPath)
+C:\WINDOWS\system32\itircl.dll=$(WinSysPath)
+C:\WINDOWS\hh.exe=$(WinSysPath)
+C:\Program Files\Business Objects\Common\2.8\bin\crpe32.dll=$(WinSysPath)
+\\tsclient\C\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=$(WinSysPath)
+\\tsclient\C\Program Files (x86)\Seagate Software\Report Designer Component\craxdrt.dll=$(ProgramFiles)\Seagate Software\Report Designer component
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=$(WinSysPath)
+C:\WINDOWS\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINDOWS\system32\msstdfmt.dll=$(WinSysPath)
+\\tsclient\C\Program Files (x86)\Seagate Software\Viewers\activexviewer\crviewer.dll=$(WinSysPath)
+C:\WINDOWS\system32\scrrun.dll=$(WinSysPath)
+C:\WINDOWS\system32\msvcrt.dll=$(WinSysPathSysFile)
+\\tsclient\C\Program Files (x86)\Common Files\System\ado\msadox.dll=$(CommonFilesSys)\ado
+C:\Program Files\Common Files\Microsoft Shared\Office10\MSO.DLL=$(WinSysPath)
+C:\Program Files\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=$(AppPath)
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSIExport\PDSIExport.dll=$(AppPath)
+C:\Program Files\Common Files\System\ado\msado26.tlb=$(WinSysPath)
+\\tsclient\C\Windows\SysWOW64\xadb8.ocx=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\Units\PDSIUOM.dll=$(AppPath)
+\\tsclient\C\Windows\SysWOW64\tdbg8.ocx=$(WinSysPath)
+C:\WINDOWS\system32\COMDLG32.OCX=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSIPaste\PDSIPaste.dll=$(AppPath)
+\\tsclient\C\Windows\SysWOW64\xarraydb.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMCTL.OCX=$(WinSysPath)
+\\tsclient\C\Windows\SysWOW64\tdbg6.ocx=$(WinSysPath)
+\\tsclient\C\Windows\SysWOW64\CrypKeyCOM.dll=$(WinSysPath)
+C:\WINDOWS\system32\msxml3.dll=$(WinSysPath)
+C:\Program Files\Common Files\System\ado\msado27.tlb=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSIDiscuss\PDSIDiscuss.dll=$(AppPath)
+C:\WINDOWS\system32\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+\\tsclient\C\RWeb InitialData\Rweb5\Doc\Help\RWEB-5 Help\RWEB-5.chm=$(AppPath)
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSIImport\PDSIImport.dll=$(AppPath)
+C:\WINDOWS\system32\MSFLXGRD.OCX=$(WinSysPath)
+\\tsclient\C\Windows\SysWOW64\todg8.ocx=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\Login\PDSISecurity2.dll=$(AppPath)
+C:\WINDOWS\system32\activeds.tlb=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb6\REX\Source\RWebQry\PDSIQry.dll=$(AppPath)
+C:\WINDOWS\system32\MSADODC.OCX=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSISCALC\PDSISCalc.dll=$(AppPath)
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\Locale\PDSILocaleSettings.dll=$(AppPath)
+C:\WINDOWS\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\msmask32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\system32\COMCT332.OCX=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\PDSIGraphing.ocx=$(AppPath)
+C:\WINDOWS\system32\comctl32.dll=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSIGraphing\PDSIGraphing.chm=$(AppPath)
+C:\WINDOWS\system32\msstkprp.dll=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+\\tsclient\C\RWeb InitialData\Rweb6\REX\Document\RWEB-REX.chm=$(AppPath)
+C:\RWEBSource\RWEB\RWEB_5.11.3.exe=$(AppPath)
+C:\Program Files\Microsoft Office\OFFICE11\MSWORD.OLB=$(WinSysPath)
+C:\Program Files\Common Files\Seagate Software\craxdrt.dll=$(WinSysPath)
+C:\WINDOWS\system32\crviewer.dll=$(WinSysPath)
+C:\Program Files\Common Files\System\ado\msadox.dll=$(WinSysPath)
+C:\RWEBSource\PDSIExport\PDSIExport.dll=$(AppPath)
+C:\WINDOWS\system32\xadb8.ocx=$(WinSysPath)
+C:\RWEBSource\PDSIUOM\PDSIUOM.dll=$(AppPath)
+C:\WINDOWS\system32\tdbg8.ocx=$(WinSysPath)
+C:\RWEBSource\PDSIPaste\PDSIPaste.dll=$(AppPath)
+C:\RWEBSource\PDSIDiscuss\PDSIDiscuss.dll=$(AppPath)
+C:\RWEBSource\PDSIImport\PDSIImport.dll=$(AppPath)
+C:\RWEBSource\PDSILocaleSettings\PDSILocaleSettings.dll=$(AppPath)
+C:\RWEBSource\PDSISecurity2\PDSISecurity2.dll=$(AppPath)
+C:\WINDOWS\system32\todg8.ocx=$(WinSysPath)
+C:\RWEBSource\PDSISCALC\PDSISCalc.dll=$(AppPath)
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.ocx=$(AppPath)
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.chm=$(AppPath)
+
+[Package|Standard Setup Package 3|Configure Shared Files]
+Applicable=Yes
+\\tsclient\C\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\RWEB_5.11.3.exe=No
+\\tsclient\C\Program Files (x86)\Seagate Software\Report Designer Component\craxdrt.dll=No
+C:\Program Files\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=No
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSIExport\PDSIExport.dll=No
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\Units\PDSIUOM.dll=No
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSIPaste\PDSIPaste.dll=No
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSIDiscuss\PDSIDiscuss.dll=No
+\\tsclient\C\RWeb InitialData\Rweb5\Doc\Help\RWEB-5 Help\RWEB-5.chm=No
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSIImport\PDSIImport.dll=No
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\Login\PDSISecurity2.dll=No
+\\tsclient\C\RWeb InitialData\Rweb6\REX\Source\RWebQry\PDSIQry.dll=No
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSISCALC\PDSISCalc.dll=No
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\Locale\PDSILocaleSettings.dll=No
+\\tsclient\C\RWeb InitialData\Rweb5\source\RWEB-5_PDSI\RWEB_SQL\Source\PDSIGraphing.ocx=No
+\\tsclient\C\RWeb InitialData\Rweb5\source\Utilities\PDSIGraphing\PDSIGraphing.chm=No
+\\tsclient\C\RWeb InitialData\Rweb6\REX\Document\RWEB-REX.chm=No
+C:\RWEBSource\RWEB\RWEB_5.11.3.exe=No
+C:\RWEBSource\PDSIExport\PDSIExport.dll=No
+C:\RWEBSource\PDSIUOM\PDSIUOM.dll=No
+C:\RWEBSource\PDSIPaste\PDSIPaste.dll=No
+C:\RWEBSource\PDSIDiscuss\PDSIDiscuss.dll=No
+C:\RWEBSource\PDSIImport\PDSIImport.dll=No
+C:\RWEBSource\PDSILocaleSettings\PDSILocaleSettings.dll=No
+C:\RWEBSource\PDSISecurity2\PDSISecurity2.dll=No
+C:\RWEBSource\PDSISCALC\PDSISCalc.dll=No
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.ocx=No
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.chm=No
+
+[Package|Standard Setup Package 3|Distribution]
+Type=single
+Size=
+Title=R-WEB
+
+[Package|Standard Setup Package 3|IconGroups]
+Group0=R-WEB
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Standard Setup Package 3|R-WEB]
+Icon1=RWEB_5.11.3.exe
+Title1=R-WEB
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Standard Setup Package 3|Package]
+PackageFolder=c:\RWEBDist
+ProjectFolder=C:\RWEBSource\RWEB
+ServerSideCab=
+File1=c:\RWEBDist\setup.exe
+File2=c:\RWEBDist\Setup.Lst
+File3=c:\RWEBDist\RWEB_5.11.3.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Standard Setup Package 4|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\RWEBDist
+
+[Package|Standard Setup Package 4|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package 4|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package 4|Files Found]
+msado26.tlb=C:\Program Files\Common Files\System\ado\msado26.tlb
+PDSIQry.dll=C:\RWEBSource\PDSIQry\PDSIQry.dll
+PDSIExport.dll=C:\RWEBSource\PDSIExport\PDSIExport.dll
+PDSIGraphing.chm=C:\RWEBSource\PDSIGraphing\PDSIGraphing.chm
+PDSIPaste.dll=C:\RWEBSource\PDSIPaste\PDSIPaste.dll
+craxdrt.dll=C:\RWEBDist\Support\craxdrt.dll
+craxddrt.dll=\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Report Designer Component\craxddrt.dll
+crviewer.dll=\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\System Folder\crviewer.dll
+
+[Package|Standard Setup Package 4|Files Released]
+RWEB-REX.chm=
+PDSIGraphing.CHI=
+RWEB-5.chm=
+WORDPAD.EXE=
+crpe32.dll=
+
+[Package|Standard Setup Package 4|Missing Dependency Information]
+C:\Program Files\Common Files\System\ado\msado26.tlb=
+C:\Program Files\Business Objects\Common\2.8\bin\crpe32.dll=
+C:\WINDOWS\system32\todg8.ocx=
+C:\WINDOWS\system32\activeds.tlb=
+C:\Program Files\Common Files\System\ado\msado27.tlb=
+C:\WINDOWS\system32\msxml3.dll=
+C:\WINDOWS\system32\xadb8.ocx=
+C:\Program Files\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=
+C:\Program Files\Common Files\Microsoft Shared\Office10\MSO.DLL=
+C:\Program Files\Common Files\System\ado\msadox.dll=
+C:\WINDOWS\system32\crviewer.dll=
+C:\WINDOWS\system32\msstdfmt.dll=
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=
+C:\Program Files\Common Files\Seagate Software\craxdrt.dll=
+C:\Program Files\Microsoft Office\OFFICE11\MSWORD.OLB=
+C:\WINDOWS\system32\shfolder.dll=
+C:\WINDOWS\system32\todgub8.dll=
+C:\Program Files\RWEB5\PDSIGraphing.ocx=
+C:\WINDOWS\system32\tdbg8.ocx=
+C:\Program Files\RWEB5\PDSIPaste.dll=
+C:\Program Files\RWEB5\PDSIExport.dll=
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=
+C:\WINDOWS\system32\crpe32.dll=
+C:\RWEBDist\Support\craxdrt.dll=
+C:\RWEBDist\Support\crviewer.dll=
+C:\RWEBSource\PDSIUtility\PDSIUtility.dll=
+C:\RWEBSource\RWEB\crviewer.dll=
+C:\RWEBSource\RWEB\craxdrt.dll=
+C:\RWEBSource\RWEB\craxddrt.dll=
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\System Folder\crviewer.dll=
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Report Designer Component\craxddrt.dll=
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Shared\crtslv.dll=
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Shared\ExportModeller.dll=
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Shared\s2sqlprs.dll=
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.ocx=
+C:\RWEBSource\RWEB_LicenseMgr\CrypKeyCOM.dll=
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\cks.exe=
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\CRYP95f.dll=
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\SETUPEX.EXE=
+C:\RWEBSource\PDSIReport\PDSIReport.dll=
+
+[Package|Standard Setup Package 4|Out-of-Date Dependency Information]
+C:\RWEBSource\PDSIQry\PDSIQry.dll=
+C:\WINDOWS\system32\comctl32.dll=
+C:\WINDOWS\system32\COMCT332.OCX=
+C:\WINDOWS\system32\msmask32.ocx=
+C:\RWEBSource\PDSISecurity2\PDSISecurity2.dll=
+C:\WINDOWS\system32\MSCOMCTL.OCX=
+C:\RWEBSource\PDSIUOM\PDSIUOM.dll=
+C:\WINDOWS\system32\scrrun.dll=
+C:\WINDOWS\system32\mscomct2.ocx=
+C:\WINDOWS\system32\tabctl32.ocx=
+C:\WINDOWS\system32\msflxgrd.ocx=
+C:\WINDOWS\system32\comdlg32.ocx=
+C:\WINDOWS\system32\RICHTX32.OCX=
+C:\WINDOWS\system32\msbind.dll=
+
+[Package|Standard Setup Package 4|Files Added]
+c:\windows\system32\todgub8.dll=
+craxddrt.dll=
+\\tsclient\c\rweb initialdata\rweb5\installshield project\required files\programfilesfolder\seagate software\shared\crtslv.dll=
+\\tsclient\c\rweb initialdata\rweb5\installshield project\required files\programfilesfolder\seagate software\shared\exportmodeller.dll=
+\\tsclient\c\rweb initialdata\rweb5\installshield project\required files\programfilesfolder\seagate software\shared\s2sqlprs.dll=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\ck16rmv.exe=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\cks.exe=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\crp9516f.dll=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\crp32001.ngn=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\cryp95f.dll=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\hdsn1.dll=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\remlic.bat=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\setupex.exe=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\system32\crp32dll.dll=
+
+[Package|Standard Setup Package 4|Files Removed]
+c:\program files\rweb5\pdsiexport.dll=
+c:\program files\rweb5\pdsigraphing.ocx=
+c:\program files\rweb5\pdsipaste.dll=
+c:\rwebsource\rweb\craxddrt.dll=
+c:\rwebsource\rweb\craxdrt.dll=
+c:\rwebsource\rweb\crviewer.dll=
+\\tsclient\c\rweb initialdata\rweb5\installshield project\required files\programfilesfolder\seagate software\report designer component\craxddrt.dll=
+c:\program files\seagate software\report designer component\craxdrt.dll=
+\\tsclient\c\rweb initialdata\rweb5\installshield project\required files\programfilesfolder\seagate software\shared\crtslv.dll=
+c:\program files\seagate software\viewers\activexviewer\crviewer.dll=
+\\tsclient\c\rweb initialdata\rweb5\installshield project\required files\programfilesfolder\seagate software\shared\s2sqlprs.dll=
+c:\rwebsource\rweb\pdsigraphing.ocx=
+\\tsclient\c\rweb initialdata\rweb5\installshield project\required files\programfilesfolder\seagate software\shared\exportmodeller.dll=
+c:\windows\system32\crpe32.dll=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\cryp95f.dll=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\ck16rmv.exe=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\system32\crp32dll.dll=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\crp9516f.dll=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\hdsn1.dll=
+c:\rwebinitialdata\rweb5\cd image\r-web_5\crypkey6\program files\rweb5\remlic.bat=
+
+[Package|Standard Setup Package 4|Files In Project]
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\shfolder.dll=Yes
+C:\WINDOWS\system32\hhctrl.ocx=Yes
+C:\WINDOWS\system32\itss.dll=Yes
+C:\WINDOWS\system32\itircl.dll=Yes
+C:\WINDOWS\hh.exe=Yes
+C:\Program Files\Microsoft Office\OFFICE11\MSWORD.OLB=Yes
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=Yes
+C:\WINDOWS\system32\MSBIND.DLL=Yes
+C:\WINDOWS\system32\msstdfmt.dll=Yes
+C:\WINDOWS\system32\scrrun.dll=Yes
+C:\WINDOWS\system32\msvcrt.dll=Yes
+C:\Program Files\Common Files\System\ado\msadox.dll=Yes
+C:\Program Files\Common Files\Microsoft Shared\Office10\MSO.DLL=Yes
+C:\Program Files\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=Yes
+C:\Program Files\Common Files\System\ado\msado26.tlb=Yes
+C:\WINDOWS\system32\xadb8.ocx=Yes
+C:\RWEBSource\PDSIUOM\PDSIUOM.dll=Yes
+C:\WINDOWS\system32\tdbg8.ocx=Yes
+C:\WINDOWS\system32\COMDLG32.OCX=Yes
+C:\WINDOWS\system32\MSCOMCTL.OCX=Yes
+C:\WINDOWS\system32\msxml3.dll=Yes
+C:\Program Files\Common Files\System\ado\msado27.tlb=Yes
+C:\RWEBSource\PDSIDiscuss\PDSIDiscuss.dll=Yes
+C:\WINDOWS\system32\RICHTX32.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\RWEBSource\PDSIImport\PDSIImport.dll=Yes
+C:\RWEBSource\PDSILocaleSettings\PDSILocaleSettings.dll=Yes
+C:\RWEBSource\PDSISecurity2\PDSISecurity2.dll=Yes
+C:\WINDOWS\system32\activeds.tlb=Yes
+C:\RWEBSource\PDSIQry\PDSIQry.dll=Yes
+C:\WINDOWS\system32\MSADODC.OCX=Yes
+C:\WINDOWS\system32\todg8.ocx=Yes
+C:\RWEBSource\PDSISCALC\PDSISCalc.dll=Yes
+C:\WINDOWS\system32\MSFLXGRD.OCX=Yes
+C:\WINDOWS\system32\TABCTL32.OCX=Yes
+C:\WINDOWS\system32\msmask32.ocx=Yes
+C:\WINDOWS\system32\MSCOMCT2.OCX=Yes
+C:\WINDOWS\system32\COMCT332.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\WINDOWS\system32\todgub8.dll=Yes
+C:\RWEBSource\PDSIExport\PDSIExport.dll=Yes
+C:\RWEBSource\PDSIPaste\PDSIPaste.dll=Yes
+C:\RWEBSource\RWEB\PDSIGraphing.ocx=No
+C:\WINDOWS\system32\comctl32.dll=Yes
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.chm=Yes
+C:\WINDOWS\system32\msstkprp.dll=Yes
+C:\RWEBSource\PDSIUtility\PDSIUtility.dll=Yes
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Report Designer Component\craxddrt.dll=Yes
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Shared\crtslv.dll=No
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Shared\ExportModeller.dll=No
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Shared\s2sqlprs.dll=No
+C:\WINDOWS\system32\crpe32.dll=No
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=No
+C:\Program Files\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=No
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.ocx=Yes
+C:\RWEBSource\RWEB\RWEB.EXE=Yes
+C:\RWEBSource\RWEB_LicenseMgr\CrypKeyCOM.dll=Yes
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\CK16rmv.exe=No
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\cks.exe=Yes
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\CRP9516f.dll=No
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\CRP32001.NGN=Yes
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\CRYP95f.dll=No
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\HDSN1.dll=No
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\remlic.bat=No
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\SETUPEX.EXE=Yes
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\System32\CRP32DLL.DLL=No
+C:\RWEBSource\PDSIReport\PDSIReport.dll=Yes
+
+[Package|Standard Setup Package 4|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package 4|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package 4|Install Locations]
+C:\RWEBSource\RWEB\RWEB_5.11.3.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\shfolder.dll=$(WinSysPath)
+C:\WINDOWS\system32\hhctrl.ocx=$(WinSysPath)
+C:\WINDOWS\system32\itss.dll=$(WinSysPath)
+C:\WINDOWS\system32\itircl.dll=$(WinSysPath)
+C:\WINDOWS\hh.exe=$(WinSysPath)
+C:\Program Files\Business Objects\Common\2.8\bin\crpe32.dll=$(WinSysPath)
+C:\Program Files\Microsoft Office\OFFICE11\MSWORD.OLB=$(WinSysPath)
+C:\Program Files\Common Files\Seagate Software\craxdrt.dll=$(WinSysPath)
+C:\Program Files\Common Files\System\Ole DB\oledb32.dll=$(WinSysPath)
+C:\WINDOWS\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINDOWS\system32\msstdfmt.dll=$(WinSysPath)
+C:\WINDOWS\system32\crviewer.dll=$(WinSysPath)
+C:\WINDOWS\system32\scrrun.dll=$(WinSysPath)
+C:\WINDOWS\system32\msvcrt.dll=$(WinSysPathSysFile)
+C:\Program Files\Common Files\System\ado\msadox.dll=$(WinSysPath)
+C:\Program Files\Common Files\Microsoft Shared\Office10\MSO.DLL=$(WinSysPath)
+C:\Program Files\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=$(AppPath)
+C:\RWEBSource\PDSIExport\PDSIExport.dll=$(AppPath)
+C:\Program Files\Common Files\System\ado\msado26.tlb=$(WinSysPath)
+C:\WINDOWS\system32\xadb8.ocx=$(WinSysPath)
+C:\RWEBSource\PDSIUOM\PDSIUOM.dll=$(AppPath)
+C:\WINDOWS\system32\tdbg8.ocx=$(WinSysPath)
+C:\WINDOWS\system32\COMDLG32.OCX=$(WinSysPath)
+C:\RWEBSource\PDSIPaste\PDSIPaste.dll=$(AppPath)
+C:\WINDOWS\system32\MSCOMCTL.OCX=$(WinSysPath)
+C:\WINDOWS\system32\msxml3.dll=$(WinSysPath)
+C:\Program Files\Common Files\System\ado\msado27.tlb=$(WinSysPath)
+C:\RWEBSource\PDSIDiscuss\PDSIDiscuss.dll=$(AppPath)
+C:\WINDOWS\system32\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\RWEBSource\PDSIImport\PDSIImport.dll=$(AppPath)
+C:\RWEBSource\PDSILocaleSettings\PDSILocaleSettings.dll=$(AppPath)
+C:\RWEBSource\PDSISecurity2\PDSISecurity2.dll=$(AppPath)
+C:\WINDOWS\system32\activeds.tlb=$(WinSysPath)
+C:\RWEBSource\PDSIQry\PDSIQry.dll=$(AppPath)
+C:\WINDOWS\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\system32\todg8.ocx=$(WinSysPath)
+C:\RWEBSource\PDSISCALC\PDSISCalc.dll=$(AppPath)
+C:\WINDOWS\system32\MSFLXGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\msmask32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\system32\COMCT332.OCX=$(WinSysPath)
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.ocx=$(AppPath)
+C:\WINDOWS\system32\comctl32.dll=$(WinSysPath)
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.chm=$(AppPath)
+C:\WINDOWS\system32\msstkprp.dll=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\WINDOWS\system32\todgub8.dll=$(WinSysPath)
+C:\WINDOWS\system32\crpe32.dll=$(AppPath)
+C:\Program Files\Seagate Software\Report Designer Component\craxdrt.dll=$(WinSysPath)
+C:\Program Files\Seagate Software\Viewers\activexviewer\crviewer.dll=$(WinSysPath)
+C:\Program Files\RWEB5\PDSIExport.dll=$(AppPath)
+C:\Program Files\RWEB5\PDSIPaste.dll=$(AppPath)
+C:\Program Files\RWEB5\PDSIGraphing.ocx=$(AppPath)
+C:\RWEBDist\Support\craxdrt.dll=$(WinSysPath)
+C:\RWEBDist\Support\crviewer.dll=$(WinSysPath)
+C:\RWEBSource\RWEB\PDSIGraphing.ocx=$(AppPath)
+C:\RWEBSource\RWEB\craxdrt.dll=$(WinSysPath)
+C:\RWEBSource\RWEB\crviewer.dll=$(WinSysPath)
+C:\RWEBSource\PDSIUtility\PDSIUtility.dll=$(AppPath)
+C:\RWEBSource\RWEB\craxddrt.dll=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\System Folder\crviewer.dll=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Report Designer Component\craxddrt.dll=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Shared\crtslv.dll=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Shared\ExportModeller.dll=$(WinSysPath)
+\\tsclient\C\RWeb InitialData\Rweb5\Installshield project\Required Files\ProgramFilesFolder\Seagate Software\Shared\s2sqlprs.dll=$(WinSysPath)
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.ocx=$(AppPath)
+C:\RWEBSource\RWEB\RWEB.EXE=$(AppPath)
+C:\RWEBSource\RWEB_LicenseMgr\CrypKeyCOM.dll=$(WinSysPath)
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\cks.exe=$(AppPath)
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\SETUPEX.EXE=$(AppPath)
+C:\RWEBSource\PDSIReport\PDSIReport.dll=$(WinSysPath)
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\CRP32001.NGN=$(AppPath)
+
+[Package|Standard Setup Package 4|Configure Shared Files]
+Applicable=Yes
+C:\RWEBSource\RWEB\RWEB_5.11.3.exe=No
+C:\Program Files\Microsoft SQL Server\80\Tools\Binn\SQLDMO.DLL=No
+C:\RWEBSource\PDSIExport\PDSIExport.dll=No
+C:\RWEBSource\PDSIUOM\PDSIUOM.dll=No
+C:\RWEBSource\PDSIPaste\PDSIPaste.dll=No
+C:\RWEBSource\PDSIDiscuss\PDSIDiscuss.dll=No
+C:\RWEBSource\PDSIImport\PDSIImport.dll=No
+C:\RWEBSource\PDSILocaleSettings\PDSILocaleSettings.dll=No
+C:\RWEBSource\PDSISecurity2\PDSISecurity2.dll=No
+C:\RWEBSource\PDSIQry\PDSIQry.dll=No
+C:\RWEBSource\PDSISCALC\PDSISCalc.dll=No
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.ocx=No
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.chm=No
+C:\WINDOWS\system32\crpe32.dll=No
+C:\Program Files\RWEB5\PDSIExport.dll=No
+C:\Program Files\RWEB5\PDSIPaste.dll=No
+C:\Program Files\RWEB5\PDSIGraphing.ocx=No
+C:\RWEBSource\RWEB\PDSIGraphing.ocx=No
+C:\RWEBSource\PDSIUtility\PDSIUtility.dll=No
+C:\RWEBSource\PDSIGraphing\PDSIGraphing.ocx=No
+C:\RWEBSource\RWEB\RWEB.EXE=No
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\cks.exe=No
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\SETUPEX.EXE=No
+C:\RWebInitialData\Rweb5\CD Image\R-Web_5\CrypKey6\program files\RWEB5\CRP32001.NGN=No
+
+[Package|Standard Setup Package 4|Distribution]
+Type=single
+Size=
+Title=R-WEB
+
+[Package|Standard Setup Package 4|Package]
+PackageFolder=C:\RWEBDist
+ProjectFolder=C:\RWEBSource\RWEB
+ServerSideCab=
+File1=C:\RWEBDist\setup.exe
+File2=C:\RWEBDist\Setup.Lst
+File3=C:\RWEBDist\RWEB.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|Standard Setup Package 4|IconGroups]
+Group0=R-WEB
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Standard Setup Package 4|R-WEB]
+Icon1=RWEB_5.11.3.exe
+Title1=R-WEB
+StartIn1=$(AppPath)
+Key1=Icon1

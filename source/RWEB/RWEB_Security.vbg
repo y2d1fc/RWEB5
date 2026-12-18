@@ -1,0 +1,4 @@
+VBGROUP 5.0
+StartupProject=geosys.vbp
+Project=..\..\..\Utilities\Login\Geol_Security.vbp
+Project=..\..\..\Utilities\Login\test_Geol_Security.vbp

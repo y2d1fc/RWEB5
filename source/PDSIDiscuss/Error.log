@@ -1,0 +1,5 @@
+14-Mar-2012 11:25:25 Error: 3705 from frmDiscussion.GetData(): Operation is not allowed when the object is open.
+14-Mar-2012 11:25:44 Error: 3705 from frmDiscussion.GetData(): Operation is not allowed when the object is open.
+14-Mar-2012 11:35:08 Error: -2147217873 from frmDiscussion.UpdateDiscussionItem(): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Discuss_tblSideTrack". The conflict occurred in database "RWEBDefault", table "dbo.tblSideTrack", column 'HoleID'.
+14-Mar-2012 11:35:10 Error: -2147217873 from frmDiscussion.UpdateDiscussionItem(): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Discuss_tblSideTrack". The conflict occurred in database "RWEBDefault", table "dbo.tblSideTrack", column 'HoleID'.
+14-Mar-2012 11:35:13 Error: -2147217873 from frmDiscussion.UpdateDiscussionItem(): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_Discuss_tblSideTrack". The conflict occurred in database "RWEBDefault", table "dbo.tblSideTrack", column 'HoleID'.

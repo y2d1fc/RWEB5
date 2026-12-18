@@ -1,0 +1,4 @@
+Line 4: Could not create reference: '{2E660B4F-339F-44A0-8173-C1E24C3E6D78}#3.0#0'.
+Line 55: Class PDSIGraphing.PDSIGraph of control PDSIGraph1 was not a loaded control class.
+Line 61: The property name _ExtentX in PDSIGraph1 is invalid.
+Line 62: The property name _ExtentY in PDSIGraph1 is invalid.

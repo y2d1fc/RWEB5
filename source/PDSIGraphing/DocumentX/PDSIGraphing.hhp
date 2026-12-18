@@ -1,0 +1,1277 @@
+[OPTIONS]
+Auto Index=Yes
+Compatibility=1.1
+Compiled file=D:\Development\Utilities\PDSIGraphing\PDSIGraphing.chm
+Contents file=PDSIGraphing.hhc
+Default Window=Default
+Default topic=PDSIGraphing_P.html
+Display compile progress=Yes
+Full-text search=Yes
+Index file=PDSIGraphing.hhk
+Language=0x409 English (United States)
+Title=PDSIGraphing
+
+[WINDOWS]
+Default="PDSIGraphing","PDSIGraphing.hhc","PDSIGraphing.hhk","PDSIGraphing_P.html","PDSIGraphing_P.html",,,,,0x63520,200,0x380e,[0,0,600,400],,,,,,,0
+
+[FILES]
+aximages\friendmethod.bmp
+aximages\friendproperty.bmp
+aximages\isnew.gif
+aximages\privateimplemented method.bmp
+aximages\privateimplemented property.bmp
+aximages\privatemethod.bmp
+aximages\privateproperty.bmp
+aximages\publicevent.bmp
+aximages\publicimplemented method.bmp
+aximages\publicimplemented property.bmp
+aximages\publicmethod.bmp
+aximages\publicproperty.bmp
+aximages\SeeAlso.bmp
+cdiagramimages\paracros.gif
+cdiagramimages\parchild.gif
+cdiagramimages\parlower.gif
+cdiagramimages\parmult.gif
+cdiagramimages\space.gif
+script\ax.js
+stylesheets\axstylesheet.css
+PDSIGraphing_P.html
+cDiagramImages\PDSIGraphing~CDefinitions~75.png
+PDSIGraphing~CDefinitions.html
+PDSIGraphing~CDefinitions~DataLabelConstants_EN.html
+PDSIGraphing~CDefinitions~DrawStyleConstants_EN.html
+PDSIGraphing~CDefinitions~HAlignConstants_EN.html
+PDSIGraphing~CDefinitions~HPositionConstants_EN.html
+PDSIGraphing~CDefinitions~LineTypeConstants_EN.html
+PDSIGraphing~CDefinitions~ShapeTypeConstants_EN.html
+PDSIGraphing~CDefinitions~TextMaskConstants_EN.html
+PDSIGraphing~CDefinitions~TickMarkConstants_EN.html
+PDSIGraphing~CDefinitions~TrendLabelConstants_EN.html
+PDSIGraphing~CDefinitions~VAlignConstants_EN.html
+PDSIGraphing~CDefinitions~VPositionConstants_EN.html
+cDiagramImages\PDSIGraphing~CFont~40.png
+PDSIGraphing~CFont.html
+PDSIGraphing~CFont~Bold.html
+PDSIGraphing~CFont~Color.html
+PDSIGraphing~CFont~FontName.html
+PDSIGraphing~CFont~Italic.html
+PDSIGraphing~CFont~Size.html
+PDSIGraphing~CFont~Strikethru.html
+PDSIGraphing~CFont~Underline.html
+cDiagramImages\PDSIGraphing~CGraphAxis~78.png
+cDiagramImages\PDSIGraphing~Font_(CFont)~78.png
+PDSIGraphing~CGraphAxis.html
+PDSIGraphing~CGraphAxis~AxisColor.html
+PDSIGraphing~CGraphAxis~AxisLineStyle.html
+PDSIGraphing~CGraphAxis~AxisTickMark.html
+PDSIGraphing~CGraphAxis~Decimals.html
+PDSIGraphing~CGraphAxis~Font.html
+PDSIGraphing~CGraphAxis~LogScale.html
+PDSIGraphing~CGraphAxis~Max.html
+PDSIGraphing~CGraphAxis~Min.html
+PDSIGraphing~CGraphAxis~MinorAxisColor.html
+PDSIGraphing~CGraphAxis~MinorAxisLineStyle.html
+PDSIGraphing~CGraphAxis~MinorAxisTickMark.html
+PDSIGraphing~CGraphAxis~MinorUnit.html
+PDSIGraphing~CGraphAxis~Reverse.html
+PDSIGraphing~CGraphAxis~ShowGridlines.html
+PDSIGraphing~CGraphAxis~ShowMinorGridlines.html
+PDSIGraphing~CGraphAxis~ShowScale.html
+PDSIGraphing~CGraphAxis~Unit.html
+cDiagramImages\PDSIGraphing~CGraphLabel~79.png
+cDiagramImages\PDSIGraphing~Font_(CFont)~79.png
+PDSIGraphing~CGraphLabel.html
+PDSIGraphing~CGraphLabel~BackColor.html
+PDSIGraphing~CGraphLabel~BorderColor.html
+PDSIGraphing~CGraphLabel~Caption.html
+PDSIGraphing~CGraphLabel~Font.html
+PDSIGraphing~CGraphLabel~Height.html
+PDSIGraphing~CGraphLabel~Leftx.html
+PDSIGraphing~CGraphLabel~OffsetX.html
+PDSIGraphing~CGraphLabel~OffsetY.html
+PDSIGraphing~CGraphLabel~Parent.html
+PDSIGraphing~CGraphLabel~Top.html
+PDSIGraphing~CGraphLabel~Visible.html
+PDSIGraphing~CGraphLabel~Wide.html
+cDiagramImages\PDSIGraphing~CLegend~78.png
+PDSIGraphing~CLegend.html
+PDSIGraphing~CLegend~BackColor.html
+PDSIGraphing~CLegend~BorderColor.html
+PDSIGraphing~CLegend~Font.html
+PDSIGraphing~CLegend~HAlign.html
+PDSIGraphing~CLegend~Height.html
+PDSIGraphing~CLegend~OffsetX.html
+PDSIGraphing~CLegend~OffsetY.html
+PDSIGraphing~CLegend~VAlign.html
+PDSIGraphing~CLegend~Visible.html
+PDSIGraphing~CLegend~Width.html
+PDSIGraphing~CLegend~X.html
+PDSIGraphing~CLegend~Y.html
+cDiagramImages\PDSIGraphing~CLine~122.png
+cDiagramImages\PDSIGraphing~Label_(CGraphLabel)~122.png
+cDiagramImages\PDSIGraphing~Font_(CFont)~122.png
+cDiagramImages\PDSIGraphing~PtB_(CSeriesPoint)~122.png
+cDiagramImages\PDSIGraphing~PtA_(CSeriesPoint)~122.png
+PDSIGraphing~CLine.html
+PDSIGraphing~CLine~Caption.html
+PDSIGraphing~CLine~Color.html
+PDSIGraphing~CLine~Font.html
+PDSIGraphing~CLine~Height.html
+PDSIGraphing~CLine~Label.html
+PDSIGraphing~CLine~LabelHorizontalPos.html
+PDSIGraphing~CLine~LabelVerticalPos.html
+PDSIGraphing~CLine~LineStyle.html
+PDSIGraphing~CLine~PtA.html
+PDSIGraphing~CLine~PtB.html
+PDSIGraphing~CLine~Size.html
+PDSIGraphing~CLine~TagLineColor.html
+PDSIGraphing~CLine~TagLineSize.html
+PDSIGraphing~CLine~TagLineStyle.html
+PDSIGraphing~CLine~TagLineVisible.html
+PDSIGraphing~CLine~Width.html
+PDSIGraphing~CLine~X.html
+PDSIGraphing~CLine~Y.html
+cDiagramImages\PDSIGraphing~CLineCol~55.png
+cDiagramImages\PDSIGraphing~CLine~55.png
+PDSIGraphing~CLineCol.html
+PDSIGraphing~CLineCol~Add.html
+PDSIGraphing~CLineCol~Remove.html
+PDSIGraphing~CLineCol~Count.html
+PDSIGraphing~CLineCol~Item.html
+cDiagramImages\PDSIGraphing~CLineObj~129.png
+cDiagramImages\PDSIGraphing~Font_(CFont)~129.png
+cDiagramImages\PDSIGraphing~PointA_(CSeriesPoint)~129.png
+cDiagramImages\PDSIGraphing~PointB_(CSeriesPoint)~129.png
+PDSIGraphing~CLineObj.html
+PDSIGraphing~CLineObj~CaptionBackColor.html
+PDSIGraphing~CLineObj~CaptionBorder.html
+PDSIGraphing~CLineObj~CaptionBorderColor.html
+PDSIGraphing~CLineObj~CaptionHeight.html
+PDSIGraphing~CLineObj~CaptionHzAlign.html
+PDSIGraphing~CLineObj~CaptionOffsetX.html
+PDSIGraphing~CLineObj~CaptionOffsetY.html
+PDSIGraphing~CLineObj~CaptionTransparent.html
+PDSIGraphing~CLineObj~CaptionVertAlign.html
+PDSIGraphing~CLineObj~CaptionWidth.html
+PDSIGraphing~CLineObj~CaptionX.html
+PDSIGraphing~CLineObj~CaptionY.html
+PDSIGraphing~CLineObj~Color.html
+PDSIGraphing~CLineObj~Deleted.html
+PDSIGraphing~CLineObj~Enabled.html
+PDSIGraphing~CLineObj~Font.html
+PDSIGraphing~CLineObj~Key.html
+PDSIGraphing~CLineObj~Label.html
+PDSIGraphing~CLineObj~LineStyle.html
+PDSIGraphing~CLineObj~LineType.html
+PDSIGraphing~CLineObj~Moved.html
+PDSIGraphing~CLineObj~PointA.html
+PDSIGraphing~CLineObj~PointB.html
+PDSIGraphing~CLineObj~ShowLabel.html
+PDSIGraphing~CLineObj~Size.html
+PDSIGraphing~CLineObj~TagLineColor.html
+PDSIGraphing~CLineObj~TagLineStyle.html
+PDSIGraphing~CLineObj~Visible.html
+cDiagramImages\PDSIGraphing~CLineObjCol~74.png
+cDiagramImages\PDSIGraphing~CLineObj~74.png
+PDSIGraphing~CLineObjCol.html
+PDSIGraphing~CLineObjCol~Add.html
+PDSIGraphing~CLineObjCol~Remove.html
+PDSIGraphing~CLineObjCol~Count.html
+PDSIGraphing~CLineObjCol~Item.html
+cDiagramImages\PDSIGraphing~CSeries~168.png
+cDiagramImages\PDSIGraphing~SeriesPoints_(CSeriesPoints)~168.png
+cDiagramImages\PDSIGraphing~CSeriesPoint~168.png
+cDiagramImages\PDSIGraphing~TrendPoints_(CSeriesPoints)~168.png
+cDiagramImages\PDSIGraphing~TrendA_(CSeriesPoint)~168.png
+cDiagramImages\PDSIGraphing~TrendB_(CSeriesPoint)~168.png
+cDiagramImages\PDSIGraphing~DataLabelFont_(CFont)~168.png
+PDSIGraphing~CSeries.html
+PDSIGraphing~CSeries~AllowLineStyle.html
+PDSIGraphing~CSeries~CanShift.html
+PDSIGraphing~CSeries~Created.html
+PDSIGraphing~CSeries~DataLabelContents.html
+PDSIGraphing~CSeries~DataLabelFont.html
+PDSIGraphing~CSeries~DataLabelHorizontalPos.html
+PDSIGraphing~CSeries~DataLabelVerticalPos.html
+PDSIGraphing~CSeries~Deleted.html
+PDSIGraphing~CSeries~Key.html
+PDSIGraphing~CSeries~LineColor.html
+PDSIGraphing~CSeries~LineSize.html
+PDSIGraphing~CSeries~LineStyle.html
+PDSIGraphing~CSeries~Locked.html
+PDSIGraphing~CSeries~MarkerBorder.html
+PDSIGraphing~CSeries~MarkerBorderColor.html
+PDSIGraphing~CSeries~ScaleMaxX.html
+PDSIGraphing~CSeries~ScaleMinX.html
+PDSIGraphing~CSeries~ScaleXReverse.html
+PDSIGraphing~CSeries~SeriesLabel.html
+PDSIGraphing~CSeries~SeriesPoints.html
+PDSIGraphing~CSeries~SeriesShape.html
+PDSIGraphing~CSeries~SeriesShapeColor.html
+PDSIGraphing~CSeries~SeriesShapeSize.html
+PDSIGraphing~CSeries~ShiftDepth.html
+PDSIGraphing~CSeries~ShiftPressure.html
+PDSIGraphing~CSeries~ShowDataLabel.html
+PDSIGraphing~CSeries~ShowInLegend.html
+PDSIGraphing~CSeries~ShowLine.html
+PDSIGraphing~CSeries~ShowMarkers.html
+PDSIGraphing~CSeries~ShowTrendline.html
+PDSIGraphing~CSeries~SpecialSeries.html
+PDSIGraphing~CSeries~TipOrderXY.html
+PDSIGraphing~CSeries~TrendA.html
+PDSIGraphing~CSeries~TrendB.html
+PDSIGraphing~CSeries~TrendForecastBackward.html
+PDSIGraphing~CSeries~TrendForecastForward.html
+PDSIGraphing~CSeries~TrendlineColor.html
+PDSIGraphing~CSeries~TrendlineLabel.html
+PDSIGraphing~CSeries~TrendlineSize.html
+PDSIGraphing~CSeries~TrendLineStyle.html
+PDSIGraphing~CSeries~TrendPoints.html
+PDSIGraphing~CSeries~Visible.html
+PDSIGraphing~CSeries~XDecimals.html
+PDSIGraphing~CSeries~XFormat.html
+PDSIGraphing~CSeries~XLabel.html
+PDSIGraphing~CSeries~XUOM.html
+PDSIGraphing~CSeries~YDecimals.html
+PDSIGraphing~CSeries~YFormat.html
+PDSIGraphing~CSeries~YLabel.html
+PDSIGraphing~CSeries~YUOM.html
+cDiagramImages\PDSIGraphing~CSeriesCol~67.png
+cDiagramImages\PDSIGraphing~CSeries~67.png
+PDSIGraphing~CSeriesCol.html
+PDSIGraphing~CSeriesCol~Add.html
+PDSIGraphing~CSeriesCol~Remove.html
+PDSIGraphing~CSeriesCol~Count.html
+PDSIGraphing~CSeriesCol~Item.html
+cDiagramImages\PDSIGraphing~CSeriesPoint~79.png
+PDSIGraphing~CSeriesPoint.html
+PDSIGraphing~CSeriesPoint~Deleted.html
+PDSIGraphing~CSeriesPoint~IsNew.html
+PDSIGraphing~CSeriesPoint~Key.html
+PDSIGraphing~CSeriesPoint~RecID.html
+PDSIGraphing~CSeriesPoint~X.html
+PDSIGraphing~CSeriesPoint~Y.html
+cDiagramImages\PDSIGraphing~CSeriesPoints~85.png
+cDiagramImages\PDSIGraphing~CSeriesPoint~85.png
+PDSIGraphing~CSeriesPoints.html
+PDSIGraphing~CSeriesPoints~Add.html
+PDSIGraphing~CSeriesPoints~Remove.html
+PDSIGraphing~CSeriesPoints~Count.html
+PDSIGraphing~CSeriesPoints~Item.html
+cDiagramImages\PDSIGraphing~CText~124.png
+cDiagramImages\PDSIGraphing~TextFont_(CFont)~124.png
+cDiagramImages\PDSIGraphing~TitleFont_(CFont)~124.png
+cDiagramImages\PDSIGraphing~SubTitleFont_(CFont)~124.png
+PDSIGraphing~CText.html
+PDSIGraphing~CText~BackColor.html
+PDSIGraphing~CText~BorderColor.html
+PDSIGraphing~CText~HAlign.html
+PDSIGraphing~CText~Height.html
+PDSIGraphing~CText~OffsetX.html
+PDSIGraphing~CText~OffsetY.html
+PDSIGraphing~CText~SubTitle.html
+PDSIGraphing~CText~SubTitleFont.html
+PDSIGraphing~CText~SubTitleMask.html
+PDSIGraphing~CText~Text.html
+PDSIGraphing~CText~TextFont.html
+PDSIGraphing~CText~TextMask.html
+PDSIGraphing~CText~Title.html
+PDSIGraphing~CText~TitleFont.html
+PDSIGraphing~CText~TitleMask.html
+PDSIGraphing~CText~VAlign.html
+PDSIGraphing~CText~Visible.html
+PDSIGraphing~CText~Width.html
+PDSIGraphing~CText~X.html
+PDSIGraphing~CText~Y.html
+cDiagramImages\PDSIGraphing~CTextObj~78.png
+PDSIGraphing~CTextObj.html
+PDSIGraphing~CTextObj~BackColor.html
+PDSIGraphing~CTextObj~Border.html
+PDSIGraphing~CTextObj~BorderColor.html
+PDSIGraphing~CTextObj~Caption.html
+PDSIGraphing~CTextObj~Deleted.html
+PDSIGraphing~CTextObj~Font.html
+PDSIGraphing~CTextObj~Height.html
+PDSIGraphing~CTextObj~IsNew.html
+PDSIGraphing~CTextObj~Key.html
+PDSIGraphing~CTextObj~Leftx.html
+PDSIGraphing~CTextObj~OffsetX.html
+PDSIGraphing~CTextObj~OffsetY.html
+PDSIGraphing~CTextObj~Parent.html
+PDSIGraphing~CTextObj~Top.html
+PDSIGraphing~CTextObj~Transparent.html
+PDSIGraphing~CTextObj~Visible.html
+PDSIGraphing~CTextObj~Wide.html
+PDSIGraphing~CTextObj~X.html
+PDSIGraphing~CTextObj~Y.html
+cDiagramImages\PDSIGraphing~CTextObjCol~77.png
+cDiagramImages\PDSIGraphing~CTextObj~77.png
+PDSIGraphing~CTextObjCol.html
+PDSIGraphing~CTextObjCol~Add.html
+PDSIGraphing~CTextObjCol~Remove.html
+PDSIGraphing~CTextObjCol~Count.html
+PDSIGraphing~CTextObjCol~Item.html
+cDiagramImages\PDSIGraphing~CTooltip~54.png
+PDSIGraphing~CTooltip.html
+PDSIGraphing~CTooltip~Create.html
+PDSIGraphing~CTooltip~Destroy.html
+PDSIGraphing~CTooltip~Hide.html
+PDSIGraphing~CTooltip~Show.html
+PDSIGraphing~CTooltip~BackColor.html
+PDSIGraphing~CTooltip~Centered.html
+PDSIGraphing~CTooltip~DelayTime.html
+PDSIGraphing~CTooltip~ForeColor.html
+PDSIGraphing~CTooltip~Icon.html
+PDSIGraphing~CTooltip~Style.html
+PDSIGraphing~CTooltip~TipText.html
+PDSIGraphing~CTooltip~Title.html
+PDSIGraphing~CTooltip~VisibleTime.html
+PDSIGraphing~CTooltip~ttIconType_EN.html
+PDSIGraphing~CTooltip~ttStyleEnum_EN.html
+cDiagramImages\PDSIGraphing~CTrend~133.png
+cDiagramImages\PDSIGraphing~Font_(CFont)~133.png
+cDiagramImages\PDSIGraphing~PointA_(CSeriesPoint)~133.png
+cDiagramImages\PDSIGraphing~PointB_(CSeriesPoint)~133.png
+cDiagramImages\PDSIGraphing~Points_(CSeriesPoints)~133.png
+cDiagramImages\PDSIGraphing~CSeriesPoint~133.png
+PDSIGraphing~CTrend.html
+PDSIGraphing~CTrend~Caption.html
+PDSIGraphing~CTrend~CaptionBackColor.html
+PDSIGraphing~CTrend~CaptionBorder.html
+PDSIGraphing~CTrend~CaptionBorderColor.html
+PDSIGraphing~CTrend~CaptionHeight.html
+PDSIGraphing~CTrend~CaptionOffsetX.html
+PDSIGraphing~CTrend~CaptionOffsetY.html
+PDSIGraphing~CTrend~CaptionTransparent.html
+PDSIGraphing~CTrend~CaptionWidth.html
+PDSIGraphing~CTrend~CaptionX.html
+PDSIGraphing~CTrend~CaptionY.html
+PDSIGraphing~CTrend~Color.html
+PDSIGraphing~CTrend~Deleted.html
+PDSIGraphing~CTrend~Enabled.html
+PDSIGraphing~CTrend~Font.html
+PDSIGraphing~CTrend~ForecastBackward.html
+PDSIGraphing~CTrend~ForecastForward.html
+PDSIGraphing~CTrend~Gradient.html
+PDSIGraphing~CTrend~KeepWithData.html
+PDSIGraphing~CTrend~Key.html
+PDSIGraphing~CTrend~LinearRegressionLine.html
+PDSIGraphing~CTrend~LineStyle.html
+PDSIGraphing~CTrend~Moved.html
+PDSIGraphing~CTrend~NeedsRecalc.html
+PDSIGraphing~CTrend~PointA.html
+PDSIGraphing~CTrend~PointB.html
+PDSIGraphing~CTrend~Points.html
+PDSIGraphing~CTrend~RegressionType.html
+PDSIGraphing~CTrend~Rsquared.html
+PDSIGraphing~CTrend~ShowEquation.html
+PDSIGraphing~CTrend~ShowGradient.html
+PDSIGraphing~CTrend~ShowInLegend.html
+PDSIGraphing~CTrend~ShowLabel.html
+PDSIGraphing~CTrend~ShowRSquared.html
+PDSIGraphing~CTrend~Size.html
+PDSIGraphing~CTrend~Slope.html
+PDSIGraphing~CTrend~TagLineColor.html
+PDSIGraphing~CTrend~TagLineStyle.html
+PDSIGraphing~CTrend~TrendLabel.html
+PDSIGraphing~CTrend~Visible.html
+PDSIGraphing~CTrend~YSection.html
+cDiagramImages\PDSIGraphing~CTrendCol~65.png
+cDiagramImages\PDSIGraphing~CTrend~65.png
+PDSIGraphing~CTrendCol.html
+PDSIGraphing~CTrendCol~Add.html
+PDSIGraphing~CTrendCol~Remove.html
+PDSIGraphing~CTrendCol~Count.html
+PDSIGraphing~CTrendCol~Item.html
+cDiagramImages\PDSIGraphing~frmLineObjProperties~129.png
+cDiagramImages\PDSIGraphing~oLineObj_(CLineObj)~129.png
+cDiagramImages\PDSIGraphing~oCtrl_(PDSIGraph)~129.png
+PDSIGraphing~frmLineObjProperties.html
+PDSIGraphing~frmLineObjProperties~InitForm.html
+PDSIGraphing~frmLineObjProperties~oCtrl.html
+PDSIGraphing~frmLineObjProperties~oLineObj.html
+cDiagramImages\PDSIGraphing~frmLineProperties~124.png
+cDiagramImages\PDSIGraphing~oTrendLine_(CTrend)~124.png
+cDiagramImages\PDSIGraphing~oCtrl_(PDSIGraph)~124.png
+PDSIGraphing~frmLineProperties.html
+PDSIGraphing~frmLineProperties~InitForm.html
+PDSIGraphing~frmLineProperties~oCtrl.html
+PDSIGraphing~frmLineProperties~oTrendLine.html
+cDiagramImages\PDSIGraphing~frmOptions~109.png
+cDiagramImages\PDSIGraphing~oCtrl_(PDSIGraph)~109.png
+PDSIGraphing~frmOptions.html
+PDSIGraphing~frmOptions~ShowChartLabelOptions.html
+PDSIGraphing~frmOptions~ShowLegendOptions.html
+PDSIGraphing~frmOptions~ShowOptions.html
+PDSIGraphing~frmOptions~ShowSeriesOptions.html
+PDSIGraphing~frmOptions~oCtrl.html
+cDiagramImages\PDSIGraphing~frmTextObjectProperties~150.png
+cDiagramImages\PDSIGraphing~oTextObj_(CTextObj)~150.png
+cDiagramImages\PDSIGraphing~oCtrl_(PDSIGraph)~150.png
+PDSIGraphing~frmTextObjectProperties.html
+PDSIGraphing~frmTextObjectProperties~InitForm.html
+PDSIGraphing~frmTextObjectProperties~oCtrl.html
+PDSIGraphing~frmTextObjectProperties~oTextObj.html
+cDiagramImages\PDSIGraphing~GraphUtil~61.png
+PDSIGraphing~GraphUtil.html
+PDSIGraphing~GraphUtil~DistanceToLine.html
+PDSIGraphing~GraphUtil~doit.html
+PDSIGraphing~GraphUtil~Intercept.html
+PDSIGraphing~GraphUtil~LineAPI.html
+PDSIGraphing~GraphUtil~LinRegsngArr.html
+PDSIGraphing~GraphUtil~LinRegsngArr_RSQR.html
+PDSIGraphing~GraphUtil~Magnitude.html
+PDSIGraphing~GraphUtil~Max.html
+PDSIGraphing~GraphUtil~PntOnLine.html
+PDSIGraphing~GraphUtil~ShellCorrectedTemp.html
+PDSIGraphing~GraphUtil~LOGBRUSH_UT.html
+PDSIGraphing~GraphUtil~LOGFONT_UT.html
+PDSIGraphing~GraphUtil~POINTAPI_UT.html
+PDSIGraphing~GraphUtil~Size_UT.html
+cDiagramImages\PDSIGraphing~PDSIGraph~182.png
+cDiagramImages\PDSIGraphing~GraphText_(CText)~182.png
+cDiagramImages\PDSIGraphing~InterceptFont_(CFont)~182.png
+cDiagramImages\PDSIGraphing~GraphLegend_(CLegend)~182.png
+cDiagramImages\PDSIGraphing~Trends_(CTrendCol)~182.png
+cDiagramImages\PDSIGraphing~CTrend~182.png
+cDiagramImages\PDSIGraphing~TextObjects_(CTextObjCol)~182.png
+cDiagramImages\PDSIGraphing~CTextObj~182.png
+cDiagramImages\PDSIGraphing~Lines_(CLineCol)~182.png
+cDiagramImages\PDSIGraphing~CLine~182.png
+cDiagramImages\PDSIGraphing~LineObjects_(CLineObjCol)~182.png
+cDiagramImages\PDSIGraphing~CLineObj~182.png
+cDiagramImages\PDSIGraphing~DefaultTrend_(CTrend)~182.png
+cDiagramImages\PDSIGraphing~TrackSeries_(CSeries)~182.png
+cDiagramImages\PDSIGraphing~TrackPoint_(CSeriesPoint)~182.png
+cDiagramImages\PDSIGraphing~Series_(CSeriesCol)~182.png
+cDiagramImages\PDSIGraphing~CSeries~182.png
+cDiagramImages\PDSIGraphing~SelectedPointsSeries_(CSeries)~182.png
+cDiagramImages\PDSIGraphing~YAxis_(CGraphAxis)~182.png
+cDiagramImages\PDSIGraphing~XAxis_(CGraphAxis)~182.png
+cDiagramImages\PDSIGraphing~ZoomYAxis_(CGraphAxis)~182.png
+cDiagramImages\PDSIGraphing~ZoomXAxis_(CGraphAxis)~182.png
+cDiagramImages\PDSIGraphing~YAxisLabel_(CGraphLabel)~182.png
+cDiagramImages\PDSIGraphing~XAxisLabel_(CGraphLabel)~182.png
+cDiagramImages\PDSIGraphing~ChartLabel_(CGraphLabel)~182.png
+PDSIGraphing~PDSIGraph.html
+PDSIGraphing~PDSIGraph~ClearGraphPicture.html
+PDSIGraphing~PDSIGraph~ClearTools.html
+PDSIGraphing~PDSIGraph~DrawAbsoluteBorder.html
+PDSIGraphing~PDSIGraph~DrawAbsoluteBox.html
+PDSIGraphing~PDSIGraph~DrawBox.html
+PDSIGraphing~PDSIGraph~DrawLine.html
+PDSIGraphing~PDSIGraph~FindIntersections.html
+PDSIGraphing~PDSIGraph~InitGraph.html
+PDSIGraphing~PDSIGraph~InitTools.html
+PDSIGraphing~PDSIGraph~MeReference.html
+PDSIGraphing~PDSIGraph~RaiseConfigChangeEvent.html
+PDSIGraphing~PDSIGraph~ReDrawIt.html
+PDSIGraphing~PDSIGraph~Refresh.html
+PDSIGraphing~PDSIGraph~SelectedPointRegression.html
+PDSIGraphing~PDSIGraph~SelectExtendLineTool.html
+PDSIGraphing~PDSIGraph~SelectGradientTool.html
+PDSIGraphing~PDSIGraph~SelectGroupSelectionTool.html
+PDSIGraphing~PDSIGraph~SelectLineTool_Horizontal.html
+PDSIGraphing~PDSIGraph~SelectSelectionTool.html
+PDSIGraphing~PDSIGraph~SelectSeriesSelectionTool.html
+PDSIGraphing~PDSIGraph~SelectTextTool.html
+PDSIGraphing~PDSIGraph~SelectZoomTool.html
+PDSIGraphing~PDSIGraph~ShowOptions.html
+PDSIGraphing~PDSIGraph~ShowSeriesOptions.html
+PDSIGraphing~PDSIGraph~UnselectAll.html
+PDSIGraphing~PDSIGraph~AllowConfiguration.html
+PDSIGraphing~PDSIGraph~AllowConfigurationSeries.html
+PDSIGraphing~PDSIGraph~AllowDragLines.html
+PDSIGraphing~PDSIGraph~AllowDynamicSelection.html
+PDSIGraphing~PDSIGraph~AllowSync.html
+PDSIGraphing~PDSIGraph~Appearance.html
+PDSIGraphing~PDSIGraph~BackColor.html
+PDSIGraphing~PDSIGraph~BorderStyle.html
+PDSIGraphing~PDSIGraph~ChartBackColor.html
+PDSIGraphing~PDSIGraph~ChartBorderColor.html
+PDSIGraphing~PDSIGraph~ChartLabel.html
+PDSIGraphing~PDSIGraph~DefaultTrend.html
+PDSIGraphing~PDSIGraph~EnableAddPeakMenu.html
+PDSIGraphing~PDSIGraph~EnableTracking.html
+PDSIGraphing~PDSIGraph~EnableTrackScanning.html
+PDSIGraphing~PDSIGraph~GraphBottom.html
+PDSIGraphing~PDSIGraph~GraphGraphHWnd.html
+PDSIGraphing~PDSIGraph~GraphLeft.html
+PDSIGraphing~PDSIGraph~GraphLegend.html
+PDSIGraphing~PDSIGraph~GraphPicture.html
+PDSIGraphing~PDSIGraph~GraphRight.html
+PDSIGraphing~PDSIGraph~GraphText.html
+PDSIGraphing~PDSIGraph~GraphTop.html
+PDSIGraphing~PDSIGraph~InterceptFont.html
+PDSIGraphing~PDSIGraph~InterceptUnits.html
+PDSIGraphing~PDSIGraph~IsSyncPartner.html
+PDSIGraphing~PDSIGraph~LineObjects.html
+PDSIGraphing~PDSIGraph~Lines.html
+PDSIGraphing~PDSIGraph~MultiScale.html
+PDSIGraphing~PDSIGraph~NoRightMargin.html
+PDSIGraphing~PDSIGraph~SelectedPointsSeries.html
+PDSIGraphing~PDSIGraph~Series.html
+PDSIGraphing~PDSIGraph~ShowInterceptDepth.html
+PDSIGraphing~PDSIGraph~ShowInterceptPoint.html
+PDSIGraphing~PDSIGraph~SyncGraph.html
+PDSIGraphing~PDSIGraph~Text_Author.html
+PDSIGraphing~PDSIGraph~Text_Created.html
+PDSIGraphing~PDSIGraph~Text_Modified.html
+PDSIGraphing~PDSIGraph~Text_Suite.html
+PDSIGraphing~PDSIGraph~Text_ViewTitle.html
+PDSIGraphing~PDSIGraph~Text_WellPath.html
+PDSIGraphing~PDSIGraph~TextObjects.html
+PDSIGraphing~PDSIGraph~TrackPoint.html
+PDSIGraphing~PDSIGraph~TrackSeries.html
+PDSIGraphing~PDSIGraph~TrendLabelContents.html
+PDSIGraphing~PDSIGraph~TrendLabelUnits.html
+PDSIGraphing~PDSIGraph~Trends.html
+PDSIGraphing~PDSIGraph~XAxis.html
+PDSIGraphing~PDSIGraph~XAxisLabel.html
+PDSIGraphing~PDSIGraph~YAxis.html
+PDSIGraphing~PDSIGraph~YAxisLabel.html
+PDSIGraphing~PDSIGraph~ZoomXAxis.html
+PDSIGraphing~PDSIGraph~ZoomYAxis.html
+PDSIGraphing~PDSIGraph~AddPeak_EV.html
+PDSIGraphing~PDSIGraph~ConfigurationChanged_EV.html
+PDSIGraphing~PDSIGraph~GroupSelectionCancelled_EV.html
+PDSIGraphing~PDSIGraph~Redraw_EV.html
+PDSIGraphing~PDSIGraph~RightClick_EV.html
+PDSIGraphing~PDSIGraph~ScaleChanged_EV.html
+PDSIGraphing~PDSIGraph~Tracking_EV.html
+PDSIGraphing~PDSIGraph~ZoomCancelled_EV.html
+PDSIGraphing~PDSIGraph~ZoomScaleChanged_EV.html
+PDSIGraphing_introduction.html
+PDSIGraphing_gettingstarted.html
+PDSIGraphing_references.html
+
+
+
+[MAP]
+
+#Define IDH_2512 2512
+#Define IDH_2002 2002
+#Define IDH_2012 2012
+#Define IDH_2004 2004
+#Define IDH_2008 2008
+#Define IDH_2010 2010
+#Define IDH_2006 2006
+#Define IDH_2014 2014
+#Define IDH_2016 2016
+#Define IDH_2220 2220
+#Define IDH_2242 2242
+#Define IDH_2246 2246
+#Define IDH_2250 2250
+#Define IDH_2232 2232
+#Define IDH_2222 2222
+#Define IDH_2230 2230
+#Define IDH_2238 2238
+#Define IDH_2240 2240
+#Define IDH_2244 2244
+#Define IDH_2248 2248
+#Define IDH_2252 2252
+#Define IDH_2224 2224
+#Define IDH_2234 2234
+#Define IDH_2226 2226
+#Define IDH_2228 2228
+#Define IDH_2254 2254
+#Define IDH_2236 2236
+#Define IDH_2370 2370
+#Define IDH_2388 2388
+#Define IDH_2390 2390
+#Define IDH_2392 2392
+#Define IDH_2372 2372
+#Define IDH_2380 2380
+#Define IDH_2376 2376
+#Define IDH_2384 2384
+#Define IDH_2386 2386
+#Define IDH_2374 2374
+#Define IDH_2382 2382
+#Define IDH_2394 2394
+#Define IDH_2378 2378
+#Define IDH_2850 2850
+#Define IDH_2872 2872
+#Define IDH_2870 2870
+#Define IDH_2874 2874
+#Define IDH_2864 2864
+#Define IDH_2860 2860
+#Define IDH_2856 2856
+#Define IDH_2858 2858
+#Define IDH_2866 2866
+#Define IDH_2868 2868
+#Define IDH_2862 2862
+#Define IDH_2854 2854
+#Define IDH_2852 2852
+#Define IDH_3004 3004
+#Define IDH_3032 3032
+#Define IDH_3030 3030
+#Define IDH_3024 3024
+#Define IDH_3018 3018
+#Define IDH_3006 3006
+#Define IDH_3010 3010
+#Define IDH_3008 3008
+#Define IDH_3022 3022
+#Define IDH_3028 3028
+#Define IDH_3026 3026
+#Define IDH_3020 3020
+#Define IDH_3036 3036
+#Define IDH_3040 3040
+#Define IDH_3038 3038
+#Define IDH_3034 3034
+#Define IDH_3016 3016
+#Define IDH_3012 3012
+#Define IDH_3014 3014
+#Define IDH_2629 2629
+#Define IDH_2630 2630
+#Define IDH_2633 2633
+#Define IDH_2632 2632
+#Define IDH_2631 2631
+#Define IDH_2805 2805
+#Define IDH_2835 2835
+#Define IDH_2834 2834
+#Define IDH_2836 2836
+#Define IDH_2833 2833
+#Define IDH_2841 2841
+#Define IDH_2830 2830
+#Define IDH_2831 2831
+#Define IDH_2837 2837
+#Define IDH_2843 2843
+#Define IDH_2832 2832
+#Define IDH_2828 2828
+#Define IDH_2829 2829
+#Define IDH_2812 2812
+#Define IDH_2827 2827
+#Define IDH_2824 2824
+#Define IDH_2810 2810
+#Define IDH_2808 2808
+#Define IDH_2826 2826
+#Define IDH_2820 2820
+#Define IDH_2845 2845
+#Define IDH_2822 2822
+#Define IDH_2817 2817
+#Define IDH_2818 2818
+#Define IDH_2849 2849
+#Define IDH_2814 2814
+#Define IDH_2847 2847
+#Define IDH_2839 2839
+#Define IDH_2816 2816
+#Define IDH_2799 2799
+#Define IDH_2800 2800
+#Define IDH_2803 2803
+#Define IDH_2802 2802
+#Define IDH_2801 2801
+#Define IDH_2916 2916
+#Define IDH_2997 2997
+#Define IDH_2987 2987
+#Define IDH_2983 2983
+#Define IDH_2931 2931
+#Define IDH_2982 2982
+#Define IDH_2933 2933
+#Define IDH_2935 2935
+#Define IDH_2984 2984
+#Define IDH_2919 2919
+#Define IDH_2959 2959
+#Define IDH_2961 2961
+#Define IDH_2957 2957
+#Define IDH_2963 2963
+#Define IDH_2971 2971
+#Define IDH_2973 2973
+#Define IDH_2967 2967
+#Define IDH_2965 2965
+#Define IDH_2969 2969
+#Define IDH_2923 2923
+#Define IDH_2978 2978
+#Define IDH_2941 2941
+#Define IDH_2943 2943
+#Define IDH_2945 2945
+#Define IDH_2985 2985
+#Define IDH_2986 2986
+#Define IDH_2925 2925
+#Define IDH_2927 2927
+#Define IDH_2955 2955
+#Define IDH_2929 2929
+#Define IDH_2947 2947
+#Define IDH_2975 2975
+#Define IDH_2990 2990
+#Define IDH_2980 2980
+#Define IDH_2981 2981
+#Define IDH_2951 2951
+#Define IDH_2949 2949
+#Define IDH_2937 2937
+#Define IDH_2921 2921
+#Define IDH_2939 2939
+#Define IDH_2953 2953
+#Define IDH_2979 2979
+#Define IDH_2977 2977
+#Define IDH_2993 2993
+#Define IDH_2995 2995
+#Define IDH_2988 2988
+#Define IDH_2991 2991
+#Define IDH_2994 2994
+#Define IDH_2996 2996
+#Define IDH_2989 2989
+#Define IDH_2992 2992
+#Define IDH_2623 2623
+#Define IDH_2624 2624
+#Define IDH_2627 2627
+#Define IDH_2626 2626
+#Define IDH_2625 2625
+#Define IDH_2635 2635
+#Define IDH_2646 2646
+#Define IDH_2644 2644
+#Define IDH_2638 2638
+#Define IDH_2648 2648
+#Define IDH_2642 2642
+#Define IDH_2640 2640
+#Define IDH_2649 2649
+#Define IDH_2650 2650
+#Define IDH_2653 2653
+#Define IDH_2652 2652
+#Define IDH_2651 2651
+#Define IDH_2875 2875
+#Define IDH_2901 2901
+#Define IDH_2903 2903
+#Define IDH_2889 2889
+#Define IDH_2885 2885
+#Define IDH_2883 2883
+#Define IDH_2881 2881
+#Define IDH_2899 2899
+#Define IDH_2909 2909
+#Define IDH_2913 2913
+#Define IDH_2895 2895
+#Define IDH_2905 2905
+#Define IDH_2915 2915
+#Define IDH_2897 2897
+#Define IDH_2907 2907
+#Define IDH_2911 2911
+#Define IDH_2891 2891
+#Define IDH_2893 2893
+#Define IDH_2887 2887
+#Define IDH_2879 2879
+#Define IDH_2877 2877
+#Define IDH_2741 2741
+#Define IDH_2759 2759
+#Define IDH_2774 2774
+#Define IDH_2761 2761
+#Define IDH_2763 2763
+#Define IDH_2772 2772
+#Define IDH_2743 2743
+#Define IDH_2751 2751
+#Define IDH_2770 2770
+#Define IDH_2768 2768
+#Define IDH_2747 2747
+#Define IDH_2755 2755
+#Define IDH_2757 2757
+#Define IDH_2745 2745
+#Define IDH_2753 2753
+#Define IDH_2776 2776
+#Define IDH_2765 2765
+#Define IDH_2749 2749
+#Define IDH_2778 2778
+#Define IDH_2780 2780
+#Define IDH_2781 2781
+#Define IDH_2782 2782
+#Define IDH_2785 2785
+#Define IDH_2784 2784
+#Define IDH_2783 2783
+#Define IDH_2672 2672
+#Define IDH_2679 2679
+#Define IDH_2725 2725
+#Define IDH_2724 2724
+#Define IDH_2726 2726
+#Define IDH_2723 2723
+#Define IDH_2720 2720
+#Define IDH_2721 2721
+#Define IDH_2727 2727
+#Define IDH_2722 2722
+#Define IDH_2718 2718
+#Define IDH_2719 2719
+#Define IDH_2683 2683
+#Define IDH_2716 2716
+#Define IDH_2699 2699
+#Define IDH_2677 2677
+#Define IDH_2693 2693
+#Define IDH_2691 2691
+#Define IDH_2681 2681
+#Define IDH_2739 2739
+#Define IDH_2675 2675
+#Define IDH_2711 2711
+#Define IDH_2695 2695
+#Define IDH_2697 2697
+#Define IDH_2717 2717
+#Define IDH_2688 2688
+#Define IDH_2689 2689
+#Define IDH_2740 2740
+#Define IDH_2737 2737
+#Define IDH_2709 2709
+#Define IDH_2701 2701
+#Define IDH_2735 2735
+#Define IDH_2713 2713
+#Define IDH_2733 2733
+#Define IDH_2703 2703
+#Define IDH_2685 2685
+#Define IDH_2705 2705
+#Define IDH_2731 2731
+#Define IDH_2729 2729
+#Define IDH_2715 2715
+#Define IDH_2687 2687
+#Define IDH_2707 2707
+#Define IDH_2998 2998
+#Define IDH_2999 2999
+#Define IDH_3002 3002
+#Define IDH_3001 3001
+#Define IDH_3000 3000
+#Define IDH_2527 2527
+#Define IDH_2551 2551
+#Define IDH_2614 2614
+#Define IDH_2612 2612
+#Define IDH_2611 2611
+#Define IDH_2610 2610
+#Define IDH_2609 2609
+#Define IDH_2613 2613
+#Define IDH_2605 2605
+#Define IDH_2606 2606
+#Define IDH_2586 2586
+#Define IDH_2548 2548
+#Define IDH_2608 2608
+#Define IDH_2601 2601
+#Define IDH_2607 2607
+#Define IDH_2600 2600
+#Define IDH_2595 2595
+#Define IDH_2598 2598
+#Define IDH_2594 2594
+#Define IDH_2597 2597
+#Define IDH_2599 2599
+#Define IDH_2596 2596
+#Define IDH_2593 2593
+#Define IDH_2602 2602
+#Define IDH_2603 2603
+#Define IDH_2604 2604
+#Define IDH_2544 2544
+#Define IDH_2545 2545
+#Define IDH_2558 2558
+#Define IDH_2547 2547
+#Define IDH_2583 2583
+#Define IDH_2556 2556
+#Define IDH_2576 2576
+#Define IDH_2557 2557
+#Define IDH_2577 2577
+#Define IDH_2578 2578
+#Define IDH_2575 2575
+#Define IDH_2564 2564
+#Define IDH_2542 2542
+#Define IDH_2543 2543
+#Define IDH_2549 2549
+#Define IDH_2539 2539
+#Define IDH_2552 2552
+#Define IDH_2540 2540
+#Define IDH_2559 2559
+#Define IDH_2550 2550
+#Define IDH_2541 2541
+#Define IDH_2553 2553
+#Define IDH_2538 2538
+#Define IDH_2554 2554
+#Define IDH_2581 2581
+#Define IDH_2546 2546
+#Define IDH_2563 2563
+#Define IDH_2562 2562
+#Define IDH_2582 2582
+#Define IDH_2555 2555
+#Define IDH_2568 2568
+#Define IDH_2567 2567
+#Define IDH_2585 2585
+#Define IDH_2584 2584
+#Define IDH_2537 2537
+#Define IDH_2590 2590
+#Define IDH_2591 2591
+#Define IDH_2592 2592
+#Define IDH_2588 2588
+#Define IDH_2589 2589
+#Define IDH_2587 2587
+#Define IDH_2561 2561
+#Define IDH_2566 2566
+#Define IDH_2565 2565
+#Define IDH_2579 2579
+#Define IDH_2580 2580
+#Define IDH_2560 2560
+#Define IDH_2570 2570
+#Define IDH_2574 2574
+#Define IDH_2569 2569
+#Define IDH_2573 2573
+#Define IDH_2572 2572
+#Define IDH_2571 2571
+#Define IDH_2536 2536
+#Define IDH_2535 2535
+#Define IDH_2532 2532
+#Define IDH_2528 2528
+#Define IDH_2534 2534
+#Define IDH_2529 2529
+#Define IDH_2533 2533
+#Define IDH_2531 2531
+#Define IDH_2530 2530
+
+
+
+[ALIAS]
+
+IDH_2512=PDSIGraphing~CDefinitions.html
+IDH_2002=PDSIGraphing~CFont.html
+IDH_2012=PDSIGraphing~CFont~Bold.html
+IDH_2004=PDSIGraphing~CFont~Color.html
+IDH_2008=PDSIGraphing~CFont~FontName.html
+IDH_2010=PDSIGraphing~CFont~Italic.html
+IDH_2006=PDSIGraphing~CFont~Size.html
+IDH_2014=PDSIGraphing~CFont~Strikethru.html
+IDH_2016=PDSIGraphing~CFont~Underline.html
+IDH_2220=PDSIGraphing~CGraphAxis.html
+IDH_2242=PDSIGraphing~CGraphAxis~AxisColor.html
+IDH_2246=PDSIGraphing~CGraphAxis~AxisLineStyle.html
+IDH_2250=PDSIGraphing~CGraphAxis~AxisTickMark.html
+IDH_2232=PDSIGraphing~CGraphAxis~Decimals.html
+IDH_2222=PDSIGraphing~CGraphAxis~Font.html
+IDH_2230=PDSIGraphing~CGraphAxis~LogScale.html
+IDH_2238=PDSIGraphing~CGraphAxis~Max.html
+IDH_2240=PDSIGraphing~CGraphAxis~Min.html
+IDH_2244=PDSIGraphing~CGraphAxis~MinorAxisColor.html
+IDH_2248=PDSIGraphing~CGraphAxis~MinorAxisLineStyle.html
+IDH_2252=PDSIGraphing~CGraphAxis~MinorAxisTickMark.html
+IDH_2224=PDSIGraphing~CGraphAxis~MinorUnit.html
+IDH_2234=PDSIGraphing~CGraphAxis~Reverse.html
+IDH_2226=PDSIGraphing~CGraphAxis~ShowGridlines.html
+IDH_2228=PDSIGraphing~CGraphAxis~ShowMinorGridlines.html
+IDH_2254=PDSIGraphing~CGraphAxis~ShowScale.html
+IDH_2236=PDSIGraphing~CGraphAxis~Unit.html
+IDH_2370=PDSIGraphing~CGraphLabel.html
+IDH_2388=PDSIGraphing~CGraphLabel~BackColor.html
+IDH_2390=PDSIGraphing~CGraphLabel~BorderColor.html
+IDH_2392=PDSIGraphing~CGraphLabel~Caption.html
+IDH_2372=PDSIGraphing~CGraphLabel~Font.html
+IDH_2380=PDSIGraphing~CGraphLabel~Height.html
+IDH_2376=PDSIGraphing~CGraphLabel~Leftx.html
+IDH_2384=PDSIGraphing~CGraphLabel~OffsetX.html
+IDH_2386=PDSIGraphing~CGraphLabel~OffsetY.html
+IDH_2374=PDSIGraphing~CGraphLabel~Parent.html
+IDH_2382=PDSIGraphing~CGraphLabel~Top.html
+IDH_2394=PDSIGraphing~CGraphLabel~Visible.html
+IDH_2378=PDSIGraphing~CGraphLabel~Wide.html
+IDH_2850=PDSIGraphing~CLegend.html
+IDH_2872=PDSIGraphing~CLegend~BackColor.html
+IDH_2870=PDSIGraphing~CLegend~BorderColor.html
+IDH_2874=PDSIGraphing~CLegend~Font.html
+IDH_2864=PDSIGraphing~CLegend~HAlign.html
+IDH_2860=PDSIGraphing~CLegend~Height.html
+IDH_2856=PDSIGraphing~CLegend~OffsetX.html
+IDH_2858=PDSIGraphing~CLegend~OffsetY.html
+IDH_2866=PDSIGraphing~CLegend~VAlign.html
+IDH_2868=PDSIGraphing~CLegend~Visible.html
+IDH_2862=PDSIGraphing~CLegend~Width.html
+IDH_2854=PDSIGraphing~CLegend~X.html
+IDH_2852=PDSIGraphing~CLegend~Y.html
+IDH_3004=PDSIGraphing~CLine.html
+IDH_3032=PDSIGraphing~CLine~Caption.html
+IDH_3030=PDSIGraphing~CLine~Color.html
+IDH_3024=PDSIGraphing~CLine~Font.html
+IDH_3018=PDSIGraphing~CLine~Height.html
+IDH_3006=PDSIGraphing~CLine~Label.html
+IDH_3010=PDSIGraphing~CLine~LabelHorizontalPos.html
+IDH_3008=PDSIGraphing~CLine~LabelVerticalPos.html
+IDH_3022=PDSIGraphing~CLine~LineStyle.html
+IDH_3028=PDSIGraphing~CLine~PtA.html
+IDH_3026=PDSIGraphing~CLine~PtB.html
+IDH_3020=PDSIGraphing~CLine~Size.html
+IDH_3036=PDSIGraphing~CLine~TagLineColor.html
+IDH_3040=PDSIGraphing~CLine~TagLineSize.html
+IDH_3038=PDSIGraphing~CLine~TagLineStyle.html
+IDH_3034=PDSIGraphing~CLine~TagLineVisible.html
+IDH_3016=PDSIGraphing~CLine~Width.html
+IDH_3012=PDSIGraphing~CLine~X.html
+IDH_3014=PDSIGraphing~CLine~Y.html
+IDH_2629=PDSIGraphing~CLineCol.html
+IDH_2630=PDSIGraphing~CLineCol~Add.html
+IDH_2633=PDSIGraphing~CLineCol~Remove.html
+IDH_2632=PDSIGraphing~CLineCol~Count.html
+IDH_2631=PDSIGraphing~CLineCol~Item.html
+IDH_2805=PDSIGraphing~CLineObj.html
+IDH_2835=PDSIGraphing~CLineObj~CaptionBackColor.html
+IDH_2834=PDSIGraphing~CLineObj~CaptionBorder.html
+IDH_2836=PDSIGraphing~CLineObj~CaptionBorderColor.html
+IDH_2833=PDSIGraphing~CLineObj~CaptionHeight.html
+IDH_2841=PDSIGraphing~CLineObj~CaptionHzAlign.html
+IDH_2830=PDSIGraphing~CLineObj~CaptionOffsetX.html
+IDH_2831=PDSIGraphing~CLineObj~CaptionOffsetY.html
+IDH_2837=PDSIGraphing~CLineObj~CaptionTransparent.html
+IDH_2843=PDSIGraphing~CLineObj~CaptionVertAlign.html
+IDH_2832=PDSIGraphing~CLineObj~CaptionWidth.html
+IDH_2828=PDSIGraphing~CLineObj~CaptionX.html
+IDH_2829=PDSIGraphing~CLineObj~CaptionY.html
+IDH_2812=PDSIGraphing~CLineObj~Color.html
+IDH_2827=PDSIGraphing~CLineObj~Deleted.html
+IDH_2824=PDSIGraphing~CLineObj~Enabled.html
+IDH_2810=PDSIGraphing~CLineObj~Font.html
+IDH_2808=PDSIGraphing~CLineObj~Key.html
+IDH_2826=PDSIGraphing~CLineObj~Label.html
+IDH_2820=PDSIGraphing~CLineObj~LineStyle.html
+IDH_2845=PDSIGraphing~CLineObj~LineType.html
+IDH_2822=PDSIGraphing~CLineObj~Moved.html
+IDH_2817=PDSIGraphing~CLineObj~PointA.html
+IDH_2818=PDSIGraphing~CLineObj~PointB.html
+IDH_2849=PDSIGraphing~CLineObj~ShowLabel.html
+IDH_2814=PDSIGraphing~CLineObj~Size.html
+IDH_2847=PDSIGraphing~CLineObj~TagLineColor.html
+IDH_2839=PDSIGraphing~CLineObj~TagLineStyle.html
+IDH_2816=PDSIGraphing~CLineObj~Visible.html
+IDH_2799=PDSIGraphing~CLineObjCol.html
+IDH_2800=PDSIGraphing~CLineObjCol~Add.html
+IDH_2803=PDSIGraphing~CLineObjCol~Remove.html
+IDH_2802=PDSIGraphing~CLineObjCol~Count.html
+IDH_2801=PDSIGraphing~CLineObjCol~Item.html
+IDH_2916=PDSIGraphing~CSeries.html
+IDH_2997=PDSIGraphing~CSeries~AllowLineStyle.html
+IDH_2987=PDSIGraphing~CSeries~CanShift.html
+IDH_2983=PDSIGraphing~CSeries~Created.html
+IDH_2931=PDSIGraphing~CSeries~DataLabelContents.html
+IDH_2982=PDSIGraphing~CSeries~DataLabelFont.html
+IDH_2933=PDSIGraphing~CSeries~DataLabelHorizontalPos.html
+IDH_2935=PDSIGraphing~CSeries~DataLabelVerticalPos.html
+IDH_2984=PDSIGraphing~CSeries~Deleted.html
+IDH_2919=PDSIGraphing~CSeries~Key.html
+IDH_2959=PDSIGraphing~CSeries~LineColor.html
+IDH_2961=PDSIGraphing~CSeries~LineSize.html
+IDH_2957=PDSIGraphing~CSeries~LineStyle.html
+IDH_2963=PDSIGraphing~CSeries~Locked.html
+IDH_2971=PDSIGraphing~CSeries~MarkerBorder.html
+IDH_2973=PDSIGraphing~CSeries~MarkerBorderColor.html
+IDH_2967=PDSIGraphing~CSeries~ScaleMaxX.html
+IDH_2965=PDSIGraphing~CSeries~ScaleMinX.html
+IDH_2969=PDSIGraphing~CSeries~ScaleXReverse.html
+IDH_2923=PDSIGraphing~CSeries~SeriesLabel.html
+IDH_2978=PDSIGraphing~CSeries~SeriesPoints.html
+IDH_2941=PDSIGraphing~CSeries~SeriesShape.html
+IDH_2943=PDSIGraphing~CSeries~SeriesShapeColor.html
+IDH_2945=PDSIGraphing~CSeries~SeriesShapeSize.html
+IDH_2985=PDSIGraphing~CSeries~ShiftDepth.html
+IDH_2986=PDSIGraphing~CSeries~ShiftPressure.html
+IDH_2925=PDSIGraphing~CSeries~ShowDataLabel.html
+IDH_2927=PDSIGraphing~CSeries~ShowInLegend.html
+IDH_2955=PDSIGraphing~CSeries~ShowLine.html
+IDH_2929=PDSIGraphing~CSeries~ShowMarkers.html
+IDH_2947=PDSIGraphing~CSeries~ShowTrendline.html
+IDH_2975=PDSIGraphing~CSeries~SpecialSeries.html
+IDH_2990=PDSIGraphing~CSeries~TipOrderXY.html
+IDH_2980=PDSIGraphing~CSeries~TrendA.html
+IDH_2981=PDSIGraphing~CSeries~TrendB.html
+IDH_2951=PDSIGraphing~CSeries~TrendForecastBackward.html
+IDH_2949=PDSIGraphing~CSeries~TrendForecastForward.html
+IDH_2937=PDSIGraphing~CSeries~TrendlineColor.html
+IDH_2921=PDSIGraphing~CSeries~TrendlineLabel.html
+IDH_2939=PDSIGraphing~CSeries~TrendlineSize.html
+IDH_2953=PDSIGraphing~CSeries~TrendLineStyle.html
+IDH_2979=PDSIGraphing~CSeries~TrendPoints.html
+IDH_2977=PDSIGraphing~CSeries~Visible.html
+IDH_2993=PDSIGraphing~CSeries~XDecimals.html
+IDH_2995=PDSIGraphing~CSeries~XFormat.html
+IDH_2988=PDSIGraphing~CSeries~XLabel.html
+IDH_2991=PDSIGraphing~CSeries~XUOM.html
+IDH_2994=PDSIGraphing~CSeries~YDecimals.html
+IDH_2996=PDSIGraphing~CSeries~YFormat.html
+IDH_2989=PDSIGraphing~CSeries~YLabel.html
+IDH_2992=PDSIGraphing~CSeries~YUOM.html
+IDH_2623=PDSIGraphing~CSeriesCol.html
+IDH_2624=PDSIGraphing~CSeriesCol~Add.html
+IDH_2627=PDSIGraphing~CSeriesCol~Remove.html
+IDH_2626=PDSIGraphing~CSeriesCol~Count.html
+IDH_2625=PDSIGraphing~CSeriesCol~Item.html
+IDH_2635=PDSIGraphing~CSeriesPoint.html
+IDH_2646=PDSIGraphing~CSeriesPoint~Deleted.html
+IDH_2644=PDSIGraphing~CSeriesPoint~IsNew.html
+IDH_2638=PDSIGraphing~CSeriesPoint~Key.html
+IDH_2648=PDSIGraphing~CSeriesPoint~RecID.html
+IDH_2642=PDSIGraphing~CSeriesPoint~X.html
+IDH_2640=PDSIGraphing~CSeriesPoint~Y.html
+IDH_2649=PDSIGraphing~CSeriesPoints.html
+IDH_2650=PDSIGraphing~CSeriesPoints~Add.html
+IDH_2653=PDSIGraphing~CSeriesPoints~Remove.html
+IDH_2652=PDSIGraphing~CSeriesPoints~Count.html
+IDH_2651=PDSIGraphing~CSeriesPoints~Item.html
+IDH_2875=PDSIGraphing~CText.html
+IDH_2901=PDSIGraphing~CText~BackColor.html
+IDH_2903=PDSIGraphing~CText~BorderColor.html
+IDH_2889=PDSIGraphing~CText~HAlign.html
+IDH_2885=PDSIGraphing~CText~Height.html
+IDH_2883=PDSIGraphing~CText~OffsetX.html
+IDH_2881=PDSIGraphing~CText~OffsetY.html
+IDH_2899=PDSIGraphing~CText~SubTitle.html
+IDH_2909=PDSIGraphing~CText~SubTitleFont.html
+IDH_2913=PDSIGraphing~CText~SubTitleMask.html
+IDH_2895=PDSIGraphing~CText~Text.html
+IDH_2905=PDSIGraphing~CText~TextFont.html
+IDH_2915=PDSIGraphing~CText~TextMask.html
+IDH_2897=PDSIGraphing~CText~Title.html
+IDH_2907=PDSIGraphing~CText~TitleFont.html
+IDH_2911=PDSIGraphing~CText~TitleMask.html
+IDH_2891=PDSIGraphing~CText~VAlign.html
+IDH_2893=PDSIGraphing~CText~Visible.html
+IDH_2887=PDSIGraphing~CText~Width.html
+IDH_2879=PDSIGraphing~CText~X.html
+IDH_2877=PDSIGraphing~CText~Y.html
+IDH_2741=PDSIGraphing~CTextObj.html
+IDH_2759=PDSIGraphing~CTextObj~BackColor.html
+IDH_2774=PDSIGraphing~CTextObj~Border.html
+IDH_2761=PDSIGraphing~CTextObj~BorderColor.html
+IDH_2763=PDSIGraphing~CTextObj~Caption.html
+IDH_2772=PDSIGraphing~CTextObj~Deleted.html
+IDH_2743=PDSIGraphing~CTextObj~Font.html
+IDH_2751=PDSIGraphing~CTextObj~Height.html
+IDH_2770=PDSIGraphing~CTextObj~IsNew.html
+IDH_2768=PDSIGraphing~CTextObj~Key.html
+IDH_2747=PDSIGraphing~CTextObj~Leftx.html
+IDH_2755=PDSIGraphing~CTextObj~OffsetX.html
+IDH_2757=PDSIGraphing~CTextObj~OffsetY.html
+IDH_2745=PDSIGraphing~CTextObj~Parent.html
+IDH_2753=PDSIGraphing~CTextObj~Top.html
+IDH_2776=PDSIGraphing~CTextObj~Transparent.html
+IDH_2765=PDSIGraphing~CTextObj~Visible.html
+IDH_2749=PDSIGraphing~CTextObj~Wide.html
+IDH_2778=PDSIGraphing~CTextObj~X.html
+IDH_2780=PDSIGraphing~CTextObj~Y.html
+IDH_2781=PDSIGraphing~CTextObjCol.html
+IDH_2782=PDSIGraphing~CTextObjCol~Add.html
+IDH_2785=PDSIGraphing~CTextObjCol~Remove.html
+IDH_2784=PDSIGraphing~CTextObjCol~Count.html
+IDH_2783=PDSIGraphing~CTextObjCol~Item.html
+IDH_2672=PDSIGraphing~CTrend.html
+IDH_2679=PDSIGraphing~CTrend~Caption.html
+IDH_2725=PDSIGraphing~CTrend~CaptionBackColor.html
+IDH_2724=PDSIGraphing~CTrend~CaptionBorder.html
+IDH_2726=PDSIGraphing~CTrend~CaptionBorderColor.html
+IDH_2723=PDSIGraphing~CTrend~CaptionHeight.html
+IDH_2720=PDSIGraphing~CTrend~CaptionOffsetX.html
+IDH_2721=PDSIGraphing~CTrend~CaptionOffsetY.html
+IDH_2727=PDSIGraphing~CTrend~CaptionTransparent.html
+IDH_2722=PDSIGraphing~CTrend~CaptionWidth.html
+IDH_2718=PDSIGraphing~CTrend~CaptionX.html
+IDH_2719=PDSIGraphing~CTrend~CaptionY.html
+IDH_2683=PDSIGraphing~CTrend~Color.html
+IDH_2716=PDSIGraphing~CTrend~Deleted.html
+IDH_2699=PDSIGraphing~CTrend~Enabled.html
+IDH_2677=PDSIGraphing~CTrend~Font.html
+IDH_2693=PDSIGraphing~CTrend~ForecastBackward.html
+IDH_2691=PDSIGraphing~CTrend~ForecastForward.html
+IDH_2681=PDSIGraphing~CTrend~Gradient.html
+IDH_2739=PDSIGraphing~CTrend~KeepWithData.html
+IDH_2675=PDSIGraphing~CTrend~Key.html
+IDH_2711=PDSIGraphing~CTrend~LinearRegressionLine.html
+IDH_2695=PDSIGraphing~CTrend~LineStyle.html
+IDH_2697=PDSIGraphing~CTrend~Moved.html
+IDH_2717=PDSIGraphing~CTrend~NeedsRecalc.html
+IDH_2688=PDSIGraphing~CTrend~PointA.html
+IDH_2689=PDSIGraphing~CTrend~PointB.html
+IDH_2740=PDSIGraphing~CTrend~Points.html
+IDH_2737=PDSIGraphing~CTrend~RegressionType.html
+IDH_2709=PDSIGraphing~CTrend~Rsquared.html
+IDH_2701=PDSIGraphing~CTrend~ShowEquation.html
+IDH_2735=PDSIGraphing~CTrend~ShowGradient.html
+IDH_2713=PDSIGraphing~CTrend~ShowInLegend.html
+IDH_2733=PDSIGraphing~CTrend~ShowLabel.html
+IDH_2703=PDSIGraphing~CTrend~ShowRSquared.html
+IDH_2685=PDSIGraphing~CTrend~Size.html
+IDH_2705=PDSIGraphing~CTrend~Slope.html
+IDH_2731=PDSIGraphing~CTrend~TagLineColor.html
+IDH_2729=PDSIGraphing~CTrend~TagLineStyle.html
+IDH_2715=PDSIGraphing~CTrend~TrendLabel.html
+IDH_2687=PDSIGraphing~CTrend~Visible.html
+IDH_2707=PDSIGraphing~CTrend~YSection.html
+IDH_2998=PDSIGraphing~CTrendCol.html
+IDH_2999=PDSIGraphing~CTrendCol~Add.html
+IDH_3002=PDSIGraphing~CTrendCol~Remove.html
+IDH_3001=PDSIGraphing~CTrendCol~Count.html
+IDH_3000=PDSIGraphing~CTrendCol~Item.html
+IDH_2527=PDSIGraphing~PDSIGraph.html
+IDH_2551=PDSIGraphing~PDSIGraph~ClearGraphPicture.html
+IDH_2614=PDSIGraphing~PDSIGraph~ClearTools.html
+IDH_2612=PDSIGraphing~PDSIGraph~DrawAbsoluteBorder.html
+IDH_2611=PDSIGraphing~PDSIGraph~DrawAbsoluteBox.html
+IDH_2610=PDSIGraphing~PDSIGraph~DrawBox.html
+IDH_2609=PDSIGraphing~PDSIGraph~DrawLine.html
+IDH_2613=PDSIGraphing~PDSIGraph~FindIntersections.html
+IDH_2605=PDSIGraphing~PDSIGraph~InitGraph.html
+IDH_2606=PDSIGraphing~PDSIGraph~InitTools.html
+IDH_2586=PDSIGraphing~PDSIGraph~MeReference.html
+IDH_2548=PDSIGraphing~PDSIGraph~RaiseConfigChangeEvent.html
+IDH_2608=PDSIGraphing~PDSIGraph~ReDrawIt.html
+IDH_2601=PDSIGraphing~PDSIGraph~Refresh.html
+IDH_2607=PDSIGraphing~PDSIGraph~SelectedPointRegression.html
+IDH_2600=PDSIGraphing~PDSIGraph~SelectExtendLineTool.html
+IDH_2595=PDSIGraphing~PDSIGraph~SelectGradientTool.html
+IDH_2598=PDSIGraphing~PDSIGraph~SelectGroupSelectionTool.html
+IDH_2594=PDSIGraphing~PDSIGraph~SelectLineTool_Horizontal.html
+IDH_2597=PDSIGraphing~PDSIGraph~SelectSelectionTool.html
+IDH_2599=PDSIGraphing~PDSIGraph~SelectSeriesSelectionTool.html
+IDH_2596=PDSIGraphing~PDSIGraph~SelectTextTool.html
+IDH_2593=PDSIGraphing~PDSIGraph~SelectZoomTool.html
+IDH_2602=PDSIGraphing~PDSIGraph~ShowOptions.html
+IDH_2603=PDSIGraphing~PDSIGraph~ShowSeriesOptions.html
+IDH_2604=PDSIGraphing~PDSIGraph~UnselectAll.html
+IDH_2544=PDSIGraphing~PDSIGraph~AllowConfiguration.html
+IDH_2545=PDSIGraphing~PDSIGraph~AllowConfigurationSeries.html
+IDH_2558=PDSIGraphing~PDSIGraph~AllowDragLines.html
+IDH_2547=PDSIGraphing~PDSIGraph~AllowDynamicSelection.html
+IDH_2583=PDSIGraphing~PDSIGraph~AllowSync.html
+IDH_2556=PDSIGraphing~PDSIGraph~Appearance.html
+IDH_2576=PDSIGraphing~PDSIGraph~BackColor.html
+IDH_2557=PDSIGraphing~PDSIGraph~BorderStyle.html
+IDH_2577=PDSIGraphing~PDSIGraph~ChartBackColor.html
+IDH_2578=PDSIGraphing~PDSIGraph~ChartBorderColor.html
+IDH_2575=PDSIGraphing~PDSIGraph~ChartLabel.html
+IDH_2564=PDSIGraphing~PDSIGraph~DefaultTrend.html
+IDH_2542=PDSIGraphing~PDSIGraph~EnableAddPeakMenu.html
+IDH_2543=PDSIGraphing~PDSIGraph~EnableTracking.html
+IDH_2549=PDSIGraphing~PDSIGraph~EnableTrackScanning.html
+IDH_2539=PDSIGraphing~PDSIGraph~GraphBottom.html
+IDH_2552=PDSIGraphing~PDSIGraph~GraphGraphHWnd.html
+IDH_2540=PDSIGraphing~PDSIGraph~GraphLeft.html
+IDH_2559=PDSIGraphing~PDSIGraph~GraphLegend.html
+IDH_2550=PDSIGraphing~PDSIGraph~GraphPicture.html
+IDH_2541=PDSIGraphing~PDSIGraph~GraphRight.html
+IDH_2553=PDSIGraphing~PDSIGraph~GraphText.html
+IDH_2538=PDSIGraphing~PDSIGraph~GraphTop.html
+IDH_2554=PDSIGraphing~PDSIGraph~InterceptFont.html
+IDH_2581=PDSIGraphing~PDSIGraph~InterceptUnits.html
+IDH_2546=PDSIGraphing~PDSIGraph~IsSyncPartner.html
+IDH_2563=PDSIGraphing~PDSIGraph~LineObjects.html
+IDH_2562=PDSIGraphing~PDSIGraph~Lines.html
+IDH_2582=PDSIGraphing~PDSIGraph~MultiScale.html
+IDH_2555=PDSIGraphing~PDSIGraph~NoRightMargin.html
+IDH_2568=PDSIGraphing~PDSIGraph~SelectedPointsSeries.html
+IDH_2567=PDSIGraphing~PDSIGraph~Series.html
+IDH_2585=PDSIGraphing~PDSIGraph~ShowInterceptDepth.html
+IDH_2584=PDSIGraphing~PDSIGraph~ShowInterceptPoint.html
+IDH_2537=PDSIGraphing~PDSIGraph~SyncGraph.html
+IDH_2590=PDSIGraphing~PDSIGraph~Text_Author.html
+IDH_2591=PDSIGraphing~PDSIGraph~Text_Created.html
+IDH_2592=PDSIGraphing~PDSIGraph~Text_Modified.html
+IDH_2588=PDSIGraphing~PDSIGraph~Text_Suite.html
+IDH_2589=PDSIGraphing~PDSIGraph~Text_ViewTitle.html
+IDH_2587=PDSIGraphing~PDSIGraph~Text_WellPath.html
+IDH_2561=PDSIGraphing~PDSIGraph~TextObjects.html
+IDH_2566=PDSIGraphing~PDSIGraph~TrackPoint.html
+IDH_2565=PDSIGraphing~PDSIGraph~TrackSeries.html
+IDH_2579=PDSIGraphing~PDSIGraph~TrendLabelContents.html
+IDH_2580=PDSIGraphing~PDSIGraph~TrendLabelUnits.html
+IDH_2560=PDSIGraphing~PDSIGraph~Trends.html
+IDH_2570=PDSIGraphing~PDSIGraph~XAxis.html
+IDH_2574=PDSIGraphing~PDSIGraph~XAxisLabel.html
+IDH_2569=PDSIGraphing~PDSIGraph~YAxis.html
+IDH_2573=PDSIGraphing~PDSIGraph~YAxisLabel.html
+IDH_2572=PDSIGraphing~PDSIGraph~ZoomXAxis.html
+IDH_2571=PDSIGraphing~PDSIGraph~ZoomYAxis.html
+IDH_2536=PDSIGraphing~PDSIGraph~AddPeak_EV.html
+IDH_2535=PDSIGraphing~PDSIGraph~ConfigurationChanged_EV.html
+IDH_2532=PDSIGraphing~PDSIGraph~GroupSelectionCancelled_EV.html
+IDH_2528=PDSIGraphing~PDSIGraph~Redraw_EV.html
+IDH_2534=PDSIGraphing~PDSIGraph~RightClick_EV.html
+IDH_2529=PDSIGraphing~PDSIGraph~ScaleChanged_EV.html
+IDH_2533=PDSIGraphing~PDSIGraph~Tracking_EV.html
+IDH_2531=PDSIGraphing~PDSIGraph~ZoomCancelled_EV.html
+IDH_2530=PDSIGraphing~PDSIGraph~ZoomScaleChanged_EV.html
+

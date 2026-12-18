@@ -1,0 +1,22 @@
+Name: {@ImpactOnOps}, Text: If {Lessons_Learnt.LLImpactOnOpsID} = 0 Then
+"Critical"
+Else If {Lessons_Learnt.LLImpactOnOpsID} = 1 Then
+"Serious"
+Else If {Lessons_Learnt.LLImpactOnOpsID} = 2 Then
+"Minor"
+Else If {Lessons_Learnt.LLImpactOnOpsID} = 3 Then
+"Suggestion"
+Else
+" "
+
+Name: {@WellName}, Text: If {tblSideTrack.WellType} = "Main" Then
+{Well_Table.Well}
+Else
+{Well_Table.Well} + " " + {tblSideTrack.WellType}
+
+Name: {@DepthLabel}, Text: "(" + UNITSuomlabel ("Lessons_Learnt","LLDepth") + ")"
+
+
+Name: {@Depth}, Text: ToText(UNITSuomGetUnit ("Lessons_Learnt","LLDepth",{Lessons_Learnt.LLDepth}),1,"")
++ " (" + UNITSuomlabel ("Lessons_Learnt","LLDepth") + ")"
+

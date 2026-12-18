@@ -1,0 +1,215 @@
+Name: {@LastCasing}, Text: 989.076
+Name: {@DTCS}, Text: // Calculate difference from midnight to time value of Date Time Circulation Stopped Field.
+//
+
+numberVar DTCS := DTSToSeconds(ToText({Wireline Mud Table.Date Time Circ Stopped}))/3600;
+numberVar DTLOB :=  DTSToSeconds(ToText({Wireline Run Table.Date Time On Bottom}))/3600;
+numberVar DTDIFF := ({Wireline Run Table.Date Time On Bottom} - {Wireline Mud Table.Date Time Circ Stopped})*24;
+DTDIFF + DTLOB - DTCS
+Name: {@DepthRefElev}, Text: ToText(UNITSuomGetUnit ("Well_Table","Rig_RT_above_Datum",{Well_Table.Rig_RT_above_Datum}),1) + " (" + UNITSuomlabel ("Well_Table","Rig_RT_above_Datum") + ")"
+
+Name: {@GLElevation}, Text: ToText(UNITSuomGetUnit ("Well_Table","GL_Elevation",{Well_Table.GL_Elevation}),1) + " (" + UNITSuomlabel ("Well_Table","GL_Elevation") + ")"
+
+Name: {@WaterDepth}, Text: ToText(UNITSuomGetUnit ("Well_Table","Water_Depth",{Well_Table.Water_Depth}),1) + " (" + UNITSuomlabel ("Well_Table","Water_Depth") + ")"
+
+Name: {@HoleSize}, Text: If UNITSuomlabel ("Wireline_Header_Table","Bit_Size") = "in" then
+ToText(UNITSuomGetUnit ("Wireline_Header_Table","Bit_Size",{Wireline_Header_Table.Bit_Size}),2)+ " (" + UNITSuomlabel ("Wireline_Header_Table","Bit_Size") + ")"
+Else
+ToText(UNITSuomGetUnit ("Wireline_Header_Table","Bit_Size",{Wireline_Header_Table.Bit_Size}),0)+ " (" + UNITSuomlabel ("Wireline_Header_Table","Bit_Size") + ")"
+
+
+Name: {@DrillersDepth}, Text: ToText(UNITSuomGetUnit ("Wireline_Header_Table","Drillers_Depth",{Wireline_Header_Table.Drillers_Depth}),1) + " (" + UNITSuomlabel ("Wireline_Header_Table","Drillers_Depth") + ")"
+
+Name: {@LoggersDepth}, Text: ToText(UNITSuomGetUnit ("Wireline_Header_Table","Loggers_Depth",{Wireline_Header_Table.Loggers_Depth}),1) + " (" + UNITSuomlabel ("Wireline_Header_Table","Loggers_Depth") + ")"
+
+Name: {@SeabedTemp}, Text: ToText(UNITSuomGetUnit ("Wireline_Header_Table","Sea_Bed_Temp",{Wireline_Header_Table.Sea_Bed_Temp}),1) + " (" + UNITSuomlabel ("Wireline_Header_Table","Sea_Bed_Temp") + ")"
+
+Name: {@SurfaceTemp}, Text: ToText(UNITSuomGetUnit ("Wireline_Header_Table","Surface_Temp",{Wireline_Header_Table.Surface_Temp}),1) + " (" + UNITSuomlabel ("Wireline_Header_Table","Surface_Temp") + ")"
+
+Name: {@MaxBHT}, Text: ToText(UNITSuomGetUnit ("Wireline_Header_Table","Max_BHT_Temp",{Wireline_Header_Table.Max_BHT_Temp}),1) + " (" + UNITSuomlabel ("Wireline_Header_Table","Max_BHT_Temp") + ")"
+
+Name: {@MaxHoleDev}, Text: ToText(UNITSuomGetUnit ("Wireline_Header_Table","Max_Deviation",{Wireline_Header_Table.Max_Deviation}),1) + " (" + UNITSuomlabel ("Wireline_Header_Table","Max_Deviation") + ")"
+
+Name: {@MaxDevDepth}, Text: ToText(UNITSuomGetUnit ("Wireline_Header_Table","Deviation_Depth",{Wireline_Header_Table.Deviation_Depth}),1) + " (" + UNITSuomlabel ("Wireline_Header_Table","Deviation_Depth") + ")"
+
+Name: {@Easting}, Text: If {Well_Table.Long_Deg}> 0 Then
+ToText(Truncate ({Well_Table.Easting},3 ),3) + " E"
+Else IF {Well_Table.Easting} <=0 Then
+ToText(ABS(Truncate ({Well_Table.Easting},3 )),3) + " W"
+
+Name: {@Northing}, Text: If {Well_Table.Lat_Deg}> 0 Then
+ToText(Truncate ({Well_Table.Northing},3 ),3) + " N"
+Else IF {Well_Table.Northing} <=0 Then
+ToText(ABS(Truncate ({Well_Table.Northing},3 )),3) + " S"
+
+Name: {@Longitude}, Text: If {Well_Table.Long_Deg} >= 0 Then
+    ToText(Abs({Well_Table.Long_Deg}),"000",0) + "° " + ToText({Well_Table.Long_Min},"00",0) + "' " + ToText({Well_Table.Long_Sec},"00.000",3) + '"' + " East"
+Else
+    ToText(Abs({Well_Table.Long_Deg}),"000",0) + "° " + ToText({Well_Table.Long_Min},"00",0) + "' " + ToText({Well_Table.Long_Sec},"00.000",3) + '"' + " West"
+
+
+Name: {@Latitude}, Text: IF {Well_Table.Lat_Deg} >= 0 Then
+    ToText(Abs({Well_Table.Lat_Deg}),"000",0) + "° " + ToText({Well_Table.Lat_Min},"00",0) + "' " + ToText({Well_Table.Lat_Sec},"00.000",3) + '"' + " North"
+Else
+    ToText(Abs({Well_Table.Lat_Deg}),"000",0) + "° " + ToText({Well_Table.Lat_Min},"00",0) + "' " + ToText({Well_Table.Lat_Sec},"00.000",3) + '"' + " South"
+
+
+Name: {@WellName}, Text: If {tblSideTrack.WellType} = "Main" Then
+{Well_Table.Well}
+Else
+{Well_Table.Well} + " " + {tblSideTrack.WellType}
+
+Subreport:
+Name: {@CasingID}, Text: If (UNITSuomlabel ("Well_Casing_Table","Casing_ID")) = "mm" Then
+ToText(UNITSuomGetUnit ("Well_Casing_Table","Casing_ID",{Well_Casing_Table.Casing_ID}),0)
+Else
+ToText(UNITSuomGetUnit ("Well_Casing_Table","Casing_ID",{Well_Casing_Table.Casing_ID}),3)
+
+Name: {@CasingWeight}, Text: UNITSuomGetUnit ("Well_Casing_Table","Weight",{Well_Casing_Table.Weight})
+
+Name: {@ShoeDepthLabel}, Text: "(" + UNITSuomlabel ("Well_Casing_Table","Shoe") + "MDRT)"
+
+Name: {@ShoeDepthTVDLabel}, Text: "(" + UNITSuomlabel ("Well_Casing_Table","Shoe_Depth_TVDRT") + "TVDRT)"
+
+Name: {@CasingODLabel}, Text: "(" + UNITSuomlabel ("Well_Casing_Table","Casing_OD") + ")"
+
+Name: {@CasingIDLabel}, Text: "(" + UNITSuomlabel ("Well_Casing_Table","Casing_ID") + ")"
+
+Name: {@CasingWeightLabel}, Text: "(" + UNITSuomlabel ("Well_Casing_Table","Weight") + ")"
+
+Name: {@HoleSizeLabel}, Text: "(" + UNITSuomlabel ("Well_Casing_Table","Hole_Size") + ")"
+
+Name: {@ShoeDepthMDRT}, Text: UNITSuomGetUnit ("Well_Casing_Table","Shoe",{Well_Casing_Table.Shoe})
+
+Name: {@ShoeDepthTVDRT}, Text: UNITSuomGetUnit ("Well_Casing_Table","Shoe_Depth_TVDRT",{Well_Casing_Table.Shoe_Depth_TVDRT})
+
+Name: {@CasingOD}, Text: If (UNITSuomlabel ("Well_Casing_Table","Casing_OD")) = "mm" Then
+ToText(UNITSuomGetUnit ("Well_Casing_Table","Casing_OD",{Well_Casing_Table.Casing_OD}),0)
+Else
+ToText(UNITSuomGetUnit ("Well_Casing_Table","Casing_OD",{Well_Casing_Table.Casing_OD}),3)
+
+Name: {@HoleSize}, Text: If (UNITSuomlabel ("Well_Casing_Table","Hole_Size")) = "mm" Then
+ToText(UNITSuomGetUnit ("Well_Casing_Table","Hole_Size",{Well_Casing_Table.Hole_Size}),0)
+Else
+ToText(UNITSuomGetUnit ("Well_Casing_Table","Hole_Size",{Well_Casing_Table.Hole_Size}),2)
+
+
+Subreport:
+Name: {@DateMudCheck}, Text: 
+
+Name: {@SampleFrom}, Text: If Length({Wireline_Mud_Table.Sample_From}) > 0 Then
+UpperCase (Left ({Wireline_Mud_Table.Sample_From}, 1)) + LowerCase (Right ({Wireline_Mud_Table.Sample_From},Length ({Wireline_Mud_Table.Sample_From})-1 ))
+Else
+""
+Name: {@CircTimeLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Circ_Time") + ")"
+
+Name: {@MWLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Mud_Weight") + ")"
+
+Name: {@KCLLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Mud_KCL_pc") + ")"
+
+Name: {@CLLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Mud_Chlorides") + ")"
+
+Name: {@FLLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Mud_Fluid_Loss") + ")"
+
+Name: {@BariteLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Mud_Barite_pc") + ")"
+
+Name: {@RmfLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Rmf") + ")"
+
+Name: {@CircTime}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Circ_Time",{Wireline_Mud_Table.Circ_Time})
+
+Name: {@MudWeight}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Mud_Weight",{Wireline_Mud_Table.Mud_Weight})
+
+Name: {@KCL}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Mud_KCl_pc",{Wireline_Mud_Table.Mud_KCl_pc})
+
+Name: {@Chlorides}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Mud_Chlorides",{Wireline_Mud_Table.Mud_Chlorides})
+
+Name: {@FLuidLoss}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Mud_Fluid_Loss",{Wireline_Mud_Table.Mud_Fluid_Loss})
+
+Name: {@Barite}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Mud_Barite_pc",{Wireline_Mud_Table.Mud_Barite_pc})
+
+Name: {@Rmf}, Text: ToText(UNITSuomGetUnit ("Wireline_Mud_Table","Rmf",{Wireline_Mud_Table.Rmf}),3) + " @ " +
+ToText(UNITSuomGetUnit ("Wireline_Mud_Table","Rmf_Temp",{Wireline_Mud_Table.Rmf_Temp}),1) + " " + UNITSuomlabel ("Wireline_Mud_Table","Rmf_Temp")
+
+Name: {@Rm}, Text: ToText(UNITSuomGetUnit ("Wireline_Mud_Table","Rm",{Wireline_Mud_Table.Rm}),3) + " @ " +
+ToText(UNITSuomGetUnit ("Wireline_Mud_Table","Rm_Temp",{Wireline_Mud_Table.Rm_Temp}),1) + " " + UNITSuomlabel ("Wireline_Mud_Table","Rm_Temp")
+
+Name: {@Rmc}, Text: ToText(UNITSuomGetUnit ("Wireline_Mud_Table","Rmc",{Wireline_Mud_Table.Rmc}),3) + " @ " +
+ToText(UNITSuomGetUnit ("Wireline_Mud_Table","Rmc_Temp",{Wireline_Mud_Table.Rmc_Temp}),1) + " " + UNITSuomlabel ("Wireline_Mud_Table","Rmc_Temp")
+
+
+Subreport:
+Name: {@DateMudCheck}, Text: {Wireline_Mud_Table.Date_Mud_Check}
+
+Name: {@CircTimeLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Circ_Time") + ")"
+
+Name: {@CircTime}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Circ_Time",{Wireline_Mud_Table.Circ_Time})
+
+Name: {@MWLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Mud_Weight") + ")"
+
+Name: {@MudWeight}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Mud_Weight",{Wireline_Mud_Table.Mud_Weight})
+
+Name: {@MWHot}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Hot_Mud_Weight",{Wireline_Mud_Table.Hot_Mud_Weight})
+
+Name: {@MWHotLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Hot_Mud_Weight") + ")"
+
+Name: {@CaCL2Label}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","WP_CaCL2") + ")"
+
+Name: {@WPSalinityLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","WP_Salinity") + ")"
+
+Name: {@TotalSolidsLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Mud_Solids_pc") + ")"
+
+Name: {@FunnelViscLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Mud_Viscosity") + ")"
+
+Name: {@FLLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Mud_Fluid_Loss") + ")"
+
+Name: {@FLuidLoss}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Mud_Fluid_Loss",{Wireline_Mud_Table.Mud_Fluid_Loss})
+
+Name: {@ElectricalStabilityLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Electrical_Stability") + ")"
+
+Name: {@ElectricalStability}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Electrical_Stability",{Wireline_Mud_Table.Electrical_Stability})
+
+Name: {@FunnelViscosity}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Mud_Viscosity",{Wireline_Mud_Table.Mud_Viscosity})
+
+Name: {@CaCL2}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","WP_CaCL2",{Wireline_Mud_Table.WP_CaCL2})
+
+Name: {@WPSalinity}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","WP_Salinity",{Wireline_Mud_Table.WP_Salinity})
+
+Name: {@TotalSolids}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Mud_Solids_pc",{Wireline_Mud_Table.Mud_Solids_pc})
+
+
+Subreport:
+Name: {@ElapsedTime}, Text: DTDiffToSeconds({Wireline_Mud_Table.Date_Time_Circ_Stopped},{Wireline_Run_Table.Date_Time_On_Bottom})/3600
+
+Name: {@MaxBHTLabel}, Text: "(" + UNITSuomlabel ("Wireline_Run_Table","Max_BHT") + ")"
+
+Name: {@MaxBHTDepthLabel}, Text: "(" + UNITSuomlabel ("Wireline_Run_Table","MaxBHTDepth") + ")"
+
+Name: {@TimeCircLabel}, Text: "(" + UNITSuomlabel ("Wireline_Mud_Table","Circ_Time") + ")"
+
+Name: {@MaxBHT}, Text: UNITSuomGetUnit ("Wireline_Run_Table","Max_BHT",{Wireline_Run_Table.Max_BHT})
+
+Name: {@MaxBHTDepth}, Text: UNITSuomGetUnit ("Wireline_Run_Table","MaxBHTDepth",{Wireline_Run_Table.MaxBHTDepth})
+
+Name: {@CircTime}, Text: UNITSuomGetUnit ("Wireline_Mud_Table","Circ_Time",{Wireline_Mud_Table.Circ_Time})
+
+
+Subreport:
+Name: {@RunNumber}, Text: {Wireline_Run_Table.Run_Number}
+
+Name: {@LogFromDepthLabel}, Text: "(" + UNITSuomlabel ("Wireline_Run_Table","Log_From_Depth") + ")"
+
+Name: {@LogToDepthLabel}, Text: "(" + UNITSuomlabel ("Wireline_Run_Table","Log_To_Depth") + ")"
+
+Name: {@RepeatFromDepthLabel}, Text: "(" + UNITSuomlabel ("Wireline_Run_Table","Repeat_From_Depth") + ")"
+
+Name: {@RepeatToDepthLabel}, Text: "(" + UNITSuomlabel ("Wireline_Run_Table","Repeat_To_Depth") + ")"
+
+Name: {@LogFromDepth}, Text: UNITSuomGetUnit ("Wireline_Run_Table","Log_From_Depth",{Wireline_Run_Table.Log_From_Depth})
+
+Name: {@LogToDepth}, Text: UNITSuomGetUnit ("Wireline_Run_Table","Log_To_Depth",{Wireline_Run_Table.Log_To_Depth})
+
+Name: {@RepeatFromDepth}, Text: UNITSuomGetUnit ("Wireline_Run_Table","Repeat_From_Depth",{Wireline_Run_Table.Repeat_From_Depth})
+
+Name: {@RepeatToDepth}, Text: UNITSuomGetUnit ("Wireline_Run_Table","Repeat_to_Depth",{Wireline_Run_Table.Repeat_to_Depth})
+
+

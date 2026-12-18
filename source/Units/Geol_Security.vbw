@@ -1,0 +1,14 @@
+frmChangePW = 69, 32, 679, 472, , 74, 360, 528, 608, C
+clsAddUser = 90, 0, 764, 780, 
+frmAddUser = -1, 11, 813, 671, , 0, 0, 758, 608, C
+modMain = 88, 116, 916, 598, C
+frmDuplicateWell = 88, 116, 847, 579, Z, 66, 87, 825, 550, C
+frmSelectWell = 154, 203, 913, 666, , 110, 145, 869, 608, C
+frmModuleSecurity = 44, 58, 791, 453, , 88, 116, 835, 511, C
+frmLogin = 5, 5, 904, 515, , 66, 66, 560, 506, C
+frmWellSecurity = 176, 232, 1048, 716, , 154, 203, 915, 740, C
+clsWellSecurity = 0, 0, 762, 613, 
+clsEncryption = 88, 116, 869, 521, 
+clsModuleUser = -72, 166, 709, 571, 
+clsLogin = 21, 25, 880, 785, C
+adoGUID = 0, 0, 0, 0, C

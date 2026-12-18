@@ -1,0 +1,130 @@
+Name: {@Header}, Text: 
+Name: {@RigRTE_FT}, Text: "(" + ToText(({Well Table.Rig RT above Datum}/3.2808399),"#####.#") + " ft)"
+Name: {@Easting}, Text: ToText({Well_Table.Easting},3," ")
+
+Name: {@Northing}, Text: ToText(Abs({Well_Table.Northing}),3," ")
+
+Name: {@RTElevation}, Text: ToText(UNITSuomGetUnit ("Well_Table","Rig_RT_above_Datum",{Well_Table.Rig_RT_above_Datum}),1) 
++ " (" + UNITSuomlabel ("Well_Table","Rig_RT_above_Datum") + ")"
+
+Name: {@WaterDepth}, Text: ToText(UNITSuomGetUnit ("Well_Table","Water_Depth",{Well_Table.Water_Depth}),1) 
++ " (" + UNITSuomlabel ("Well_Table","Water_Depth") + ")"
+
+Name: {@HoleSize}, Text: If (UNITSuomlabel ("Wireline_Header_Table","Bit_Size")) = "in" Then
+    ToText(UNITSuomGetUnit ("Wireline_Header_Table","Bit_Size",{Wireline_Header_Table.Bit_Size}),3) + 
+    " (" + UNITSuomlabel ("Wireline_Header_Table","Bit_Size") + ")"
+Else
+    ToText(UNITSuomGetUnit ("Wireline_Header_Table","Bit_Size",{Wireline_Header_Table.Bit_Size}),0) + 
+    " (" + UNITSuomlabel ("Wireline_Header_Table","Bit_Size") + ")"
+
+Name: {@LoggersTD}, Text: ToText(UNITSuomGetUnit("Wireline_Header_Table","Loggers_Depth",{Wireline_Header_Table.Loggers_Depth}),1) 
++ " (" +   UNITSuomlabel ("Wireline_Header_Table","Loggers_Depth") + ")"
+
+Name: {@ProbeDiameter}, Text: If (UNITSuomlabel ("Wireline_Pressure_Header_Table","Probe_Diameter") = "mm") Then
+    ToText(UNITSuomGetUnit ("Wireline_Pressure_Header_Table","Probe_Diameter",{Wireline_Pressure_Header_Table.Probe_Diameter}),0) + " (" + UNITSuomlabel ("Wireline_Pressure_Header_Table","Probe_Diameter") + ")" 
+Else
+    ToText(UNITSuomGetUnit ("Wireline_Pressure_Header_Table","Probe_Diameter",{Wireline_Pressure_Header_Table.Probe_Diameter}),1) + " (" + UNITSuomlabel ("Wireline_Pressure_Header_Table","Probe_Diameter") + ")" 
+
+
+Name: {@PretestDepthLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Pretest_Depth_MD") + ")"
+
+Name: {@PretestDepthTVDSSLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Pretest_Depth_TVDSS") + ")"
+
+Name: {@HydroBeforeLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Hydrostatic_before_psia") + ")"
+
+Name: {@DrawDownVolLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Draw_Down_Volume") + ")"
+
+Name: {@InitialPressureLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","IFP_psia") + ")"
+
+Name: {@FinalPressureLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","FFP_psia") + ")"
+
+Name: {@GuageTempLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Gauge_Temperature") + ")"
+
+Name: {@HydroAfterLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Hydrostatic_After_psia") + ")"
+
+Name: {@MobilityLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Mobility") + ")"
+
+Name: {@PretestDepthMD}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Pretest_Depth_MD",{Wireline_Pressure_Data_Table.Pretest_Depth_MD})
+
+Name: {@PretestDepthTVDSS}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Pretest_Depth_TVDSS",{Wireline_Pressure_Data_Table.Pretest_Depth_TVDSS})
+
+Name: {@HydroBefore}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Hydrostatic_before_psia",{Wireline_Pressure_Data_Table.Hydrostatic_before_psia})
+
+Name: {@DrawDownVol}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Draw_Down_Volume",{Wireline_Pressure_Data_Table.Draw_Down_Volume})
+
+Name: {@IFP}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","IFP_psia",{Wireline_Pressure_Data_Table.IFP_psia})
+
+Name: {@FSIP}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","FSIP_psia",{Wireline_Pressure_Data_Table.FSIP_psia})
+
+Name: {@GaugeTemp}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Gauge_Temperature",{Wireline_Pressure_Data_Table.Gauge_Temperature})
+
+Name: {@HydroAfter}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Hydrostatic_After_psia",{Wireline_Pressure_Data_Table.Hydrostatic_After_psia})
+
+Name: {@Mobility}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Mobility",{Wireline_Pressure_Data_Table.Mobility})
+
+Name: {@Longitude}, Text: If {Well_Table.Long_Deg} >= 0 Then
+    ToText(Abs({Well_Table.Long_Deg}),"000",0) + "° " + ToText({Well_Table.Long_Min},"00",0) + "' " + ToText({Well_Table.Long_Sec},"00.000",3) + '"' + " East"
+Else
+    ToText(Abs({Well_Table.Long_Deg}),"000",0) + "° " + ToText({Well_Table.Long_Min},"00",0) + "' " + ToText({Well_Table.Long_Sec},"00.000",3) + '"' + " West"
+
+
+Name: {@Latitude}, Text: IF {Well_Table.Lat_Deg} >= 0 Then
+    ToText(Abs({Well_Table.Lat_Deg}),"000",0) + "° " + ToText({Well_Table.Lat_Min},"00",0) + "' " + ToText({Well_Table.Lat_Sec},"00.000",3) + '"' + " North"
+Else
+    ToText(Abs({Well_Table.Lat_Deg}),"000",0) + "° " + ToText({Well_Table.Lat_Min},"00",0) + "' " + ToText({Well_Table.Lat_Sec},"00.000",3) + '"' + " South"
+
+
+Name: {@TVDElevationLabel}, Text: "Pretest Depth TVD" + {LU_Well_Elevations.Elevation_Code}
+
+Name: {@WellName}, Text: If {tblSideTrack.WellType} = "Main" Then
+{Well_Table.Well}
+Else
+{Well_Table.Well} + " " + {tblSideTrack.WellType}
+
+Name: {@MudWeight}, Text: ToText(UNITSuomGetUnit ("Wireline_Mud_Table","Mud_Weight",{Wireline_Mud_Table.Mud_Weight}),1) 
++ " (" + UNITSuomlabel ("Wireline_Mud_Table","Mud_Weight") + ")"
+
+
+Subreport:
+Name: {@MobilityLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Mobility") + ")"
+
+Name: {@HydroAfterLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Hydrostatic_After_psia") + ")"
+
+Name: {@GuageTempLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Gauge_Temperature") + ")"
+
+Name: {@FinalPressureLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","FFP_psia") + ")"
+
+Name: {@InitialPressureLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","IFP_psia") + ")"
+
+Name: {@DrawDownVolLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Draw_Down_Volume") + ")"
+
+Name: {@HydroBeforeLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Hydrostatic_before_psia") + ")"
+
+Name: {@PretestDepthTVDSSLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Pretest_Depth_TVDSS") + ")"
+
+Name: {@PretestDepthLabel}, Text: "(" + UNITSuomlabel ("Wireline_Pressure_Data_Table","Pretest_Depth_MD") + ")"
+
+Name: {@Mobility}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Mobility",{Wireline_Pressure_Data_Table.Mobility})
+
+Name: {@HydroAfter}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Hydrostatic_After_psia",{Wireline_Pressure_Data_Table.Hydrostatic_After_psia})
+
+Name: {@GaugeTemp}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Gauge_Temperature",{Wireline_Pressure_Data_Table.Gauge_Temperature})
+
+Name: {@FSIP}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","FSIP_psia",{Wireline_Pressure_Data_Table.FSIP_psia})
+
+Name: {@IFP}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","IFP_psia",{Wireline_Pressure_Data_Table.IFP_psia})
+
+Name: {@DrawDownVol}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Draw_Down_Volume",{Wireline_Pressure_Data_Table.Draw_Down_Volume})
+
+Name: {@HydroBefore}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Hydrostatic_before_psia",{Wireline_Pressure_Data_Table.Hydrostatic_before_psia})
+
+Name: {@PretestDepthTVDSS}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Pretest_Depth_TVDSS",{Wireline_Pressure_Data_Table.Pretest_Depth_TVDSS})
+
+Name: {@PretestDepthMD}, Text: UNITSuomGetUnit ("Wireline_Pressure_Data_Table","Pretest_Depth_MD",{Wireline_Pressure_Data_Table.Pretest_Depth_MD})
+
+Name: {@WellName}, Text: If {tblSideTrack.WellType} = "Main" Then
+{Well_Table.Well}
+Else
+{Well_Table.Well} + " " + {tblSideTrack.WellType}
+
+

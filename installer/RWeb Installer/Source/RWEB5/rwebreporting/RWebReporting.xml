@@ -1,0 +1,391 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+RWebReporting
+</name>
+</assembly>
+<members>
+<member name="M:RWebReporting.MergeTableListView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.MergeTableListView">
+	<summary>
+MergeTableListView
+</summary>
+</member><member name="M:RWebReporting.RWebLoginWindow.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.RWebLoginWindow">
+	<summary>
+RWebLoginWindow
+</summary>
+</member><member name="M:RWebReporting.Application.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="M:RWebReporting.Application.Main">
+	<summary>
+Application Entry Point.
+</summary>
+</member><member name="T:RWebReporting.Application">
+	<summary>
+Application
+</summary>
+</member><member name="M:RWebReporting.AppSettingsWindow.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.AppSettingsWindow">
+	<summary>
+AppSettingsWindow
+</summary>
+</member><member name="M:RWebReporting.NewSortColumnView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.NewSortColumnView">
+	<summary>
+NewSortColumnView
+</summary>
+</member><member name="M:RWebReporting.NumberFormatUserControl.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.NumberFormatUserControl">
+	<summary>
+NumberFormatUserControl
+</summary>
+</member><member name="M:RWebReporting.MergeTableView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.MergeTableView">
+	<summary>
+MergeTableView
+</summary>
+</member><member name="M:RWebReporting.ucFieldExplorer.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.ucFieldExplorer">
+	<summary>
+ucFieldExplorer
+</summary>
+</member><member name="M:RWebReporting.LoginWindow.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.LoginWindow">
+	<summary>
+LoginWindow
+</summary>
+</member><member name="M:RWebReporting.SelectDgrDateUserControl.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.SelectDgrDateUserControl">
+	<summary>
+SelectDgrDateUserControl
+</summary>
+</member><member name="M:RWebReporting.ProjectSelectionWindow.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.ProjectSelectionWindow">
+	<summary>
+ProjectSelectionWindow
+</summary>
+</member><member name="M:RWebReporting.ucDataExplorer.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.ucDataExplorer">
+	<summary>
+ucDataExplorer
+</summary>
+</member><member name="M:RWebReporting.FormatPageNumberDialog.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.FormatPageNumberDialog">
+	<summary>
+FormatPageNumberDialog
+</summary>
+</member><member name="M:RWebReporting.GroupDefinitionWindow.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.GroupDefinitionWindow">
+	<summary>
+GroupDefinitionWindow
+</summary>
+</member><member name="M:RWebReporting.InsertPageNumberDialog.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.InsertPageNumberDialog">
+	<summary>
+InsertPageNumberDialog
+</summary>
+</member><member name="M:RWebReporting.SelectParametersCategoryView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.SelectParametersCategoryView">
+	<summary>
+SelectParametersCategoryView
+</summary>
+</member><member name="M:RWebReporting.SortColumnListView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.SortColumnListView">
+	<summary>
+SortColumnListView
+</summary>
+</member><member name="M:RWebReporting.MergeFieldListView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.MergeFieldListView">
+	<summary>
+MergeFieldListView
+</summary>
+</member><member name="M:RWebReporting.SectionListView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.SectionListView">
+	<summary>
+SectionListView
+</summary>
+</member><member name="M:RWebReporting.SortColumnView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.SortColumnView">
+	<summary>
+SortColumnView
+</summary>
+</member><member name="M:RWebReporting.InsertTableWindow.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.InsertTableWindow">
+	<summary>
+InsertTableWindow
+</summary>
+</member><member name="M:RWebReporting.SelectParametersCategoryListView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.SelectParametersCategoryListView">
+	<summary>
+SelectParametersCategoryListView
+</summary>
+</member><member name="M:RWebReporting.DatasetParameterView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.DatasetParameterView">
+	<summary>
+DatasetParameterView
+</summary>
+</member><member name="M:RWebReporting.RWebReportingWindow.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.RWebReportingWindow">
+	<summary>
+RWebReportingWindow
+</summary>
+</member><member name="M:RWebReporting.SelectWellUserControl.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.SelectWellUserControl">
+	<summary>
+SelectWellUserControl
+</summary>
+</member><member name="M:RWebReporting.DGRSelectionWindow.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.DGRSelectionWindow">
+	<summary>
+DGRSelectionWindow
+</summary>
+</member><member name="M:RWebReporting.TemplateListView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.TemplateListView">
+	<summary>
+TemplateListView
+</summary>
+</member><member name="M:RWebReporting.PageNumberTypeUserControl.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.PageNumberTypeUserControl">
+	<summary>
+PageNumberTypeUserControl
+</summary>
+</member><member name="M:RWebReporting.SelectParametersView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.SelectParametersView">
+	<summary>
+SelectParametersView
+</summary>
+</member><member name="M:RWebReporting.SelectTemplateDialogView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.SelectTemplateDialogView">
+	<summary>
+SelectTemplateDialogView
+</summary>
+</member><member name="M:RWebReporting.ucDataObjectSearchControl.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.ucDataObjectSearchControl">
+	<summary>
+ucDataObjectSearchControl
+</summary>
+</member><member name="M:RWebReporting.MergeFieldItemView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.MergeFieldItemView">
+	<summary>
+MergeFieldItemView
+</summary>
+</member><member name="M:RWebReporting.MasterTemplateFileWindow.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.MasterTemplateFileWindow">
+	<summary>
+MasterTemplateFileWindow
+</summary>
+</member><member name="M:RWebReporting.SelectTemplateAndWellDialogView.InitializeComponent">
+	<summary>
+InitializeComponent
+</summary>
+</member><member name="T:RWebReporting.SelectTemplateAndWellDialogView">
+	<summary>
+SelectTemplateAndWellDialogView
+</summary>
+</member><member name="M:RWebReporting.TableOfContents.createTOF(Microsoft.Office.Interop.Word.Application@,Microsoft.Office.Interop.Word.Document@,System.String,System.String)">
+	<summary>
+ Tables of Figures
+ </summary>
+	<param name="objWordApp">word application</param>
+	<param name="objDoc">word document</param>
+	<param name="hashTag">triple hashtag to be replaced by TOF</param>
+	<param name="addedStyle">style that will be used for generate TOF</param>
+	<returns>will return TRUE when TOF has been created</returns>
+	<remarks>
+ for example
+ TOF: hashTag=###TOF###, addedStyle=Figures
+ TOA: hashtag=###TOA###, addedStyle=Appendix
+ </remarks>
+</member><member name="M:RWebReporting.TableOfContents.createTOC(Microsoft.Office.Interop.Word.Application@,Microsoft.Office.Interop.Word.Document@)">
+	<summary>
+ Tables of Contents
+ </summary>
+	<param name="objWordApp"></param>
+	<param name="objDoc"></param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="T:RWebReporting.TableOfContents">
+	<summary>
+ this class is for generating references tables such as:
+ 1. Tables of Contents
+ 2. Table of Figures
+ 3. Table of Appendices
+ 
+ .createTOC function will generate TOC only
+ .createTOF function is more flexible function that can be used for generating TOF and TOA 
+ based on parameter supplied (hashTag and addedStyle)
+ </summary>
+	<remarks></remarks>
+</member><member name="M:RWebReporting.AgileDateProvider.FormatDayNumberSuffix(System.DateTime,System.Boolean)">
+	<summary>
+ Returns day number with two character suffix text for the 
+ day number component in the given date value
+ </summary>
+	<param name="theDate">theDate</param>
+	<returns>String of day number including suffix (1st, 2nd, 3rd, 4th etc.)</returns>
+</member><member name="M:RWebReporting.AgileDateProvider.GetDayNumberSuffix(System.DateTime,System.String)">
+	<summary>
+ Returns just the two character suffix text for the 
+ day number component in the given date value
+ </summary>
+	<param name="theDate">theDate</param>
+	<returns>String of day number suffix (st, nd, rd or th)</returns>
+</member><member name="T:RWebReporting.AgileDateProvider">
+	<summary>
+ Custom Formatter for providing suffix text for day numbers 
+ (e.g. "1st", "22nd", "14th", etc.)
+ </summary>
+</member><member name="M:RWebReporting.TextUtility.FileHandler.GetFileName(System.String)">
+	<summary>
+ Retrieves the file title from the file path
+ </summary>
+</member><member name="M:RWebReporting.TextUtility.FileHandler.AddRecentFile(System.String)">
+	<summary>
+ Adds a new file path to the top of the list
+ </summary>
+</member><member name="P:RWebReporting.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:RWebReporting.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:RWebReporting.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="P:RWebReporting.My.MyWpfExtension.Application">
+	<summary>
+ Returns the application object for the running application
+ </summary>
+</member><member name="P:RWebReporting.My.MyWpfExtension.Computer">
+	<summary>
+ Returns information about the host computer.
+ </summary>
+</member><member name="P:RWebReporting.My.MyWpfExtension.User">
+	<summary>
+ Returns information for the current user.  If you wish to run the application with the current 
+ Windows user credentials, call My.User.InitializeWithWindowsUser().
+ </summary>
+</member><member name="P:RWebReporting.My.MyWpfExtension.Log">
+	<summary>
+ Returns the application log. The listeners can be configured by the application's configuration file.
+ </summary>
+</member><member name="P:RWebReporting.My.MyWpfExtension.Windows">
+	<summary>
+ Returns the collection of Windows defined in the project.
+ </summary>
+</member><member name="T:RWebReporting.My.MyWpfExtension">
+	<summary>
+ Module used to define the properties that are available in the My Namespace for WPF
+ </summary>
+	<remarks></remarks>
+</member><member name="P:RWebReporting.TextUtility.MergeTable.IsRepeatingTable">
+	<summary>Indicates whether the MergeTable was created with the 
+ "Insert Table Template" button. Also currently known as a "Grouped 
+ Table" at various points in the code.</summary>
+</member>
+</members>
+</doc>

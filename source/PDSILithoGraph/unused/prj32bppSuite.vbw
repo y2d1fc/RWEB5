@@ -1,0 +1,10 @@
+frmTest = 25, 25, 736, 460, , 0, 0, 0, 0, C
+cBMPparser = 125, 125, 836, 560, Z
+c32bppDIB = 50, 50, 761, 485, 
+cICOparser = 0, 0, 0, 0, C
+cGIFparser = 0, 0, 0, 0, C
+cPNGparser = 0, 0, 0, 0, C
+modParsers = 100, 100, 970, 419, 
+cGDIPlus = 75, 75, 945, 394, 
+cCDECL = 0, 0, 0, 0, C
+cPNGwriter = 0, 0, 0, 0, C

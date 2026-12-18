@@ -1,0 +1,7 @@
+RWebLicense = 23, 104, 823, 491, 
+modGeneral = 253, 138, 1054, 525, C
+frmCrypKeyAuthorize = 0, 0, 782, 370, , 25, 25, 807, 395, C
+frmCrypKeyRetry = 25, 25, 832, 394, C, 175, 175, 957, 545, C
+RWebLicenseManager = 50, 344, 832, 714, 
+RWebLicenseError = 103, 289, 885, 659, 
+System = 110, 145, 982, 488, C

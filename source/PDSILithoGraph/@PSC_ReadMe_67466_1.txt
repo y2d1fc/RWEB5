@@ -1,0 +1,6 @@
+Title: LaVolpe 32bpp DIB Suite [21Nov07]
+Description: Enclosed is a suite of classes that allow you to work strictly with 32bpp DIBs, including recognizing transparency/alpha channels in gifs, icons, pngs, &amp; bitmaps. There are a bunch of "nice to have" routines and maybe an eye-opener or two for some of you. The classes are heavily commented. 19Nov07: bug located--cBmpParser failed to load properly from array when array was not zero-bound. Added SwapDIB method &amp; KeepGDIplusActive property, some Win9x routines tweaked. 20Nov07:: Posted wrong version of updates, sorry. Discoverd GDI+ may work with Win95 (it does for me). Class now will test GDI+ on all O/S vs assuming it won't work as documented. 23Nov07: fixed sample form, pointed out by Rajeev. Saving image as PNG could create upside down image in some scenarios; fixed. Review Change History in the RTF file for important notes &amp; overview of class functions/properties.
+This file came from Planet-Source-Code.com...the home millions of lines of source code
+You can view comments on this code/and or vote on it at: http://www.Planet-Source-Code.com/vb/scripts/ShowCode.asp?txtCodeId=67466&lngWId=1
+
+The author may have retained certain copyrights to this code...please observe their request and the law by reviewing all copyright conditions at the above URL.

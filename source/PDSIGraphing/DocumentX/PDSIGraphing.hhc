@@ -1,0 +1,3687 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</HEAD><BODY>
+<OBJECT type="text/site properties">
+   <param name="FrameName" value="right">
+</OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Introduction">
+        <param name="Local" value="PDSIGraphing_introduction.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing_P.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Getting Started">
+        <param name="Local" value="PDSIGraphing_gettingstarted.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="References">
+        <param name="Local" value="PDSIGraphing_references.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Objects">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CDefinitions Object">
+        <param name="Local" value="PDSIGraphing~CDefinitions.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CDefinitions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CDefinitions_members.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CFont Object">
+        <param name="Local" value="PDSIGraphing~CFont.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CFont.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CFont_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Bold Property">
+        <param name="Local" value="PDSIGraphing~CFont~Bold.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Color Property">
+        <param name="Local" value="PDSIGraphing~CFont~Color.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="FontName Property">
+        <param name="Local" value="PDSIGraphing~CFont~FontName.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Italic Property">
+        <param name="Local" value="PDSIGraphing~CFont~Italic.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Size Property">
+        <param name="Local" value="PDSIGraphing~CFont~Size.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Strikethru Property">
+        <param name="Local" value="PDSIGraphing~CFont~Strikethru.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Underline Property">
+        <param name="Local" value="PDSIGraphing~CFont~Underline.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CGraphAxis Object">
+        <param name="Local" value="PDSIGraphing~CGraphAxis.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CGraphAxis.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CGraphAxis_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AxisColor Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~AxisColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AxisLineStyle Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~AxisLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AxisTickMark Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~AxisTickMark.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Decimals Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~Decimals.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LogScale Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~LogScale.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Max Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~Max.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Min Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~Min.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MinorAxisColor Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~MinorAxisColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MinorAxisLineStyle Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~MinorAxisLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MinorAxisTickMark Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~MinorAxisTickMark.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MinorUnit Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~MinorUnit.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Reverse Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~Reverse.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowGridlines Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~ShowGridlines.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowMinorGridlines Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~ShowMinorGridlines.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowScale Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~ShowScale.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Unit Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~Unit.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CGraphLabel Object">
+        <param name="Local" value="PDSIGraphing~CGraphLabel.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CGraphLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CGraphLabel_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BackColor Property">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~BackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BorderColor Property">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~BorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Caption Property">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Caption.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Height Property">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Height.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Leftx Property">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Leftx.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetX Property">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~OffsetX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetY Property">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~OffsetY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Parent Property">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Parent.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Top Property">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Top.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Wide Property">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Wide.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CLegend Object">
+        <param name="Local" value="PDSIGraphing~CLegend.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CLegend.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CLegend_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BackColor Property">
+        <param name="Local" value="PDSIGraphing~CLegend~BackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BorderColor Property">
+        <param name="Local" value="PDSIGraphing~CLegend~BorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property">
+        <param name="Local" value="PDSIGraphing~CLegend~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="HAlign Property">
+        <param name="Local" value="PDSIGraphing~CLegend~HAlign.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Height Property">
+        <param name="Local" value="PDSIGraphing~CLegend~Height.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetX Property">
+        <param name="Local" value="PDSIGraphing~CLegend~OffsetX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetY Property">
+        <param name="Local" value="PDSIGraphing~CLegend~OffsetY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="VAlign Property">
+        <param name="Local" value="PDSIGraphing~CLegend~VAlign.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property">
+        <param name="Local" value="PDSIGraphing~CLegend~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Width Property">
+        <param name="Local" value="PDSIGraphing~CLegend~Width.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="X Property">
+        <param name="Local" value="PDSIGraphing~CLegend~X.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Y Property">
+        <param name="Local" value="PDSIGraphing~CLegend~Y.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CLine Object">
+        <param name="Local" value="PDSIGraphing~CLine.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CLine.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CLine_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Caption Property">
+        <param name="Local" value="PDSIGraphing~CLine~Caption.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Color Property">
+        <param name="Local" value="PDSIGraphing~CLine~Color.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property">
+        <param name="Local" value="PDSIGraphing~CLine~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Height Property">
+        <param name="Local" value="PDSIGraphing~CLine~Height.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Label Property">
+        <param name="Local" value="PDSIGraphing~CLine~Label.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LabelHorizontalPos Property">
+        <param name="Local" value="PDSIGraphing~CLine~LabelHorizontalPos.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LabelVerticalPos Property">
+        <param name="Local" value="PDSIGraphing~CLine~LabelVerticalPos.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineStyle Property">
+        <param name="Local" value="PDSIGraphing~CLine~LineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PtA Property">
+        <param name="Local" value="PDSIGraphing~CLine~PtA.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PtB Property">
+        <param name="Local" value="PDSIGraphing~CLine~PtB.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Size Property">
+        <param name="Local" value="PDSIGraphing~CLine~Size.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineColor Property">
+        <param name="Local" value="PDSIGraphing~CLine~TagLineColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineSize Property">
+        <param name="Local" value="PDSIGraphing~CLine~TagLineSize.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineStyle Property">
+        <param name="Local" value="PDSIGraphing~CLine~TagLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineVisible Property">
+        <param name="Local" value="PDSIGraphing~CLine~TagLineVisible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Width Property">
+        <param name="Local" value="PDSIGraphing~CLine~Width.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="X Property">
+        <param name="Local" value="PDSIGraphing~CLine~X.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Y Property">
+        <param name="Local" value="PDSIGraphing~CLine~Y.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CLineCol Collection">
+        <param name="Local" value="PDSIGraphing~CLineCol.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CLineCol.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CLineCol_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Add Method">
+        <param name="Local" value="PDSIGraphing~CLineCol~Add.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Remove Method">
+        <param name="Local" value="PDSIGraphing~CLineCol~Remove.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Count Property">
+        <param name="Local" value="PDSIGraphing~CLineCol~Count.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Item Property">
+        <param name="Local" value="PDSIGraphing~CLineCol~Item.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CLineObj Object">
+        <param name="Local" value="PDSIGraphing~CLineObj.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CLineObj.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CLineObj_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionBackColor Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionBackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionBorder Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionBorder.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionBorderColor Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionBorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionHeight Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionHeight.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionHzAlign Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionHzAlign.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionOffsetX Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionOffsetX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionOffsetY Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionOffsetY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionTransparent Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionTransparent.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionVertAlign Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionVertAlign.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionWidth Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionWidth.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionX Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionY Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Color Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~Color.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Deleted Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~Deleted.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Enabled Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~Enabled.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Key Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~Key.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Label Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~Label.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineStyle Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~LineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineType Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~LineType.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Moved Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~Moved.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PointA Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~PointA.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PointB Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~PointB.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowLabel Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~ShowLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Size Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~Size.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineColor Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~TagLineColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineStyle Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~TagLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~Visible.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CLineObjCol Collection">
+        <param name="Local" value="PDSIGraphing~CLineObjCol.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CLineObjCol.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CLineObjCol_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Add Method">
+        <param name="Local" value="PDSIGraphing~CLineObjCol~Add.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Remove Method">
+        <param name="Local" value="PDSIGraphing~CLineObjCol~Remove.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Count Property">
+        <param name="Local" value="PDSIGraphing~CLineObjCol~Count.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Item Property">
+        <param name="Local" value="PDSIGraphing~CLineObjCol~Item.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CSeries Object">
+        <param name="Local" value="PDSIGraphing~CSeries.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CSeries.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CSeries_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AllowLineStyle Property">
+        <param name="Local" value="PDSIGraphing~CSeries~AllowLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CanShift Property">
+        <param name="Local" value="PDSIGraphing~CSeries~CanShift.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Created Property">
+        <param name="Local" value="PDSIGraphing~CSeries~Created.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DataLabelContents Property">
+        <param name="Local" value="PDSIGraphing~CSeries~DataLabelContents.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DataLabelFont Property">
+        <param name="Local" value="PDSIGraphing~CSeries~DataLabelFont.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DataLabelHorizontalPos Property">
+        <param name="Local" value="PDSIGraphing~CSeries~DataLabelHorizontalPos.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DataLabelVerticalPos Property">
+        <param name="Local" value="PDSIGraphing~CSeries~DataLabelVerticalPos.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Deleted Property">
+        <param name="Local" value="PDSIGraphing~CSeries~Deleted.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Key Property">
+        <param name="Local" value="PDSIGraphing~CSeries~Key.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineColor Property">
+        <param name="Local" value="PDSIGraphing~CSeries~LineColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineSize Property">
+        <param name="Local" value="PDSIGraphing~CSeries~LineSize.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineStyle Property">
+        <param name="Local" value="PDSIGraphing~CSeries~LineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Locked Property">
+        <param name="Local" value="PDSIGraphing~CSeries~Locked.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MarkerBorder Property">
+        <param name="Local" value="PDSIGraphing~CSeries~MarkerBorder.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MarkerBorderColor Property">
+        <param name="Local" value="PDSIGraphing~CSeries~MarkerBorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ScaleMaxX Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ScaleMaxX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ScaleMinX Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ScaleMinX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ScaleXReverse Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ScaleXReverse.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SeriesLabel Property">
+        <param name="Local" value="PDSIGraphing~CSeries~SeriesLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SeriesPoints Property">
+        <param name="Local" value="PDSIGraphing~CSeries~SeriesPoints.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SeriesShape Property">
+        <param name="Local" value="PDSIGraphing~CSeries~SeriesShape.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SeriesShapeColor Property">
+        <param name="Local" value="PDSIGraphing~CSeries~SeriesShapeColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SeriesShapeSize Property">
+        <param name="Local" value="PDSIGraphing~CSeries~SeriesShapeSize.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShiftDepth Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShiftDepth.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShiftPressure Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShiftPressure.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowDataLabel Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShowDataLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowInLegend Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShowInLegend.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowLine Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShowLine.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowMarkers Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShowMarkers.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowTrendline Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShowTrendline.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SpecialSeries Property">
+        <param name="Local" value="PDSIGraphing~CSeries~SpecialSeries.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TipOrderXY Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TipOrderXY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendA Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendA.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendB Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendB.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendForecastBackward Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendForecastBackward.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendForecastForward Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendForecastForward.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendlineColor Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendlineColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendlineLabel Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendlineLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendlineSize Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendlineSize.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendLineStyle Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendPoints Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendPoints.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property">
+        <param name="Local" value="PDSIGraphing~CSeries~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="XDecimals Property">
+        <param name="Local" value="PDSIGraphing~CSeries~XDecimals.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="XFormat Property">
+        <param name="Local" value="PDSIGraphing~CSeries~XFormat.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="XLabel Property">
+        <param name="Local" value="PDSIGraphing~CSeries~XLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="XUOM Property">
+        <param name="Local" value="PDSIGraphing~CSeries~XUOM.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YDecimals Property">
+        <param name="Local" value="PDSIGraphing~CSeries~YDecimals.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YFormat Property">
+        <param name="Local" value="PDSIGraphing~CSeries~YFormat.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YLabel Property">
+        <param name="Local" value="PDSIGraphing~CSeries~YLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YUOM Property">
+        <param name="Local" value="PDSIGraphing~CSeries~YUOM.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CSeriesCol Collection">
+        <param name="Local" value="PDSIGraphing~CSeriesCol.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CSeriesCol.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CSeriesCol_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Add Method">
+        <param name="Local" value="PDSIGraphing~CSeriesCol~Add.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Remove Method">
+        <param name="Local" value="PDSIGraphing~CSeriesCol~Remove.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Count Property">
+        <param name="Local" value="PDSIGraphing~CSeriesCol~Count.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Item Property">
+        <param name="Local" value="PDSIGraphing~CSeriesCol~Item.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CSeriesPoint Object">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Deleted Property">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint~Deleted.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="IsNew Property">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint~IsNew.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Key Property">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint~Key.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="RecID Property">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint~RecID.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="X Property">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint~X.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Y Property">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint~Y.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CSeriesPoints Collection">
+        <param name="Local" value="PDSIGraphing~CSeriesPoints.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CSeriesPoints.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CSeriesPoints_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Add Method">
+        <param name="Local" value="PDSIGraphing~CSeriesPoints~Add.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Remove Method">
+        <param name="Local" value="PDSIGraphing~CSeriesPoints~Remove.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Count Property">
+        <param name="Local" value="PDSIGraphing~CSeriesPoints~Count.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Item Property">
+        <param name="Local" value="PDSIGraphing~CSeriesPoints~Item.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CText Object">
+        <param name="Local" value="PDSIGraphing~CText.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CText.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CText_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BackColor Property">
+        <param name="Local" value="PDSIGraphing~CText~BackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BorderColor Property">
+        <param name="Local" value="PDSIGraphing~CText~BorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="HAlign Property">
+        <param name="Local" value="PDSIGraphing~CText~HAlign.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Height Property">
+        <param name="Local" value="PDSIGraphing~CText~Height.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetX Property">
+        <param name="Local" value="PDSIGraphing~CText~OffsetX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetY Property">
+        <param name="Local" value="PDSIGraphing~CText~OffsetY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SubTitle Property">
+        <param name="Local" value="PDSIGraphing~CText~SubTitle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SubTitleFont Property">
+        <param name="Local" value="PDSIGraphing~CText~SubTitleFont.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SubTitleMask Property">
+        <param name="Local" value="PDSIGraphing~CText~SubTitleMask.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text Property">
+        <param name="Local" value="PDSIGraphing~CText~Text.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TextFont Property">
+        <param name="Local" value="PDSIGraphing~CText~TextFont.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TextMask Property">
+        <param name="Local" value="PDSIGraphing~CText~TextMask.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Title Property">
+        <param name="Local" value="PDSIGraphing~CText~Title.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TitleFont Property">
+        <param name="Local" value="PDSIGraphing~CText~TitleFont.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TitleMask Property">
+        <param name="Local" value="PDSIGraphing~CText~TitleMask.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="VAlign Property">
+        <param name="Local" value="PDSIGraphing~CText~VAlign.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property">
+        <param name="Local" value="PDSIGraphing~CText~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Width Property">
+        <param name="Local" value="PDSIGraphing~CText~Width.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="X Property">
+        <param name="Local" value="PDSIGraphing~CText~X.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Y Property">
+        <param name="Local" value="PDSIGraphing~CText~Y.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CTextObj Object">
+        <param name="Local" value="PDSIGraphing~CTextObj.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CTextObj.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CTextObj_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BackColor Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~BackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Border Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Border.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BorderColor Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~BorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Caption Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Caption.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Deleted Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Deleted.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Height Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Height.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="IsNew Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~IsNew.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Key Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Key.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Leftx Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Leftx.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetX Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~OffsetX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetY Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~OffsetY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Parent Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Parent.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Top Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Top.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Transparent Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Transparent.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Wide Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Wide.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="X Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~X.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Y Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Y.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CTextObjCol Collection">
+        <param name="Local" value="PDSIGraphing~CTextObjCol.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CTextObjCol.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CTextObjCol_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Add Method">
+        <param name="Local" value="PDSIGraphing~CTextObjCol~Add.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Remove Method">
+        <param name="Local" value="PDSIGraphing~CTextObjCol~Remove.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Count Property">
+        <param name="Local" value="PDSIGraphing~CTextObjCol~Count.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Item Property">
+        <param name="Local" value="PDSIGraphing~CTextObjCol~Item.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CTooltip Object">
+        <param name="Local" value="PDSIGraphing~CTooltip.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CTooltip.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CTooltip_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Create Method">
+        <param name="Local" value="PDSIGraphing~CTooltip~Create.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Destroy Method">
+        <param name="Local" value="PDSIGraphing~CTooltip~Destroy.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Hide Method">
+        <param name="Local" value="PDSIGraphing~CTooltip~Hide.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Show Method">
+        <param name="Local" value="PDSIGraphing~CTooltip~Show.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BackColor Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~BackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Centered Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~Centered.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DelayTime Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~DelayTime.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ForeColor Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~ForeColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Icon Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~Icon.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Style Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~Style.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TipText Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~TipText.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Title Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~Title.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="VisibleTime Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~VisibleTime.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CTrend Object">
+        <param name="Local" value="PDSIGraphing~CTrend.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CTrend.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CTrend_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Caption Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Caption.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionBackColor Property">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionBackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionBorder Property">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionBorder.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionBorderColor Property">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionBorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionHeight Property">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionHeight.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionOffsetX Property">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionOffsetX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionOffsetY Property">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionOffsetY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionTransparent Property">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionTransparent.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionWidth Property">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionWidth.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionX Property">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionY Property">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Color Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Color.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Deleted Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Deleted.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Enabled Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Enabled.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ForecastBackward Property">
+        <param name="Local" value="PDSIGraphing~CTrend~ForecastBackward.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ForecastForward Property">
+        <param name="Local" value="PDSIGraphing~CTrend~ForecastForward.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Gradient Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Gradient.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="KeepWithData Property">
+        <param name="Local" value="PDSIGraphing~CTrend~KeepWithData.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Key Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Key.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LinearRegressionLine Property">
+        <param name="Local" value="PDSIGraphing~CTrend~LinearRegressionLine.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineStyle Property">
+        <param name="Local" value="PDSIGraphing~CTrend~LineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Moved Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Moved.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="NeedsRecalc Property">
+        <param name="Local" value="PDSIGraphing~CTrend~NeedsRecalc.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PointA Property">
+        <param name="Local" value="PDSIGraphing~CTrend~PointA.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PointB Property">
+        <param name="Local" value="PDSIGraphing~CTrend~PointB.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Points Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Points.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="RegressionType Property">
+        <param name="Local" value="PDSIGraphing~CTrend~RegressionType.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Rsquared Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Rsquared.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowEquation Property">
+        <param name="Local" value="PDSIGraphing~CTrend~ShowEquation.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowGradient Property">
+        <param name="Local" value="PDSIGraphing~CTrend~ShowGradient.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowInLegend Property">
+        <param name="Local" value="PDSIGraphing~CTrend~ShowInLegend.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowLabel Property">
+        <param name="Local" value="PDSIGraphing~CTrend~ShowLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowRSquared Property">
+        <param name="Local" value="PDSIGraphing~CTrend~ShowRSquared.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Size Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Size.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Slope Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Slope.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineColor Property">
+        <param name="Local" value="PDSIGraphing~CTrend~TagLineColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineStyle Property">
+        <param name="Local" value="PDSIGraphing~CTrend~TagLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendLabel Property">
+        <param name="Local" value="PDSIGraphing~CTrend~TrendLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YSection Property">
+        <param name="Local" value="PDSIGraphing~CTrend~YSection.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CTrendCol Collection">
+        <param name="Local" value="PDSIGraphing~CTrendCol.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~CTrendCol.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~CTrendCol_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Add Method">
+        <param name="Local" value="PDSIGraphing~CTrendCol~Add.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Remove Method">
+        <param name="Local" value="PDSIGraphing~CTrendCol~Remove.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Count Property">
+        <param name="Local" value="PDSIGraphing~CTrendCol~Count.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Item Property">
+        <param name="Local" value="PDSIGraphing~CTrendCol~Item.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="frmLineObjProperties Form">
+        <param name="Local" value="PDSIGraphing~frmLineObjProperties.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~frmLineObjProperties.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~frmLineObjProperties_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InitForm Method">
+        <param name="Local" value="PDSIGraphing~frmLineObjProperties~InitForm.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oCtrl Property">
+        <param name="Local" value="PDSIGraphing~frmLineObjProperties~oCtrl.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oLineObj Property">
+        <param name="Local" value="PDSIGraphing~frmLineObjProperties~oLineObj.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="frmLineProperties Form">
+        <param name="Local" value="PDSIGraphing~frmLineProperties.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~frmLineProperties.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~frmLineProperties_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InitForm Method">
+        <param name="Local" value="PDSIGraphing~frmLineProperties~InitForm.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oCtrl Property">
+        <param name="Local" value="PDSIGraphing~frmLineProperties~oCtrl.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oTrendLine Property">
+        <param name="Local" value="PDSIGraphing~frmLineProperties~oTrendLine.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="frmOptions Form">
+        <param name="Local" value="PDSIGraphing~frmOptions.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~frmOptions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~frmOptions_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowChartLabelOptions Method">
+        <param name="Local" value="PDSIGraphing~frmOptions~ShowChartLabelOptions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowLegendOptions Method">
+        <param name="Local" value="PDSIGraphing~frmOptions~ShowLegendOptions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowOptions Method">
+        <param name="Local" value="PDSIGraphing~frmOptions~ShowOptions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowSeriesOptions Method">
+        <param name="Local" value="PDSIGraphing~frmOptions~ShowSeriesOptions.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oCtrl Property">
+        <param name="Local" value="PDSIGraphing~frmOptions~oCtrl.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="frmTextObjectProperties Form">
+        <param name="Local" value="PDSIGraphing~frmTextObjectProperties.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~frmTextObjectProperties.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~frmTextObjectProperties_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InitForm Method">
+        <param name="Local" value="PDSIGraphing~frmTextObjectProperties~InitForm.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oCtrl Property">
+        <param name="Local" value="PDSIGraphing~frmTextObjectProperties~oCtrl.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oTextObj Property">
+        <param name="Local" value="PDSIGraphing~frmTextObjectProperties~oTextObj.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphUtil Standard Module">
+        <param name="Local" value="PDSIGraphing~GraphUtil.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~GraphUtil.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~GraphUtil_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DistanceToLine Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~DistanceToLine.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="doit Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~doit.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Intercept Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~Intercept.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineAPI Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~LineAPI.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LinRegsngArr Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~LinRegsngArr.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LinRegsngArr_RSQR Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~LinRegsngArr_RSQR.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Magnitude Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~Magnitude.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Max Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~Max.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PntOnLine Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~PntOnLine.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShellCorrectedTemp Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~ShellCorrectedTemp.html">
+     </OBJECT>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PDSIGraph Control">
+        <param name="Local" value="PDSIGraphing~PDSIGraph.html">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Overview">
+        <param name="Local" value="PDSIGraphing~PDSIGraph.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Members">
+        <param name="Local" value="PDSIGraphing~PDSIGraph_members.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ClearGraphPicture Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ClearGraphPicture.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ClearTools Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ClearTools.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DrawAbsoluteBorder Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~DrawAbsoluteBorder.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DrawAbsoluteBox Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~DrawAbsoluteBox.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DrawBox Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~DrawBox.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DrawLine Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~DrawLine.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="FindIntersections Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~FindIntersections.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InitGraph Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~InitGraph.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InitTools Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~InitTools.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MeReference Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~MeReference.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="RaiseConfigChangeEvent Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~RaiseConfigChangeEvent.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ReDrawIt Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ReDrawIt.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Refresh Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Refresh.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectedPointRegression Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectedPointRegression.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectExtendLineTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectExtendLineTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectGradientTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectGradientTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectGroupSelectionTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectGroupSelectionTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectLineTool_Horizontal Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectLineTool_Horizontal.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectSelectionTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectSelectionTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectSeriesSelectionTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectSeriesSelectionTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectTextTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectTextTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectZoomTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectZoomTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowOptions Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ShowOptions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowSeriesOptions Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ShowSeriesOptions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="UnselectAll Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~UnselectAll.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AllowConfiguration Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~AllowConfiguration.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AllowConfigurationSeries Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~AllowConfigurationSeries.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AllowDragLines Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~AllowDragLines.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AllowDynamicSelection Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~AllowDynamicSelection.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AllowSync Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~AllowSync.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Appearance Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Appearance.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BackColor Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~BackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BorderStyle Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~BorderStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ChartBackColor Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ChartBackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ChartBorderColor Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ChartBorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ChartLabel Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ChartLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DefaultTrend Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~DefaultTrend.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="EnableAddPeakMenu Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~EnableAddPeakMenu.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="EnableTracking Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~EnableTracking.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="EnableTrackScanning Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~EnableTrackScanning.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphBottom Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphBottom.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphGraphHWnd Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphGraphHWnd.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphLeft Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphLeft.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphLegend Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphLegend.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphPicture Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphPicture.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphRight Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphRight.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphText Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphText.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphTop Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphTop.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InterceptFont Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~InterceptFont.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InterceptUnits Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~InterceptUnits.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="IsSyncPartner Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~IsSyncPartner.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineObjects Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~LineObjects.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Lines Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Lines.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MultiScale Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~MultiScale.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="NoRightMargin Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~NoRightMargin.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectedPointsSeries Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectedPointsSeries.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Series Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Series.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowInterceptDepth Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ShowInterceptDepth.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowInterceptPoint Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ShowInterceptPoint.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SyncGraph Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SyncGraph.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text_Author Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Text_Author.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text_Created Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Text_Created.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text_Modified Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Text_Modified.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text_Suite Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Text_Suite.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text_ViewTitle Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Text_ViewTitle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text_WellPath Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Text_WellPath.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TextObjects Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~TextObjects.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrackPoint Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~TrackPoint.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrackSeries Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~TrackSeries.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendLabelContents Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~TrendLabelContents.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendLabelUnits Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~TrendLabelUnits.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Trends Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Trends.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="XAxis Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~XAxis.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="XAxisLabel Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~XAxisLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YAxis Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~YAxis.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YAxisLabel Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~YAxisLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ZoomXAxis Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ZoomXAxis.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ZoomYAxis Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ZoomYAxis.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Events">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AddPeak Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~AddPeak_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ConfigurationChanged Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ConfigurationChanged_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GroupSelectionCancelled Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GroupSelectionCancelled_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Redraw Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Redraw_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="RightClick Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~RightClick_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ScaleChanged Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ScaleChanged_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Tracking Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Tracking_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ZoomCancelled Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ZoomCancelled_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ZoomScaleChanged Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ZoomScaleChanged_EV.html">
+     </OBJECT>
+</UL>
+</UL>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Methods">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Add Method (CTrendCol)">
+        <param name="Local" value="PDSIGraphing~CTrendCol~Add.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Add Method (CLineObjCol)">
+        <param name="Local" value="PDSIGraphing~CLineObjCol~Add.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Add Method (CTextObjCol)">
+        <param name="Local" value="PDSIGraphing~CTextObjCol~Add.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Add Method (CSeriesPoints)">
+        <param name="Local" value="PDSIGraphing~CSeriesPoints~Add.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Add Method (CLineCol)">
+        <param name="Local" value="PDSIGraphing~CLineCol~Add.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Add Method (CSeriesCol)">
+        <param name="Local" value="PDSIGraphing~CSeriesCol~Add.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ClearGraphPicture Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ClearGraphPicture.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ClearTools Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ClearTools.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Create Method">
+        <param name="Local" value="PDSIGraphing~CTooltip~Create.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Destroy Method">
+        <param name="Local" value="PDSIGraphing~CTooltip~Destroy.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DistanceToLine Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~DistanceToLine.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="doit Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~doit.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DrawAbsoluteBorder Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~DrawAbsoluteBorder.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DrawAbsoluteBox Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~DrawAbsoluteBox.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DrawBox Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~DrawBox.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DrawLine Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~DrawLine.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="FindIntersections Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~FindIntersections.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Hide Method">
+        <param name="Local" value="PDSIGraphing~CTooltip~Hide.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InitForm Method (frmLineProperties)">
+        <param name="Local" value="PDSIGraphing~frmLineProperties~InitForm.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InitForm Method (frmLineObjProperties)">
+        <param name="Local" value="PDSIGraphing~frmLineObjProperties~InitForm.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InitForm Method (frmTextObjectProperties)">
+        <param name="Local" value="PDSIGraphing~frmTextObjectProperties~InitForm.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InitGraph Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~InitGraph.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InitTools Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~InitTools.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Intercept Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~Intercept.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineAPI Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~LineAPI.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LinRegsngArr Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~LinRegsngArr.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LinRegsngArr_RSQR Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~LinRegsngArr_RSQR.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Magnitude Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~Magnitude.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Max Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~Max.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MeReference Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~MeReference.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PntOnLine Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~PntOnLine.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="RaiseConfigChangeEvent Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~RaiseConfigChangeEvent.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ReDrawIt Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ReDrawIt.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Refresh Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Refresh.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Remove Method (CSeriesPoints)">
+        <param name="Local" value="PDSIGraphing~CSeriesPoints~Remove.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Remove Method (CTrendCol)">
+        <param name="Local" value="PDSIGraphing~CTrendCol~Remove.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Remove Method (CLineObjCol)">
+        <param name="Local" value="PDSIGraphing~CLineObjCol~Remove.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Remove Method (CTextObjCol)">
+        <param name="Local" value="PDSIGraphing~CTextObjCol~Remove.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Remove Method (CSeriesCol)">
+        <param name="Local" value="PDSIGraphing~CSeriesCol~Remove.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Remove Method (CLineCol)">
+        <param name="Local" value="PDSIGraphing~CLineCol~Remove.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectedPointRegression Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectedPointRegression.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectExtendLineTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectExtendLineTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectGradientTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectGradientTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectGroupSelectionTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectGroupSelectionTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectLineTool_Horizontal Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectLineTool_Horizontal.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectSelectionTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectSelectionTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectSeriesSelectionTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectSeriesSelectionTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectTextTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectTextTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectZoomTool Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectZoomTool.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShellCorrectedTemp Method">
+        <param name="Local" value="PDSIGraphing~GraphUtil~ShellCorrectedTemp.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Show Method">
+        <param name="Local" value="PDSIGraphing~CTooltip~Show.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowChartLabelOptions Method">
+        <param name="Local" value="PDSIGraphing~frmOptions~ShowChartLabelOptions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowLegendOptions Method">
+        <param name="Local" value="PDSIGraphing~frmOptions~ShowLegendOptions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowOptions Method (PDSIGraph)">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ShowOptions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowOptions Method (frmOptions)">
+        <param name="Local" value="PDSIGraphing~frmOptions~ShowOptions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowSeriesOptions Method (PDSIGraph)">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ShowSeriesOptions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowSeriesOptions Method (frmOptions)">
+        <param name="Local" value="PDSIGraphing~frmOptions~ShowSeriesOptions.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="UnselectAll Method">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~UnselectAll.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Properties">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AllowConfiguration Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~AllowConfiguration.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AllowConfigurationSeries Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~AllowConfigurationSeries.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AllowDragLines Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~AllowDragLines.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AllowDynamicSelection Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~AllowDynamicSelection.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AllowLineStyle Property">
+        <param name="Local" value="PDSIGraphing~CSeries~AllowLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AllowSync Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~AllowSync.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Appearance Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Appearance.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AxisColor Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~AxisColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AxisLineStyle Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~AxisLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AxisTickMark Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~AxisTickMark.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BackColor Property (PDSIGraph)">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~BackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BackColor Property (CLegend)">
+        <param name="Local" value="PDSIGraphing~CLegend~BackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BackColor Property (CText)">
+        <param name="Local" value="PDSIGraphing~CText~BackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BackColor Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~BackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BackColor Property (CGraphLabel)">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~BackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BackColor Property (CTooltip)">
+        <param name="Local" value="PDSIGraphing~CTooltip~BackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Bold Property">
+        <param name="Local" value="PDSIGraphing~CFont~Bold.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Border Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Border.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BorderColor Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~BorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BorderColor Property (CText)">
+        <param name="Local" value="PDSIGraphing~CText~BorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BorderColor Property (CGraphLabel)">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~BorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BorderColor Property (CLegend)">
+        <param name="Local" value="PDSIGraphing~CLegend~BorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="BorderStyle Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~BorderStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CanShift Property">
+        <param name="Local" value="PDSIGraphing~CSeries~CanShift.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Caption Property (CLine)">
+        <param name="Local" value="PDSIGraphing~CLine~Caption.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Caption Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~Caption.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Caption Property (CGraphLabel)">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Caption.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Caption Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~Caption.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionBackColor Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionBackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionBackColor Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionBackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionBorder Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionBorder.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionBorder Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionBorder.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionBorderColor Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionBorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionBorderColor Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionBorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionHeight Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionHeight.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionHeight Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionHeight.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionHzAlign Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionHzAlign.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionOffsetX Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionOffsetX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionOffsetX Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionOffsetX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionOffsetY Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionOffsetY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionOffsetY Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionOffsetY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionTransparent Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionTransparent.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionTransparent Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionTransparent.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionVertAlign Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionVertAlign.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionWidth Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionWidth.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionWidth Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionWidth.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionX Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionX Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionY Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~CaptionY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="CaptionY Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~CaptionY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Centered Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~Centered.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ChartBackColor Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ChartBackColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ChartBorderColor Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ChartBorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ChartLabel Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ChartLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Color Property (CFont)">
+        <param name="Local" value="PDSIGraphing~CFont~Color.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Color Property (CLine)">
+        <param name="Local" value="PDSIGraphing~CLine~Color.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Color Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~Color.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Color Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~Color.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Count Property (CSeriesPoints)">
+        <param name="Local" value="PDSIGraphing~CSeriesPoints~Count.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Count Property (CTrendCol)">
+        <param name="Local" value="PDSIGraphing~CTrendCol~Count.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Count Property (CSeriesCol)">
+        <param name="Local" value="PDSIGraphing~CSeriesCol~Count.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Count Property (CLineObjCol)">
+        <param name="Local" value="PDSIGraphing~CLineObjCol~Count.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Count Property (CTextObjCol)">
+        <param name="Local" value="PDSIGraphing~CTextObjCol~Count.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Count Property (CLineCol)">
+        <param name="Local" value="PDSIGraphing~CLineCol~Count.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Created Property">
+        <param name="Local" value="PDSIGraphing~CSeries~Created.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DataLabelContents Property">
+        <param name="Local" value="PDSIGraphing~CSeries~DataLabelContents.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DataLabelFont Property">
+        <param name="Local" value="PDSIGraphing~CSeries~DataLabelFont.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DataLabelHorizontalPos Property">
+        <param name="Local" value="PDSIGraphing~CSeries~DataLabelHorizontalPos.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DataLabelVerticalPos Property">
+        <param name="Local" value="PDSIGraphing~CSeries~DataLabelVerticalPos.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Decimals Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~Decimals.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DefaultTrend Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~DefaultTrend.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DelayTime Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~DelayTime.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Deleted Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~Deleted.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Deleted Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~Deleted.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Deleted Property (CSeries)">
+        <param name="Local" value="PDSIGraphing~CSeries~Deleted.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Deleted Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~Deleted.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Deleted Property (CSeriesPoint)">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint~Deleted.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="EnableAddPeakMenu Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~EnableAddPeakMenu.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Enabled Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~Enabled.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Enabled Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~Enabled.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="EnableTracking Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~EnableTracking.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="EnableTrackScanning Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~EnableTrackScanning.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property (CLine)">
+        <param name="Local" value="PDSIGraphing~CLine~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property (CGraphAxis)">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property (CLegend)">
+        <param name="Local" value="PDSIGraphing~CLegend~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property (CGraphLabel)">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Font Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~Font.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="FontName Property">
+        <param name="Local" value="PDSIGraphing~CFont~FontName.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ForecastBackward Property">
+        <param name="Local" value="PDSIGraphing~CTrend~ForecastBackward.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ForecastForward Property">
+        <param name="Local" value="PDSIGraphing~CTrend~ForecastForward.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ForeColor Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~ForeColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Gradient Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Gradient.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphBottom Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphBottom.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphGraphHWnd Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphGraphHWnd.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphLeft Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphLeft.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphLegend Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphLegend.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphPicture Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphPicture.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphRight Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphRight.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphText Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphText.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GraphTop Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GraphTop.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="HAlign Property (CText)">
+        <param name="Local" value="PDSIGraphing~CText~HAlign.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="HAlign Property (CLegend)">
+        <param name="Local" value="PDSIGraphing~CLegend~HAlign.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Height Property (CLegend)">
+        <param name="Local" value="PDSIGraphing~CLegend~Height.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Height Property (CLine)">
+        <param name="Local" value="PDSIGraphing~CLine~Height.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Height Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~Height.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Height Property (CText)">
+        <param name="Local" value="PDSIGraphing~CText~Height.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Height Property (CGraphLabel)">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Height.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Icon Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~Icon.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InterceptFont Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~InterceptFont.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="InterceptUnits Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~InterceptUnits.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="IsNew Property (CSeriesPoint)">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint~IsNew.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="IsNew Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~IsNew.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="IsSyncPartner Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~IsSyncPartner.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Italic Property">
+        <param name="Local" value="PDSIGraphing~CFont~Italic.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Item Property (CLineObjCol)">
+        <param name="Local" value="PDSIGraphing~CLineObjCol~Item.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Item Property (CLineCol)">
+        <param name="Local" value="PDSIGraphing~CLineCol~Item.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Item Property (CTrendCol)">
+        <param name="Local" value="PDSIGraphing~CTrendCol~Item.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Item Property (CTextObjCol)">
+        <param name="Local" value="PDSIGraphing~CTextObjCol~Item.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Item Property (CSeriesPoints)">
+        <param name="Local" value="PDSIGraphing~CSeriesPoints~Item.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Item Property (CSeriesCol)">
+        <param name="Local" value="PDSIGraphing~CSeriesCol~Item.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="KeepWithData Property">
+        <param name="Local" value="PDSIGraphing~CTrend~KeepWithData.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Key Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~Key.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Key Property (CSeries)">
+        <param name="Local" value="PDSIGraphing~CSeries~Key.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Key Property (CSeriesPoint)">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint~Key.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Key Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~Key.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Key Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~Key.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Label Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~Label.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Label Property (CLine)">
+        <param name="Local" value="PDSIGraphing~CLine~Label.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LabelHorizontalPos Property">
+        <param name="Local" value="PDSIGraphing~CLine~LabelHorizontalPos.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LabelVerticalPos Property">
+        <param name="Local" value="PDSIGraphing~CLine~LabelVerticalPos.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Leftx Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~Leftx.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Leftx Property (CGraphLabel)">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Leftx.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LinearRegressionLine Property">
+        <param name="Local" value="PDSIGraphing~CTrend~LinearRegressionLine.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineColor Property">
+        <param name="Local" value="PDSIGraphing~CSeries~LineColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineObjects Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~LineObjects.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Lines Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Lines.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineSize Property">
+        <param name="Local" value="PDSIGraphing~CSeries~LineSize.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineStyle Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~LineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineStyle Property (CLine)">
+        <param name="Local" value="PDSIGraphing~CLine~LineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineStyle Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~LineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineStyle Property (CSeries)">
+        <param name="Local" value="PDSIGraphing~CSeries~LineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineType Property">
+        <param name="Local" value="PDSIGraphing~CLineObj~LineType.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Locked Property">
+        <param name="Local" value="PDSIGraphing~CSeries~Locked.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LogScale Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~LogScale.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MarkerBorder Property">
+        <param name="Local" value="PDSIGraphing~CSeries~MarkerBorder.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MarkerBorderColor Property">
+        <param name="Local" value="PDSIGraphing~CSeries~MarkerBorderColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Max Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~Max.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Min Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~Min.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MinorAxisColor Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~MinorAxisColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MinorAxisLineStyle Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~MinorAxisLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MinorAxisTickMark Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~MinorAxisTickMark.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MinorUnit Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~MinorUnit.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Moved Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~Moved.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Moved Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~Moved.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="MultiScale Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~MultiScale.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="NeedsRecalc Property">
+        <param name="Local" value="PDSIGraphing~CTrend~NeedsRecalc.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="NoRightMargin Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~NoRightMargin.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oCtrl Property (frmOptions)">
+        <param name="Local" value="PDSIGraphing~frmOptions~oCtrl.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oCtrl Property (frmLineObjProperties)">
+        <param name="Local" value="PDSIGraphing~frmLineObjProperties~oCtrl.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oCtrl Property (frmTextObjectProperties)">
+        <param name="Local" value="PDSIGraphing~frmTextObjectProperties~oCtrl.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oCtrl Property (frmLineProperties)">
+        <param name="Local" value="PDSIGraphing~frmLineProperties~oCtrl.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetX Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~OffsetX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetX Property (CGraphLabel)">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~OffsetX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetX Property (CText)">
+        <param name="Local" value="PDSIGraphing~CText~OffsetX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetX Property (CLegend)">
+        <param name="Local" value="PDSIGraphing~CLegend~OffsetX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetY Property (CLegend)">
+        <param name="Local" value="PDSIGraphing~CLegend~OffsetY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetY Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~OffsetY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetY Property (CText)">
+        <param name="Local" value="PDSIGraphing~CText~OffsetY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="OffsetY Property (CGraphLabel)">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~OffsetY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oLineObj Property">
+        <param name="Local" value="PDSIGraphing~frmLineObjProperties~oLineObj.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oTextObj Property">
+        <param name="Local" value="PDSIGraphing~frmTextObjectProperties~oTextObj.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="oTrendLine Property">
+        <param name="Local" value="PDSIGraphing~frmLineProperties~oTrendLine.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Parent Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~Parent.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Parent Property (CGraphLabel)">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Parent.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PointA Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~PointA.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PointA Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~PointA.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PointB Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~PointB.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PointB Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~PointB.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Points Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Points.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PtA Property">
+        <param name="Local" value="PDSIGraphing~CLine~PtA.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="PtB Property">
+        <param name="Local" value="PDSIGraphing~CLine~PtB.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="RecID Property">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint~RecID.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="RegressionType Property">
+        <param name="Local" value="PDSIGraphing~CTrend~RegressionType.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Reverse Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~Reverse.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Rsquared Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Rsquared.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ScaleMaxX Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ScaleMaxX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ScaleMinX Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ScaleMinX.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ScaleXReverse Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ScaleXReverse.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SelectedPointsSeries Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SelectedPointsSeries.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Series Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Series.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SeriesLabel Property">
+        <param name="Local" value="PDSIGraphing~CSeries~SeriesLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SeriesPoints Property">
+        <param name="Local" value="PDSIGraphing~CSeries~SeriesPoints.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SeriesShape Property">
+        <param name="Local" value="PDSIGraphing~CSeries~SeriesShape.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SeriesShapeColor Property">
+        <param name="Local" value="PDSIGraphing~CSeries~SeriesShapeColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SeriesShapeSize Property">
+        <param name="Local" value="PDSIGraphing~CSeries~SeriesShapeSize.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShiftDepth Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShiftDepth.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShiftPressure Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShiftPressure.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowDataLabel Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShowDataLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowEquation Property">
+        <param name="Local" value="PDSIGraphing~CTrend~ShowEquation.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowGradient Property">
+        <param name="Local" value="PDSIGraphing~CTrend~ShowGradient.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowGridlines Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~ShowGridlines.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowInLegend Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~ShowInLegend.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowInLegend Property (CSeries)">
+        <param name="Local" value="PDSIGraphing~CSeries~ShowInLegend.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowInterceptDepth Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ShowInterceptDepth.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowInterceptPoint Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ShowInterceptPoint.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowLabel Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~ShowLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowLabel Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~ShowLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowLine Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShowLine.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowMarkers Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShowMarkers.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowMinorGridlines Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~ShowMinorGridlines.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowRSquared Property">
+        <param name="Local" value="PDSIGraphing~CTrend~ShowRSquared.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowScale Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~ShowScale.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShowTrendline Property">
+        <param name="Local" value="PDSIGraphing~CSeries~ShowTrendline.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Size Property (CFont)">
+        <param name="Local" value="PDSIGraphing~CFont~Size.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Size Property (CLine)">
+        <param name="Local" value="PDSIGraphing~CLine~Size.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Size Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~Size.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Size Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~Size.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Slope Property">
+        <param name="Local" value="PDSIGraphing~CTrend~Slope.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SpecialSeries Property">
+        <param name="Local" value="PDSIGraphing~CSeries~SpecialSeries.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Strikethru Property">
+        <param name="Local" value="PDSIGraphing~CFont~Strikethru.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Style Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~Style.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SubTitle Property">
+        <param name="Local" value="PDSIGraphing~CText~SubTitle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SubTitleFont Property">
+        <param name="Local" value="PDSIGraphing~CText~SubTitleFont.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SubTitleMask Property">
+        <param name="Local" value="PDSIGraphing~CText~SubTitleMask.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="SyncGraph Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~SyncGraph.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineColor Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~TagLineColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineColor Property (CLine)">
+        <param name="Local" value="PDSIGraphing~CLine~TagLineColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineColor Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~TagLineColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineSize Property">
+        <param name="Local" value="PDSIGraphing~CLine~TagLineSize.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineStyle Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~TagLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineStyle Property (CLine)">
+        <param name="Local" value="PDSIGraphing~CLine~TagLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineStyle Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~TagLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TagLineVisible Property">
+        <param name="Local" value="PDSIGraphing~CLine~TagLineVisible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text Property">
+        <param name="Local" value="PDSIGraphing~CText~Text.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text_Author Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Text_Author.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text_Created Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Text_Created.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text_Modified Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Text_Modified.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text_Suite Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Text_Suite.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text_ViewTitle Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Text_ViewTitle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Text_WellPath Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Text_WellPath.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TextFont Property">
+        <param name="Local" value="PDSIGraphing~CText~TextFont.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TextMask Property">
+        <param name="Local" value="PDSIGraphing~CText~TextMask.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TextObjects Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~TextObjects.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TipOrderXY Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TipOrderXY.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TipText Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~TipText.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Title Property (CTooltip)">
+        <param name="Local" value="PDSIGraphing~CTooltip~Title.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Title Property (CText)">
+        <param name="Local" value="PDSIGraphing~CText~Title.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TitleFont Property">
+        <param name="Local" value="PDSIGraphing~CText~TitleFont.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TitleMask Property">
+        <param name="Local" value="PDSIGraphing~CText~TitleMask.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Top Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~Top.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Top Property (CGraphLabel)">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Top.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrackPoint Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~TrackPoint.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrackSeries Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~TrackSeries.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Transparent Property">
+        <param name="Local" value="PDSIGraphing~CTextObj~Transparent.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendA Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendA.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendB Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendB.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendForecastBackward Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendForecastBackward.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendForecastForward Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendForecastForward.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendLabel Property">
+        <param name="Local" value="PDSIGraphing~CTrend~TrendLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendLabelContents Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~TrendLabelContents.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendLabelUnits Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~TrendLabelUnits.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendlineColor Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendlineColor.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendlineLabel Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendlineLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendlineSize Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendlineSize.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendLineStyle Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendLineStyle.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendPoints Property">
+        <param name="Local" value="PDSIGraphing~CSeries~TrendPoints.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Trends Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Trends.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Underline Property">
+        <param name="Local" value="PDSIGraphing~CFont~Underline.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Unit Property">
+        <param name="Local" value="PDSIGraphing~CGraphAxis~Unit.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="VAlign Property (CText)">
+        <param name="Local" value="PDSIGraphing~CText~VAlign.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="VAlign Property (CLegend)">
+        <param name="Local" value="PDSIGraphing~CLegend~VAlign.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property (CSeries)">
+        <param name="Local" value="PDSIGraphing~CSeries~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property (CLegend)">
+        <param name="Local" value="PDSIGraphing~CLegend~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property (CText)">
+        <param name="Local" value="PDSIGraphing~CText~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property (CTrend)">
+        <param name="Local" value="PDSIGraphing~CTrend~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property (CLineObj)">
+        <param name="Local" value="PDSIGraphing~CLineObj~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Visible Property (CGraphLabel)">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Visible.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="VisibleTime Property">
+        <param name="Local" value="PDSIGraphing~CTooltip~VisibleTime.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Wide Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~Wide.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Wide Property (CGraphLabel)">
+        <param name="Local" value="PDSIGraphing~CGraphLabel~Wide.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Width Property (CLegend)">
+        <param name="Local" value="PDSIGraphing~CLegend~Width.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Width Property (CLine)">
+        <param name="Local" value="PDSIGraphing~CLine~Width.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Width Property (CText)">
+        <param name="Local" value="PDSIGraphing~CText~Width.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="X Property (CText)">
+        <param name="Local" value="PDSIGraphing~CText~X.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="X Property (CLine)">
+        <param name="Local" value="PDSIGraphing~CLine~X.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="X Property (CSeriesPoint)">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint~X.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="X Property (CLegend)">
+        <param name="Local" value="PDSIGraphing~CLegend~X.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="X Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~X.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="XAxis Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~XAxis.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="XAxisLabel Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~XAxisLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="XDecimals Property">
+        <param name="Local" value="PDSIGraphing~CSeries~XDecimals.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="XFormat Property">
+        <param name="Local" value="PDSIGraphing~CSeries~XFormat.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="XLabel Property">
+        <param name="Local" value="PDSIGraphing~CSeries~XLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="XUOM Property">
+        <param name="Local" value="PDSIGraphing~CSeries~XUOM.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Y Property (CLegend)">
+        <param name="Local" value="PDSIGraphing~CLegend~Y.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Y Property (CLine)">
+        <param name="Local" value="PDSIGraphing~CLine~Y.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Y Property (CText)">
+        <param name="Local" value="PDSIGraphing~CText~Y.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Y Property (CSeriesPoint)">
+        <param name="Local" value="PDSIGraphing~CSeriesPoint~Y.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Y Property (CTextObj)">
+        <param name="Local" value="PDSIGraphing~CTextObj~Y.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YAxis Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~YAxis.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YAxisLabel Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~YAxisLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YDecimals Property">
+        <param name="Local" value="PDSIGraphing~CSeries~YDecimals.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YFormat Property">
+        <param name="Local" value="PDSIGraphing~CSeries~YFormat.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YLabel Property">
+        <param name="Local" value="PDSIGraphing~CSeries~YLabel.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YSection Property">
+        <param name="Local" value="PDSIGraphing~CTrend~YSection.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="YUOM Property">
+        <param name="Local" value="PDSIGraphing~CSeries~YUOM.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ZoomXAxis Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ZoomXAxis.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ZoomYAxis Property">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ZoomYAxis.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Events">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="AddPeak Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~AddPeak_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ConfigurationChanged Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ConfigurationChanged_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="GroupSelectionCancelled Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~GroupSelectionCancelled_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Redraw Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Redraw_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="RightClick Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~RightClick_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ScaleChanged Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ScaleChanged_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Tracking Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~Tracking_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ZoomCancelled Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ZoomCancelled_EV.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ZoomScaleChanged Event">
+        <param name="Local" value="PDSIGraphing~PDSIGraph~ZoomScaleChanged_EV.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Enumerations">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DataLabelConstants Enumeration">
+        <param name="Local" value="PDSIGraphing~CDefinitions~DataLabelConstants_EN.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="DrawStyleConstants Enumeration">
+        <param name="Local" value="PDSIGraphing~CDefinitions~DrawStyleConstants_EN.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="HAlignConstants Enumeration">
+        <param name="Local" value="PDSIGraphing~CDefinitions~HAlignConstants_EN.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="HPositionConstants Enumeration">
+        <param name="Local" value="PDSIGraphing~CDefinitions~HPositionConstants_EN.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LineTypeConstants Enumeration">
+        <param name="Local" value="PDSIGraphing~CDefinitions~LineTypeConstants_EN.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ShapeTypeConstants Enumeration">
+        <param name="Local" value="PDSIGraphing~CDefinitions~ShapeTypeConstants_EN.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TextMaskConstants Enumeration">
+        <param name="Local" value="PDSIGraphing~CDefinitions~TextMaskConstants_EN.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TickMarkConstants Enumeration">
+        <param name="Local" value="PDSIGraphing~CDefinitions~TickMarkConstants_EN.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="TrendLabelConstants Enumeration">
+        <param name="Local" value="PDSIGraphing~CDefinitions~TrendLabelConstants_EN.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ttIconType Enumeration">
+        <param name="Local" value="PDSIGraphing~CTooltip~ttIconType_EN.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="ttStyleEnum Enumeration">
+        <param name="Local" value="PDSIGraphing~CTooltip~ttStyleEnum_EN.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="VAlignConstants Enumeration">
+        <param name="Local" value="PDSIGraphing~CDefinitions~VAlignConstants_EN.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="VPositionConstants Enumeration">
+        <param name="Local" value="PDSIGraphing~CDefinitions~VPositionConstants_EN.html">
+     </OBJECT>
+</UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="UDTs">
+     </OBJECT>
+<UL>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LOGBRUSH UDT">
+        <param name="Local" value="PDSIGraphing~GraphUtil~LOGBRUSH_UT.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="LOGFONT UDT">
+        <param name="Local" value="PDSIGraphing~GraphUtil~LOGFONT_UT.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="POINTAPI UDT">
+        <param name="Local" value="PDSIGraphing~GraphUtil~POINTAPI_UT.html">
+     </OBJECT>
+<LI> <OBJECT type="text/sitemap">
+        <param name="Name" value="Size UDT">
+        <param name="Local" value="PDSIGraphing~GraphUtil~Size_UT.html">
+     </OBJECT>
+</UL>
+
+
+</UL>
+</BODY></HTML>

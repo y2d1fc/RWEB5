@@ -1,0 +1,5 @@
+SCC = This is a Source Code Control file
+
+[TestGraphing.vbp]
+SCC_Aux_Path = "\\192.168.16.1\development\VSS"
+SCC_Project_Name = "$/Utilities/PDSIGraphing/TestGraphing", ANJAAAAA

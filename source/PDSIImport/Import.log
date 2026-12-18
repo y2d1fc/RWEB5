@@ -1,0 +1,7287 @@
+----------------------
+Starting Import Wizard
+Survey Data mode
+Read saved settings
+ColUNIT01: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(3)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 19
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Survey Data mode
+Read saved settings
+ColMapping: -1,6,10,16,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+ColMNEM01: 
+ColMNEM02: 
+ColMNEM03: 
+ColMNEM04: 
+ColMNEM05: 
+ColMNEM06: MD
+ColMNEM07: 
+ColMNEM08: 
+ColMNEM09: 
+ColMNEM10: Inc
+ColMNEM11: 
+ColMNEM12: 
+ColMNEM13: 
+ColMNEM14: 
+ColMNEM15: 
+ColMNEM16: Dir
+ColMNEM17: 
+ColMNEM18: 
+ColMNEM19: 
+ColMNEM20: 
+ColMNEM21: 
+ColMNEM22: 
+ColMNEM23: TVD
+ColMNEM24: 
+ColMNEM25: 
+ColMNEM26: 
+ColMNEM27: 
+ColMNEM28: 
+ColMNEM29: 
+ColMNEM30: Local
+ColMNEM31: 
+ColMNEM32: 
+ColMNEM33: 
+ColMNEM34: 
+ColMNEM35: 
+ColMNEM36: Local
+ColMNEM37: 
+ColMNEM38: 
+ColMNEM39: Grid
+ColMNEM40: 
+ColMNEM41: 
+ColMNEM42: 
+ColMNEM43: 
+ColMNEM44: 
+ColMNEM45: 
+ColMNEM46: Grid
+ColMNEM47: 
+ColMNEM48: 
+ColMNEM49: 
+ColMNEM50: 
+ColMNEM51: 
+ColMNEM52: 
+ColMNEM53: 
+ColMNEM54: 
+ColMNEM55: 
+ColMNEM56: 
+ColMNEM57: 
+ColMNEM58: Latitude
+ColMNEM59: 
+ColMNEM60: 
+ColMNEM61: 
+ColMNEM62: 
+ColMNEM63: 
+ColMNEM64: 
+ColMNEM65: 
+ColMNEM66: 
+ColMNEM67: 
+ColMNEM68: Longitude
+ColUNIT01: 
+ColUNIT02: 
+ColUNIT03: 
+ColUNIT04: 
+ColUNIT05: 
+ColUNIT06: 
+ColUNIT07: 
+ColUNIT08: 
+ColUNIT09: 
+ColUNIT10: 
+ColUNIT11: 
+ColUNIT12: 
+ColUNIT13: 
+ColUNIT14: 
+ColUNIT15: 
+ColUNIT16: 
+ColUNIT17: 
+ColUNIT18: 
+ColUNIT19: 
+ColUNIT20: 
+ColUNIT21: 
+ColUNIT22: 
+ColUNIT23: 
+ColUNIT24: 
+ColUNIT25: 
+ColUNIT26: 
+ColUNIT27: 
+ColUNIT28: 
+ColUNIT29: 
+ColUNIT30: 
+ColUNIT31: 
+ColUNIT32: 
+ColUNIT33: 
+ColUNIT34: 
+ColUNIT35: 
+ColUNIT36: 
+ColUNIT37: 
+ColUNIT38: 
+ColUNIT39: 
+ColUNIT40: 
+ColUNIT41: North
+ColUNIT42: 
+ColUNIT43: 
+ColUNIT44: 
+ColUNIT45: 
+ColUNIT46: 
+ColUNIT47: East
+ColUNIT48: 
+ColUNIT49: 
+ColUNIT50: 
+ColUNIT51: Easting
+ColUNIT52: 
+ColUNIT53: 
+ColUNIT54: 
+ColUNIT55: Northing
+ColUNIT56: 
+ColUNIT57: 
+ColUNIT58: 
+ColUNIT59: 
+ColUNIT60: 
+ColUNIT61: 
+ColUNIT62: 
+ColUNIT63: 
+ColUNIT64: 
+ColUNIT65: 
+ColUNIT66: 
+ColUNIT67: 
+ColUNIT68: 
+ColUNIT69: 
+ColUNIT70: 
+ColUNIT71: 
+ColUNIT72: 
+ColUNIT73: 
+ColUNIT74: 
+ColUNIT75: 
+ColUNIT76: 
+ColUNIT77: 
+ColUNIT78: 
+ColUNIT79: 
+ColUNIT80: 
+ColUNIT81: 
+ColUNIT82: 
+ColUNIT83: 
+ColUNIT84: 
+ColUNIT85: 
+ColUNIT86: xx
+DelimChar:  
+LineNoHeader: 2
+LineNoUnit: 3
+LineNoData: 5
+lWizStep1
+--Select File
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(3)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 55
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 14
+------Process
+------Process opened file
+------Rows: 55
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 14
+------Process
+------Process opened file
+------Rows: 55
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 14
+------Process
+------Process opened file
+------Rows: 55
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Drilling Data mode
+Read saved settings
+ColMapping: 1,8,5,-1,-1,-1,-1,-1,-1,6,-1,-1,-1,-1,-1,-1,-1
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(3)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 15
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Read saved settings
+ColMapping: 1,-1,11,12,13,14,15,16,17
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Drilling Data mode
+Read saved settings
+ColMapping: 1,8,5,-1,-1,-1,-1,-1,-1,6,-1,-1,-1,-1,-1,-1,-1
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(3)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 9
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Drilling Data mode
+Read saved settings
+ColMapping: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17
+ColMNEM01: DEPTH
+ColMNEM02: ROP_AVG
+ColMNEM03: TQ_AVG
+ColMNEM04: WOB_AVG
+ColMNEM05: MW In
+ColMNEM06: MW Out
+ColMNEM07: TEMP In
+ColMNEM08: TEMP Out
+ColMNEM09: Dxc
+ColMNEM10: RPM
+ColMNEM11: SPP
+ColMNEM12: Flow Rate
+ColMNEM13: Rot Hrs
+ColMNEM14: Drill Hrs
+ColMNEM15: Bit Dist
+ColMNEM16: TBR
+ColMNEM17: PVT
+ColUNIT01: m
+ColUNIT02: m/hr
+ColUNIT03: ft.lb
+ColUNIT04: klbf
+ColUNIT05: ppg
+ColUNIT06: ppg
+ColUNIT07: degC
+ColUNIT08: degC
+ColUNIT09: 
+ColUNIT10: RPM
+ColUNIT11: psi
+ColUNIT12: gpm
+ColUNIT13: hours
+ColUNIT14: hours
+ColUNIT15: m
+ColUNIT16: 
+ColUNIT17: bbl
+ColUNIT18: xx
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Drilling Data mode
+Read saved settings
+ColMapping: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17
+ColMNEM01: DEPTH
+ColMNEM02: ROP_AVG
+ColMNEM03: TQ_AVG
+ColMNEM04: WOB_AVG
+ColMNEM05: MW In
+ColMNEM06: MW Out
+ColMNEM07: TEMP In
+ColMNEM08: TEMP Out
+ColMNEM09: Dxc
+ColMNEM10: RPM
+ColMNEM11: SPP
+ColMNEM12: Flow Rate
+ColMNEM13: Rot Hrs
+ColMNEM14: Drill Hrs
+ColMNEM15: Bit Dist
+ColMNEM16: TBR
+ColMNEM17: PVT
+ColUNIT01: m
+ColUNIT02: m/hr
+ColUNIT03: ft.lb
+ColUNIT04: klbf
+ColUNIT05: ppg
+ColUNIT06: ppg
+ColUNIT07: degC
+ColUNIT08: degC
+ColUNIT09: 
+ColUNIT10: RPM
+ColUNIT11: psi
+ColUNIT12: gpm
+ColUNIT13: hours
+ColUNIT14: hours
+ColUNIT15: m
+ColUNIT16: 
+ColUNIT17: bbl
+ColUNIT18: xx
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Read saved settings
+ColMapping: 1,-1,11,12,13,14,15,16,17
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Drilling Data mode
+Read saved settings
+ColMapping: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17
+ColMNEM01: DEPTH
+ColMNEM02: ROP_AVG
+ColMNEM03: TQ_AVG
+ColMNEM04: WOB_AVG
+ColMNEM05: MW In
+ColMNEM06: MW Out
+ColMNEM07: TEMP In
+ColMNEM08: TEMP Out
+ColMNEM09: Dxc
+ColMNEM10: RPM
+ColMNEM11: SPP
+ColMNEM12: Flow Rate
+ColMNEM13: Rot Hrs
+ColMNEM14: Drill Hrs
+ColMNEM15: Bit Dist
+ColMNEM16: TBR
+ColMNEM17: PVT
+ColUNIT01: m
+ColUNIT02: m/hr
+ColUNIT03: ft.lb
+ColUNIT04: klbf
+ColUNIT05: ppg
+ColUNIT06: ppg
+ColUNIT07: degC
+ColUNIT08: degC
+ColUNIT09: 
+ColUNIT10: RPM
+ColUNIT11: psi
+ColUNIT12: gpm
+ColUNIT13: hours
+ColUNIT14: hours
+ColUNIT15: m
+ColUNIT16: 
+ColUNIT17: bbl
+ColUNIT18: xx
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Drilling Data mode
+Read saved settings
+ColMapping: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17
+ColMNEM01: DEPTH
+ColMNEM02: ROP_AVG
+ColMNEM03: TQ_AVG
+ColMNEM04: WOB_AVG
+ColMNEM05: MW In
+ColMNEM06: MW Out
+ColMNEM07: TEMP In
+ColMNEM08: TEMP Out
+ColMNEM09: Dxc
+ColMNEM10: RPM
+ColMNEM11: SPP
+ColMNEM12: Flow Rate
+ColMNEM13: Rot Hrs
+ColMNEM14: Drill Hrs
+ColMNEM15: Bit Dist
+ColMNEM16: TBR
+ColMNEM17: PVT
+ColUNIT01: m
+ColUNIT02: m/hr
+ColUNIT03: ft.lb
+ColUNIT04: klbf
+ColUNIT05: ppg
+ColUNIT06: ppg
+ColUNIT07: degC
+ColUNIT08: degC
+ColUNIT09: 
+ColUNIT10: RPM
+ColUNIT11: psi
+ColUNIT12: gpm
+ColUNIT13: hours
+ColUNIT14: hours
+ColUNIT15: m
+ColUNIT16: 
+ColUNIT17: bbl
+ColUNIT18: xx
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Drilling Data mode
+Read saved settings
+ColMapping: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17
+ColMNEM01: DEPTH
+ColMNEM02: ROP_AVG
+ColMNEM03: TQ_AVG
+ColMNEM04: WOB_AVG
+ColMNEM05: MW In
+ColMNEM06: MW Out
+ColMNEM07: TEMP In
+ColMNEM08: TEMP Out
+ColMNEM09: Dxc
+ColMNEM10: RPM
+ColMNEM11: SPP
+ColMNEM12: Flow Rate
+ColMNEM13: Rot Hrs
+ColMNEM14: Drill Hrs
+ColMNEM15: Bit Dist
+ColMNEM16: TBR
+ColMNEM17: PVT
+ColUNIT01: m
+ColUNIT02: m/hr
+ColUNIT03: ft.lb
+ColUNIT04: klbf
+ColUNIT05: ppg
+ColUNIT06: ppg
+ColUNIT07: degC
+ColUNIT08: degC
+ColUNIT09: 
+ColUNIT10: RPM
+ColUNIT11: psi
+ColUNIT12: gpm
+ColUNIT13: hours
+ColUNIT14: hours
+ColUNIT15: m
+ColUNIT16: 
+ColUNIT17: bbl
+ColUNIT18: xx
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Drilling Data mode
+Read saved settings
+ColMapping: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17
+ColMNEM01: DEPTH
+ColMNEM02: ROP_AVG
+ColMNEM03: TQ_AVG
+ColMNEM04: WOB_AVG
+ColMNEM05: MW In
+ColMNEM06: MW Out
+ColMNEM07: TEMP In
+ColMNEM08: TEMP Out
+ColMNEM09: Dxc
+ColMNEM10: RPM
+ColMNEM11: SPP
+ColMNEM12: Flow Rate
+ColMNEM13: Rot Hrs
+ColMNEM14: Drill Hrs
+ColMNEM15: Bit Dist
+ColMNEM16: TBR
+ColMNEM17: PVT
+ColUNIT01: m
+ColUNIT02: m/hr
+ColUNIT03: ft.lb
+ColUNIT04: klbf
+ColUNIT05: ppg
+ColUNIT06: ppg
+ColUNIT07: degC
+ColUNIT08: degC
+ColUNIT09: 
+ColUNIT10: RPM
+ColUNIT11: psi
+ColUNIT12: gpm
+ColUNIT13: hours
+ColUNIT14: hours
+ColUNIT15: m
+ColUNIT16: 
+ColUNIT17: bbl
+ColUNIT18: xx
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Read saved settings
+ColMapping: 1,-1,11,12,13,14,15,16,17
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(3)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 9
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Read saved settings
+ColMapping: 1,-1,11,12,13,14,15,16,17
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+lWizStep2
+lWizStep3
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Read saved settings
+ColMapping: 1,10,11,12,13,14,15,16,17
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+lWizStep3
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Read saved settings
+ColMapping: 1,10,11,12,13,14,15,16,17
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+lWizStep3
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Read saved settings
+ColMapping: 1,10,11,12,13,14,15,16,17
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+lWizStep3
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Read saved settings
+ColMapping: 1,10,11,12,13,14,15,16,17
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+lWizStep3
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+lWizStep2
+lWizStep1
+--Select File
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Read saved settings
+ColMapping: 1,10,11,12,13,14,15,16,17
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+lWizStep3
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+lWizStep2
+lWizStep1
+--Select File
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Read saved settings
+ColMapping: 1,10,11,12,13,14,15,16,17
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+Import Wizard unloading
+----------------------
+Starting Import Wizard
+Read saved settings
+ColMapping: 1,10,11,12,13,14,15,16,17
+ColMNEM01: Tot Depth
+ColMNEM02: WOH
+ColMNEM03: WOB
+ColMNEM04: SPP
+ColMNEM05: TORQUE
+ColMNEM06: RPM
+ColMNEM07: FLWpmps
+ColMNEM08: ROP m/hr
+ColMNEM09: MW IN
+ColMNEM10: T GAS main
+ColMNEM11: C1  main
+ColMNEM12: C2  main
+ColMNEM13: C3  main
+ColMNEM14: iC4 main
+ColMNEM15: nC4 main
+ColMNEM16: iC5 main
+ColMNEM17: nC5 main
+ColUNIT01: m
+ColUNIT02: klbs
+ColUNIT03: klbs
+ColUNIT04: psi
+ColUNIT05: klb*f
+ColUNIT06: rpm
+ColUNIT07: gpm
+ColUNIT08: m/h
+ColUNIT09: kg/l
+ColUNIT10: %
+ColUNIT11: ppm
+ColUNIT12: ppm
+ColUNIT13: ppm
+ColUNIT14: ppm
+ColUNIT15: ppm
+ColUNIT16: ppm
+ColUNIT17: ppm
+ColUNIT18: xx
+DelimChar:  
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+lWizStep2
+lWizStep3
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+lWizStep9
+lWizStep8
+lWizStep7
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+lWizStep2
+lWizStep1
+--Select File
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-05 08:45
+Drilling Data mode
+Read saved settings
+ColMapping: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17
+ColMNEM01: DEPTH
+ColMNEM02: ROP_AVG
+ColMNEM03: TQ_AVG
+ColMNEM04: WOB_AVG
+ColMNEM05: MW In
+ColMNEM06: MW Out
+ColMNEM07: TEMP In
+ColMNEM08: TEMP Out
+ColMNEM09: Dxc
+ColMNEM10: RPM
+ColMNEM11: SPP
+ColMNEM12: Flow Rate
+ColMNEM13: Rot Hrs
+ColMNEM14: Drill Hrs
+ColMNEM15: Bit Dist
+ColMNEM16: TBR
+ColMNEM17: PVT
+ColUNIT01: m
+ColUNIT02: m/hr
+ColUNIT03: ft.lb
+ColUNIT04: klbf
+ColUNIT05: ppg
+ColUNIT06: ppg
+ColUNIT07: degC
+ColUNIT08: degC
+ColUNIT09: 
+ColUNIT10: RPM
+ColUNIT11: psi
+ColUNIT12: gpm
+ColUNIT13: hours
+ColUNIT14: hours
+ColUNIT15: m
+ColUNIT16: 
+ColUNIT17: bbl
+ColUNIT18: xx
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-05 08:54
+Drilling Data mode
+Read saved settings
+ColMapping: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17
+ColMNEM01: DEPTH
+ColMNEM02: ROP_AVG
+ColMNEM03: TQ_AVG
+ColMNEM04: WOB_AVG
+ColMNEM05: MW In
+ColMNEM06: MW Out
+ColMNEM07: TEMP In
+ColMNEM08: TEMP Out
+ColMNEM09: Dxc
+ColMNEM10: RPM
+ColMNEM11: SPP
+ColMNEM12: Flow Rate
+ColMNEM13: Rot Hrs
+ColMNEM14: Drill Hrs
+ColMNEM15: Bit Dist
+ColMNEM16: TBR
+ColMNEM17: PVT
+ColUNIT01: m
+ColUNIT02: m/hr
+ColUNIT03: ft.lb
+ColUNIT04: klbf
+ColUNIT05: ppg
+ColUNIT06: ppg
+ColUNIT07: degC
+ColUNIT08: degC
+ColUNIT09: 
+ColUNIT10: RPM
+ColUNIT11: psi
+ColUNIT12: gpm
+ColUNIT13: hours
+ColUNIT14: hours
+ColUNIT15: m
+ColUNIT16: 
+ColUNIT17: bbl
+ColUNIT18: xx
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+Import Wizard unloading
+----------------------
+Starting Import Wizard 09-Feb-07 09:55
+Drilling Data mode
+Read saved settings
+ColUNIT01: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Program Files\RWEB5\Examples\EXAMPLE_WELL-1_RUN1_QUINT.las]
+--UsingLASFile=True
+Import Wizard unloading
+----------------------
+Starting Import Wizard 09-Feb-07 09:55
+Drilling Data mode
+Read saved settings
+ColUNIT01: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Program Files\RWEB5\Examples\EXAMPLE_WELL-1_RUN1_QUINT.las]
+--UsingLASFile=True
+Import Wizard unloading
+----------------------
+Starting Import Wizard 09-Feb-07 09:56
+Drilling Data mode
+Read saved settings
+ColUNIT01: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Program Files\RWEB5\Examples\Example_Well_Mudlog_Gas_Data_ASCII_200-6480_MD.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 09-Feb-07 09:56
+Gas Data mode
+Read saved settings
+ColUNIT01: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Program Files\RWEB5\Examples\EXAMPLE_WELL-1_RUN1_QUINT.las]
+--UsingLASFile=True
+Import Wizard unloading
+----------------------
+Starting Import Wizard 07-May-07 17:30
+Survey Data mode
+Read saved settings
+ColMNEM01: Measured Depth
+ColMNEM02: Incl.
+ColMNEM03: Azim.
+ColMNEM04: Sub-Sea Depth
+ColMNEM05: Vertical Depth
+ColMNEM06: Local Northings
+ColMNEM07: Local Eastings
+ColMNEM08: UTM Northings
+ColMNEM09: UTM Eastings
+ColMNEM10: Vertical Section
+ColMNEM11: Dogleg Rate
+ColUNIT01: (m)
+ColUNIT02: (deg)
+ColUNIT03: (deg)
+ColUNIT04: (m)
+ColUNIT05: (m)
+ColUNIT06: (m)
+ColUNIT07: (m)
+ColUNIT08: (m)
+ColUNIT09: (m)
+ColUNIT10: (m)
+ColUNIT11: (°/30m)
+ColUNIT12: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Documents and Settings\Dany Irawan\Desktop\K09.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 26
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 07-May-07 17:36
+Survey Data mode
+Read saved settings
+ColMNEM01: MD
+ColMNEM02: Inc
+ColMNEM03: Azi
+ColUNIT01:    ft   
+ColUNIT02: deg
+ColUNIT03: deg
+ColUNIT04: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Documents and Settings\Dany Irawan\Desktop\K09.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 26
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 07-May-07 17:37
+Survey Data mode
+Read saved settings
+ColMNEM01: MD
+ColMNEM02: Inc
+ColMNEM03: Azi
+ColUNIT01:    ft   
+ColUNIT02: deg
+ColUNIT03: deg
+ColUNIT04: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Documents and Settings\Dany Irawan\Desktop\K09.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 26
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 26
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 29-Dec-08 09:05
+Survey Data mode
+Read saved settings
+ColMapping: -1,1,2,3,4,-1,5,6,7,8,-1,-1,9,10
+ColMNEM01: Measured Depth
+ColMNEM02: Inclination
+ColMNEM03: Azimuth
+ColMNEM04: TVD
+ColMNEM05: Vertical Section
+ColMNEM06: NS
+ColMNEM07: EW
+ColMNEM08: DLS
+ColMNEM09: Northing
+ColMNEM10: Easting
+ColMNEM11: Latitude
+ColMNEM12: Longitude
+ColUNIT01: ( ft )
+ColUNIT02: ( deg )
+ColUNIT03: ( deg )
+ColUNIT04: ( ft )
+ColUNIT05: ( ft )
+ColUNIT06: ( ft )
+ColUNIT07: ( ft )
+ColUNIT08: ( deg/100 ft )
+ColUNIT09: ( m )
+ColUNIT10: ( m )
+ColUNIT11: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+Import Wizard unloading
+----------------------
+Starting Import Wizard 29-Dec-08 09:06
+Survey Data mode
+Read saved settings
+ColMapping: -1,1,2,3,4,-1,5,6,7,8,-1,-1,9,10
+ColMNEM01: Measured Depth
+ColMNEM02: Inclination
+ColMNEM03: Azimuth
+ColMNEM04: TVD
+ColMNEM05: Vertical Section
+ColMNEM06: NS
+ColMNEM07: EW
+ColMNEM08: DLS
+ColMNEM09: Northing
+ColMNEM10: Easting
+ColMNEM11: Latitude
+ColMNEM12: Longitude
+ColUNIT01: ( ft )
+ColUNIT02: ( deg )
+ColUNIT03: ( deg )
+ColUNIT04: ( ft )
+ColUNIT05: ( ft )
+ColUNIT06: ( ft )
+ColUNIT07: ( ft )
+ColUNIT08: ( deg/100 ft )
+ColUNIT09: ( m )
+ColUNIT10: ( m )
+ColUNIT11: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+Import Wizard unloading
+----------------------
+Starting Import Wizard 29-Dec-08 09:06
+Survey Data mode
+Read saved settings
+ColMapping: -1,1,2,3,4,-1,5,6,7,8,-1,-1,9,10
+ColMNEM01: Measured Depth
+ColMNEM02: Inclination
+ColMNEM03: Azimuth
+ColMNEM04: TVD
+ColMNEM05: Vertical Section
+ColMNEM06: NS
+ColMNEM07: EW
+ColMNEM08: DLS
+ColMNEM09: Northing
+ColMNEM10: Easting
+ColMNEM11: Latitude
+ColMNEM12: Longitude
+ColUNIT01: ( ft )
+ColUNIT02: ( deg )
+ColUNIT03: ( deg )
+ColUNIT04: ( ft )
+ColUNIT05: ( ft )
+ColUNIT06: ( ft )
+ColUNIT07: ( ft )
+ColUNIT08: ( deg/100 ft )
+ColUNIT09: ( m )
+ColUNIT10: ( m )
+ColUNIT11: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Program Files\RWEB5\Examples\Example_Well_Survey_Data.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 12
+------Process
+------Process opened file
+------Rows: 71
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 29-Dec-08 09:07
+Survey Data mode
+Read saved settings
+ColMapping: -1,1,2,3,4,-1,5,6,7,8,-1,-1,9,10
+ColMNEM01: Measured Depth
+ColMNEM02: Inclination
+ColMNEM03: Azimuth
+ColMNEM04: TVD
+ColMNEM05: Vertical Section
+ColMNEM06: NS
+ColMNEM07: EW
+ColMNEM08: DLS
+ColMNEM09: Northing
+ColMNEM10: Easting
+ColMNEM11: Latitude
+ColMNEM12: Longitude
+ColUNIT01: ( ft )
+ColUNIT02: ( deg )
+ColUNIT03: ( deg )
+ColUNIT04: ( ft )
+ColUNIT05: ( ft )
+ColUNIT06: ( ft )
+ColUNIT07: ( ft )
+ColUNIT08: ( deg/100 ft )
+ColUNIT09: ( m )
+ColUNIT10: ( m )
+ColUNIT11: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Program Files\RWEB5\Examples\Example_Well_Survey_Data 2.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 12
+------Process
+------Process opened file
+------Rows: 71
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 29-Dec-08 09:15
+Survey Data mode
+Read saved settings
+ColMapping: -1,1,2,3,4,-1,5,6,7,8,-1,-1,9,10
+ColMNEM01: Measured Depth
+ColMNEM02: Inclination
+ColMNEM03: Azimuth
+ColMNEM04: TVD
+ColMNEM05: Vertical Section
+ColMNEM06: NS
+ColMNEM07: EW
+ColMNEM08: DLS
+ColMNEM09: Northing
+ColMNEM10: Easting
+ColMNEM11: Latitude
+ColMNEM12: Longitude
+ColUNIT01: ( ft )
+ColUNIT02: ( deg )
+ColUNIT03: ( deg )
+ColUNIT04: ( ft )
+ColUNIT05: ( ft )
+ColUNIT06: ( ft )
+ColUNIT07: ( ft )
+ColUNIT08: ( deg/100 ft )
+ColUNIT09: ( m )
+ColUNIT10: ( m )
+ColUNIT11: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Program Files\RWEB5\Examples\Example_Well_Survey_Data 2.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 12
+------Process
+------Process opened file
+------Rows: 71
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 29-Dec-08 09:21
+Survey Data mode
+Read saved settings
+ColMapping: -1,1,2,3,4,-1,5,6,7,8,-1,-1,9,10
+ColMNEM01: Measured Depth
+ColMNEM02: Inclination
+ColMNEM03: Azimuth
+ColMNEM04: TVD
+ColMNEM05: Vertical Section
+ColMNEM06: NS
+ColMNEM07: EW
+ColMNEM08: DLS
+ColMNEM09: Northing
+ColMNEM10: Easting
+ColMNEM11: Latitude
+ColMNEM12: Longitude
+ColUNIT01: ( ft )
+ColUNIT02: ( deg )
+ColUNIT03: ( deg )
+ColUNIT04: ( ft )
+ColUNIT05: ( ft )
+ColUNIT06: ( ft )
+ColUNIT07: ( ft )
+ColUNIT08: ( deg/100 ft )
+ColUNIT09: ( m )
+ColUNIT10: ( m )
+ColUNIT11: xx
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Program Files\RWEB5\Examples\EXAMPLE_WELL-1_RUN1_QUINT.las]
+--UsingLASFile=True
+lWizStep2
+lWizStep3
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 20-Aug-11 05:03
+Drilling Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[E:\Projects\RWeb5\source\Utilities\PDSIImport\Belanak_A04_Combined Svy.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 256
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 256
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 08:50
+Drilling Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\drill_import.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 2
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 5
+------Process
+------Process opened file
+------Rows: 2
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 2
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 5
+------Process
+------Process opened file
+------Rows: 2
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 2
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Click>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 08:55
+Drilling Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\drill_import.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 2
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 3
+------Process
+------Process opened file
+------Rows: 2
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+--Data Layout <Next>
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 09:13
+Drilling Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\drill_import.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 4
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 5
+------Process
+------Process opened file
+------Rows: 4
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+lWizStep9
+lWizStep8
+lWizStep7
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 09:17
+Drilling Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\drill_import.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 09:20
+Drilling Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\drill_import.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 3
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\drill_import.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 3
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 7
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\drill_import.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 7
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 7
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\drill_import.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 4
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 4
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\drill_import.txt]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 3
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(1)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 3
+------Process
+------Process opened file
+------Rows: 3
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 09:52
+Drilling Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 09:55
+Drilling Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest - Copy.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 10:05
+Drilling Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Click>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 10:20
+Drilling Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 10:57
+Drilling Data mode
+Read saved settings
+ColMapping: 1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+ColMNEM01: ML Depth MD
+ColMNEM02: Bit Distance
+ColMNEM03: Bit Revs
+ColMNEM04: Drill Hrs
+ColMNEM05: Dxc
+ColMNEM06: ROP
+ColMNEM07: Rotating Hrs
+ColMNEM08: RPM
+ColMNEM09: Torque
+ColMNEM10: WOB
+ColMNEM11: Flow Rate
+ColMNEM12: MW in
+ColMNEM13: MW Out
+ColMNEM14: PVT
+ColMNEM15: SPP
+ColMNEM16: Temp In
+ColMNEM17: Temp Out
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 11:04
+Drilling Data mode
+Read saved settings
+ColMapping: 1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+ColMNEM01: ML Depth MD
+ColMNEM02: Bit Distance
+ColMNEM03: Bit Revs
+ColMNEM04: Drill Hrs
+ColMNEM05: Dxc
+ColMNEM06: ROP
+ColMNEM07: Rotating Hrs
+ColMNEM08: RPM
+ColMNEM09: Torque
+ColMNEM10: WOB
+ColMNEM11: Flow Rate
+ColMNEM12: MW in
+ColMNEM13: MW Out
+ColMNEM14: PVT
+ColMNEM15: SPP
+ColMNEM16: Temp In
+ColMNEM17: Temp Out
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 11:14
+Drilling Data mode
+Read saved settings
+ColMapping: 1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+ColMNEM01: ML Depth MD
+ColMNEM02: Bit Distance
+ColMNEM03: Bit Revs
+ColMNEM04: Drill Hrs
+ColMNEM05: Dxc
+ColMNEM06: ROP
+ColMNEM07: Rotating Hrs
+ColMNEM08: RPM
+ColMNEM09: Torque
+ColMNEM10: WOB
+ColMNEM11: Flow Rate
+ColMNEM12: MW in
+ColMNEM13: MW Out
+ColMNEM14: PVT
+ColMNEM15: SPP
+ColMNEM16: Temp In
+ColMNEM17: Temp Out
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 11:18
+Drilling Data mode
+Read saved settings
+ColMapping: 1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+ColMNEM01: ML Depth MD
+ColMNEM02: Bit Distance
+ColMNEM03: Bit Revs
+ColMNEM04: Drill Hrs
+ColMNEM05: Dxc
+ColMNEM06: ROP
+ColMNEM07: Rotating Hrs
+ColMNEM08: RPM
+ColMNEM09: Torque
+ColMNEM10: WOB
+ColMNEM11: Flow Rate
+ColMNEM12: MW in
+ColMNEM13: MW Out
+ColMNEM14: PVT
+ColMNEM15: SPP
+ColMNEM16: Temp In
+ColMNEM17: Temp Out
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest - Copy.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Back>
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 11:23
+Drilling Data mode
+Read saved settings
+ColMapping: 1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+ColMNEM01: ML Depth MD
+ColMNEM02: Bit Distance
+ColMNEM03: Bit Revs
+ColMNEM04: Drill Hrs
+ColMNEM05: Dxc
+ColMNEM06: ROP
+ColMNEM07: Rotating Hrs
+ColMNEM08: RPM
+ColMNEM09: Torque
+ColMNEM10: WOB
+ColMNEM11: Flow Rate
+ColMNEM12: MW in
+ColMNEM13: MW Out
+ColMNEM14: PVT
+ColMNEM15: SPP
+ColMNEM16: Temp In
+ColMNEM17: Temp Out
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 12:59
+Drilling Data mode
+Read saved settings
+ColMapping: 1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+ColMNEM01: ML Depth MD
+ColMNEM02: Bit Distance
+ColMNEM03: Bit Revs
+ColMNEM04: Drill Hrs
+ColMNEM05: Dxc
+ColMNEM06: ROP
+ColMNEM07: Rotating Hrs
+ColMNEM08: RPM
+ColMNEM09: Torque
+ColMNEM10: WOB
+ColMNEM11: Flow Rate
+ColMNEM12: MW in
+ColMNEM13: MW Out
+ColMNEM14: PVT
+ColMNEM15: SPP
+ColMNEM16: Temp In
+ColMNEM17: Temp Out
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Next>
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Aug-11 13:02
+Drilling Data mode
+Read saved settings
+ColMapping: 1,-1,9,10,12,13,16,17,5,8,15,-1,-1,-1,-1,-1,14
+ColMNEM01: ML Depth MD
+ColMNEM02: Bit Distance
+ColMNEM03: Bit Revs
+ColMNEM04: Drill Hrs
+ColMNEM05: Dxc
+ColMNEM06: ROP
+ColMNEM07: Rotating Hrs
+ColMNEM08: RPM
+ColMNEM09: Torque
+ColMNEM10: WOB
+ColMNEM11: Flow Rate
+ColMNEM12: MW in
+ColMNEM13: MW Out
+ColMNEM14: PVT
+ColMNEM15: SPP
+ColMNEM16: Temp In
+ColMNEM17: Temp Out
+DelimChar: ,
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Users\Arnold\Desktop\DrillingDataImportTest.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 17
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-May-12 00:16
+Survey Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\Documents and Settings\Administrator\My Documents\04-02-NB-1X_for_EG.LAS]
+--UsingLASFile=True
+lWizStep2
+lWizStep3
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-May-12 00:33
+Survey Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[C:\SVN RWEB\RWEB\PDSIImport\BU-D06 ST1_DP_EOW.LAS]
+--UsingLASFile=True
+lWizStep2
+lWizStep3
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Jun-12 17:20
+Gas Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[Z:\VM Shared Folder\DEV RWeb\Gas Ascii 2740-5048m.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 11
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Back>
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 11
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Next>
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 11
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Click>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 24-Jun-12 17:24
+Gas Data mode
+Read saved settings
+DelimChar: 	
+LineNoHeader: 1
+LineNoUnit: 2
+LineNoData: 3
+lWizStep1
+--Select File
+--File[Z:\VM Shared Folder\DEV RWeb\Gas Ascii 2740-5048m.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 11
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 02-Jul-12 21:50
+Gas Data mode
+Read saved settings
+ColMapping: 1,2,3,4,5,6,7,8,9,10,11
+ColMNEM01: DEPTH
+ColMNEM02: TOTGAS AVG
+ColMNEM03: C1
+ColMNEM04: C2
+ColMNEM05: C3
+ColMNEM06: IC4
+ColMNEM07: NC4
+ColMNEM08: IC5 
+ColMNEM09: NC5
+ColMNEM10: CO2
+ColMNEM11: H2S 
+DelimChar: ,
+LineNoHeader: 17
+LineNoUnit: 18
+LineNoData: 20
+lWizStep1
+--Select File
+--File[Z:\VM Shared Folder\DEV RWeb\Gas Ascii 2740-5048m_CO2_H2S.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 13
+------Process
+------Process opened file
+------Rows: 30
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Cancel>
+Import Wizard unloading
+----------------------
+Starting Import Wizard 22-Dec-12 12:13
+Gas Data mode
+Read saved settings
+ColMapping: 1,2,3,4,5,6,7,8,9,10,11
+ColMNEM01: DEPTH
+ColMNEM02: TOTGAS AVG
+ColMNEM03: C1
+ColMNEM04: C2
+ColMNEM05: C3
+ColMNEM06: IC4
+ColMNEM07: NC4
+ColMNEM08: IC5 
+ColMNEM09: NC5
+ColMNEM10: CO2
+ColMNEM11: H2S 
+DelimChar: ,
+LineNoHeader: 17
+LineNoUnit: 18
+LineNoData: 20
+lWizStep1
+--Select File
+--File[C:\Gas Ascii 2740-5048m.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 11
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+----optDelimiter_Click(0)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+----optDelimiter_Click(1)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 1
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 11
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+----optDelimiter_Click(3)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 16
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 11
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Back>
+lWizStep5
+lWizStep4
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 11
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Next>
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 22-Dec-12 12:16
+Gas Data mode
+Read saved settings
+ColMapping: 1,-1,3,4,5,6,7,-1,-1,-1,-1
+ColMNEM01: DEPTH
+ColMNEM02: TOTGAS AVG
+ColMNEM03: C1
+ColMNEM04: C2
+ColMNEM05: C3
+ColMNEM06: IC4
+ColMNEM07: NC4
+ColMNEM08: IC5 
+ColMNEM09: NC5 
+ColMNEM10: CO2
+ColMNEM11: H2S 
+DelimChar: ,
+LineNoHeader: 17
+LineNoUnit: 18
+LineNoData: 20
+lWizStep1
+--Select File
+--File[C:\Gas Ascii 2740-5048m_CO2_H2S.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 13
+------Process
+------Process opened file
+------Rows: 30
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 22-Dec-12 12:31
+Gas Data mode
+Import Wizard unloading
+----------------------
+Starting Import Wizard 22-Dec-12 12:35
+Gas Data mode
+Read saved settings
+ColMapping: 1,-1,3,4,5,6,7,-1,9,10,-1
+ColMNEM01: DEPTH
+ColMNEM02: TOTGAS AVG
+ColMNEM03: C1
+ColMNEM04: C2
+ColMNEM05: C3
+ColMNEM06: IC4
+ColMNEM07: NC4
+ColMNEM08: IC5 
+ColMNEM09: NC5
+ColMNEM10: CO2
+ColMNEM11: H2S 
+DelimChar: ,
+LineNoHeader: 17
+LineNoUnit: 18
+LineNoData: 20
+lWizStep1
+--Select File
+--File[C:\Gas Ascii 2740-5048m_CO2_H2S.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 13
+------Process
+------Process opened file
+------Rows: 30
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error GasDataUOMConversion
+Write settings
+Import Complete
+Import Wizard unloading
+----------------------
+Starting Import Wizard 22-Dec-12 12:36
+Gas Data mode
+Read saved settings
+ColMapping: 1,-1,3,4,5,6,7,-1,9
+ColMNEM01: DEPTH
+ColMNEM02: TOTGAS AVG
+ColMNEM03: C1
+ColMNEM04: C2
+ColMNEM05: C3
+ColMNEM06: IC4
+ColMNEM07: NC4
+ColMNEM08: IC5 
+ColMNEM09: NC5
+ColMNEM10: CO2
+ColMNEM11: H2S 
+DelimChar: ,
+LineNoHeader: 17
+LineNoUnit: 18
+LineNoData: 20
+lWizStep1
+--Select File
+--File[C:\Gas Ascii 2740-5048m.csv]
+--UsingLASFile=False
+lWizStep2
+--Preview Text File
+--Preview form loading
+--ShowPreview
+--ShowPreview finished
+--Preview form loaded
+--Preview <Next>
+lWizStep3
+--Data layout
+--Data Layout form loading
+----optDelimiter_Click(2)
+----PreviewASCII()
+------Pre Process
+------Process opened file
+------ncols: 11
+------Process
+------Process opened file
+------Rows: 151
+------Process preview loaded
+------set RowHeight
+----PreviewASCII()
+----optDelimiter_Click() finished
+--Data Layout form loaded
+--Data Layout <Next>
+lWizStep4
+lWizStep5
+lWizStep6
+--Data matching
+--Data Matching form loading
+--Data Matching form loaded
+----cmdAutoMAtch_Click() start
+----cmdAutoMAtch_Click() completed
+--Data Matching <Next>
+lWizStep7
+lWizStep8
+lWizStep9
+lWizStep10
+--Finish
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error AddGasRecord: 10
+Error GasDataUOMConversion
+Write settings
+Import Complete
+Import Wizard unloading

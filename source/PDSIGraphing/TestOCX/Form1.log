@@ -1,0 +1,11 @@
+Line 151: Class PDSIGraphing.PDSIGraph of control graGamma was not a loaded control class.
+Line 228: Class PDSIGraphing.PDSIGraph of control PDSIGraph1 was not a loaded control class.
+Line 237: Class MSComctlLib.StatusBar of control StatusBar1 was not a loaded control class.
+Line 157: The property name _ExtentX in graGamma is invalid.
+Line 158: The property name _ExtentY in graGamma is invalid.
+Line 234: The property name _ExtentX in PDSIGraph1 is invalid.
+Line 235: The property name _ExtentY in PDSIGraph1 is invalid.
+Line 244: The property name _ExtentX in StatusBar1 is invalid.
+Line 245: The property name _ExtentY in StatusBar1 is invalid.
+Line 246: The property name _Version in StatusBar1 is invalid.
+Line 255: The property name Panels in StatusBar1 is invalid.

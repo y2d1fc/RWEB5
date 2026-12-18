@@ -1,0 +1,10 @@
+Line 18: Class MSComctlLib.Toolbar of control tlbMain was not a loaded control class.
+Line 112: Class MSComctlLib.StatusBar of control sbrReplicate was not a loaded control class.
+Line 145: Class MSComctlLib.ImageList of control imlToolbar was not a loaded control class.
+Line 209: Class MSComctlLib.ProgressBar of control ProgressBar1 was not a loaded control class.
+Line 222: Class MSComctlLib.ImageList of control imgServer32 was not a loaded control class.
+Line 290: Class MSComctlLib.ListView of control ListView1 was not a loaded control class.
+Line 315: Class MSComctlLib.ImageList of control imgServer was not a loaded control class.
+Line 488: Class MSComDlg.CommonDialog of control dlgFile was not a loaded control class.
+Line 495: Class MSComctlLib.TreeView of control TreeView1 was not a loaded control class.
+Line 536: Class MSComctlLib.ImageList of control imgSort was not a loaded control class.

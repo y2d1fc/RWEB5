@@ -1,0 +1,21 @@
+12-10-24 16:13:59: CK Support Info
+
+12-10-24 16:13:59: 
+
+
+================================ CK INFO FILE ===============================
+If support is required, please send this to your Software Manufacturer
+
+1. DATE: 12-10-24 16:13:59
+2. CK VERSION: 7.1 Build 7262(Custom built for DEMO)
+3. CK LIBRARY: CRP32M80.LIB - Microsoft VS8 Win32 (multiple thread static RT libraries) Version 17263
+4. LICENSE FILE PATH: C:\SVN RWEB\PDSILicense\tester\rweb.exe
+5. PATH INFO: Local, Uses Driver
+6. INIT ERR: 0 INIT OK
+7. NT DRIVER ERRCODE: 0
+8. CKLDRV.SYS FILEDATE: 10-03-18 23:11:11
+9. CRYPSERV.EXE FILEDATE: 10-03-18 20:25:55
+10. (32Bit) NT Ver=5.1 Build=2600
+10A. (32Bit) WINVERSION: a280105 OSID=2 Maj=5 Min=1 Build=2600
+    Comment:[Service Pack 3]
+

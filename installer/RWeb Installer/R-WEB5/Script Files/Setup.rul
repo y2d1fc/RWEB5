@@ -1,0 +1,225 @@
+////////////////////////////////////////////////////////////////////////////////
+//                                                                            
+//  IIIIIII SSSSSS                                                            
+//    II    SS                          InstallShield (R)                     
+//    II    SSSSSS      (c) 1996-2002, InstallShield Software Corporation     
+//    II        SS                     All rights reserved.             
+//  IIIIIII SSSSSS                  
+//                                                                            
+//                                                                            
+//  This template script provides the code necessary to build an entry-point 
+//  function to be called in an InstallScript custom action. 
+//                                                                            
+//                                                                            
+//    File Name:  Setup.rul                                                   
+//                                                                            
+//  Description:  InstallShield script                                        
+//
+////////////////////////////////////////////////////////////////////////////////
+
+// Include Ifx.h for built-in InstallScript function prototypes, for Windows 
+// Installer API function prototypes and constants, and to declare code for 
+// the OnBegin and OnEnd events.
+#include "ifx.h"
+
+// The keyword export identifies MyFunction() as an entry-point function.
+// The argument it accepts must be a handle to the Installer database.
+export prototype MyFunction(HWND);
+
+// To Do:  Declare global variables, define constants, and prototype user-
+//         defined and DLL functions here.
+
+
+// To Do:  Create a custom action for this entry-point function:
+// 1.  Right-click on "Custom Actions" in the Sequences/Actions view.
+// 2.  Select "Custom Action Wizard" from the context menu.
+// 3.  Proceed through the wizard and give the custom action a unique name.
+// 4.  Select "Run InstallScript code" for the custom action type, and in
+//     the next panel select "MyFunction" (or the new name of the entry-
+//     point function) for the source.
+// 5.  Click Next, accepting the default selections until the wizard
+//     creates the custom action.
+//
+// Once you have made a custom action, you must execute it in your setup by
+// inserting it into a sequence or making it the result of a dialog's
+// control event.
+
+///////////////////////////////////////////////////////////////////////////////
+//                                                                           
+// Function:  MyFunction
+//                                                                           
+//  Purpose:  This function will be called by the script engine when
+//            Windows(TM) Installer executes your custom action (see the "To
+//            Do," above).
+//                                                                           
+///////////////////////////////////////////////////////////////////////////////
+function MyFunction(hMSI)
+    // To Do:  Declare local variables.
+begin
+
+    // To Do:  Write script that will be executed when MyFunction is called.
+
+end;         
+
+export prototype LaunchSetupEx(HWND);
+function LaunchSetupEx(hMSI)
+number nResult;      
+string msg;
+begin
+nResult = LaunchAppAndWait(INSTALLDIR ^ "SETUPEX.EXE","",WAIT);
+NumToStr(msg,nResult);
+//MessageBox("Result: " + msg,INFORMATION);
+end;    
+
+export prototype CheckWellCadConnector(HWND);
+function CheckWellCadConnector(hMSI)     
+string svResult;
+begin
+//check if install.bat is exist, set property = installed
+//if not exist, set property = not installed             
+if(FindFile(INSTALLDIR ^ "WellCad-Connector","install.bat",svResult) = 0) then
+MsiSetProperty(hMSI,"WELLCADCONNECTORINSTALLED","INSTALLED");
+else
+MsiSetProperty(hMSI,"WELLCADCONNECTORINSTALLED","NOT");
+endif;
+
+end;
+
+export prototype RegisterWellCadConnector(HWND);
+function RegisterWellCadConnector(hMSI)
+number nvBuff;
+string svValue;
+begin         
+nvBuff = 256;
+MsiGetProperty(hMSI,"WELLCADCONNECTORINSTALLED",svValue,nvBuff);
+//launch install.bat if property = not installed.                 
+if(svValue = "NOT") then
+LaunchAppAndWait(INSTALLDIR ^ "WellCad-Connector\\install.bat","",WAIT);
+endif;
+end; 
+
+
+export prototype SilentInstallSQLServerNative(HWND);       
+function SilentInstallSQLServerNative(hMSI)
+number nvBuff, install;
+string sourceDirectory, svVer32, svVer64, svParameter, svResult; 
+number nType,nvVal;
+string svReg,svKey,svVal;
+begin
+/*
+check if sql server native not installed.
+for 32 bit os, check system32, if not exist sqlncli.dll or sqlncli10.dll
+for 64 bit os, check system32, syswow64 and system64, if not exist.
+launch silent install sql server native from support files.
+*/ 
+install = 1;
+                                                                              
+nvBuff = 256;
+MsiGetProperty(hMSI,"SUPPORTDIR",sourceDirectory,nvBuff); //location of installer  
+nvBuff = 256;
+MsiGetProperty(hMSI, "VersionNT", svVer32, nvBuff); //check if os 32 bit  
+nvBuff = 256;
+MsiGetProperty(hMSI, "VersionNT64", svVer64, nvBuff); //check if os 64 bit  
+
+if (svVer64 !="") then     
+MsiSetProperty(hMSI,"IS64BITOS","1");
+Disable (WOW64FSREDIRECTION);
+REGDB_OPTIONS = REGDB_OPTIONS | REGDB_OPTION_WOW64_64KEY;
+endif;  
+
+RegDBSetDefaultRoot (HKEY_LOCAL_MACHINE);
+nType = REGDB_NUMBER;
+svReg = "\\SOFTWARE\\Microsoft\\Microsoft SQL Native Client\\CurrentVersion\\";
+svKey = "Version";
+
+if (RegDBGetKeyValueEx(svReg,svKey,nType,svVal,nvVal) = 0) then
+install = 0;                  
+endif; 
+
+if (install = 1) then
+//launch silent install 
+//svParameter = "/qn IACCEPTSQLNCLILICENSETERMS=YES"; 
+LaunchAppAndWait("msiexec.exe","/i " +  sourceDirectory ^ "\\sqlncli.msi /qn IACCEPTSQLNCLILICENSETERMS=YES",WAIT);
+endif;
+
+if (svVer64 !="") then      
+	Enable(WOW64FSREDIRECTION);
+endif;
+
+end;
+
+export prototype SilentInstallSQLBackwardCompatibility(HWND);
+function SilentInstallSQLBackwardCompatibility(hMSI)
+number nvBuff, install;
+string sourceDirectory, svVer32, svVer64, svParameter, svResult;
+number nType,nvVal;
+string svReg,svKey,svVal;
+begin
+/*
+check if sql backward compatibility is installed or not, check
+registry
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Microsoft SQL Server\BC\CurrentVersion
+*/
+install = 1;
+                                                                              
+nvBuff = 256;
+MsiGetProperty(hMSI,"SUPPORTDIR",sourceDirectory,nvBuff); //location of installer  
+nvBuff = 256;
+MsiGetProperty(hMSI, "VersionNT", svVer32, nvBuff); //check if os 32 bit  
+nvBuff = 256;
+MsiGetProperty(hMSI, "VersionNT64", svVer64, nvBuff); //check if os 64 bit
+
+
+if (svVer64 !="") then      
+MsiSetProperty(hMSI,"IS64BITOS","1");
+Disable (WOW64FSREDIRECTION);
+REGDB_OPTIONS = REGDB_OPTIONS | REGDB_OPTION_WOW64_64KEY;
+endif;  
+
+RegDBSetDefaultRoot (HKEY_LOCAL_MACHINE);
+nType = REGDB_NUMBER;
+svReg = "\\SOFTWARE\\Microsoft\\Microsoft SQL Server\\BC\\CurrentVersion\\";
+svKey = "Version";
+
+if (RegDBGetKeyValueEx(svReg,svKey,nType,svVal,nvVal) = 0) then
+install = 0;                  
+endif;  
+
+if (install = 1) then
+//launch silent install 
+//svParameter = "/qn"; 
+LaunchAppAndWait("msiexec.exe", "/i " + sourceDirectory ^ "\\SQLServer2005_BC.msi /qn",WAIT);
+endif;
+
+if (svVer64 !="") then      
+	Enable(WOW64FSREDIRECTION);
+endif;
+
+end; 
+
+export prototype Register64Crp(HWND);
+function Register64Crp(hMSI) 
+number nvBuff;
+string svResult, svVer64, sourceDirectory;
+begin
+
+nvBuff = 256;
+MsiGetProperty(hMSI,"SUPPORTDIR",sourceDirectory,nvBuff); //location of installer  
+
+nvBuff = 256;
+MsiGetProperty(hMSI, "VersionNT64", svVer64, nvBuff); //check if os 64 bit
+
+if (svVer64 !="") then
+Disable(WOW64FSREDIRECTION);      
+    CopyFile(sourceDirectory ^ "crp64DLL.dll",System64Folder ^ "crp64DLL.dll");
+Enable(WOW64FSREDIRECTION);
+endif;  
+
+end; 
+
+
+export prototype DeleteUnusedFolder(HWND);
+function DeleteUnusedFolder(hMSI)
+begin
+DeleteDir( INSTALLDIR ^ "Examples", ALLCONTENTS );
+end;

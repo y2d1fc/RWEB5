@@ -1,0 +1,3 @@
+VBGROUP 5.0
+StartupProject=DMO_Mgr.vbp
+Project=..\Login\Geol_Security.vbp

@@ -1,0 +1,17 @@
+CTranslateParams = 0, 0, 0, 0, C
+frmEncoding = 0, 0, 679, 457, C, 150, 150, 829, 607, C
+clsEncoding = 175, 175, 854, 632, 
+modLUCollections = 75, 75, 857, 445, C
+frmAllowUpdate = 0, 0, 0, 0, C, 25, 25, 704, 482, C
+modLogFile = 75, 75, 754, 532, C
+frmLauncher = 50, 50, 796, 507, C, 0, 0, 679, 457, C
+frmViewLog = 25, 25, 704, 482, C, 25, 25, 704, 482, C
+frmBeta = 0, 0, 0, 0, C, 125, 125, 804, 582, C
+modImpExp = 150, 150, 829, 607, 
+frmImport = 78, 125, 849, 520, , 200, 200, 879, 657, C
+modMakeSQL = 0, 0, 0, 0, C
+frmExport = 75, 75, 754, 532, , 175, 175, 854, 632, C
+modMain = 50, 50, 729, 507, 
+modSettingsFile = 75, 75, 846, 470, C
+modViewExpImp = 100, 100, 779, 557, C
+clsViewExpImp = 100, 100, 779, 557, Z

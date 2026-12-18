@@ -1,0 +1,999 @@
+:Base crrdc
+:Title crrdc
+
+
+1 Welcome to Crystal Reports Development
+2 Intro - Welcome to Crystal Reports Development=welcome__rtf_1127566>Main
+2 About Crystal Reports=welcome__rtf_1127233>Main
+2 About the online help
+3 Intro - About the online help=welcome__rtf_1034243>Main
+3 Section Contents=welcome__rtf_1124066>Main
+3 Using the online help=welcome__rtf_1125382>Main
+2 Command, button, and key conventions
+3 Intro - Command, button, and key conventions=welcome__rtf_1065821>Main
+1 Whats New for Developers
+2 Intro - Whats New for Developers=whats_ne_rtf_1055690>Main
+2 Web Reporting
+3 Intro - Web Reporting=whats_ne_rtf_1091224>Main
+3 Increased value of the Crystal Enterprise Web Component Server=whats_ne_rtf_1091241>Main
+3 Complete XML support for the Web
+4 Intro - Complete XML support for the Web=whats_ne_rtf_1091289>Main
+4 Access XML data at runtime=whats_ne_rtf_1091509>Main
+3 Improved interactivity with parameters
+4 Intro - Improved interactivity with parameters=whats_ne_rtf_1091664>Main
+3 Customizable DHTML Report Viewer
+4 Intro - Customizable DHTML Report Viewer=whats_ne_rtf_1091670>Main
+3 Display web reports independent of server location
+4 Intro - Display web reports independent of server location=whats_ne_rtf_1091708>Main
+3 Extend reporting abilities with additional applications
+4 Intro - Extend reporting abilities with additional applications=whats_ne_rtf_1091710>Main
+3 Additional Web reporting features
+4 Intro - Additional Web reporting features=whats_ne_rtf_1091757>Main
+4 Re-distribute the ASP Web Report Server=whats_ne_rtf_1091424>Main
+4 Facilitate administration with the license manager=whats_ne_rtf_1091329>Main
+2 Report Designer Component 8.5 (RDC)
+3 Intro - Report Designer Component 8.5 (RDC)=whats_ne_rtf_1090042>Main
+4 Embed a Crystal Reports Designer in your application=whats_ne_rtf_1090066>Main
+4 Create and modify Report Alerts=whats_ne_rtf_1090069>Main
+4 Convert database drivers=whats_ne_rtf_1090074>Main
+4 Re-import subreports=whats_ne_rtf_1090098>Main
+4 Summarize on hierarchical data=whats_ne_rtf_1090106>Main
+4 Export to paginated PDF, and paginated RTF=whats_ne_rtf_1090111>Main
+2 Crystal Report Viewer
+3 Intro - Crystal Report Viewer=whats_ne_rtf_1090050>Main
+4 Freeze panes in the Crystal Report Viewer=whats_ne_rtf_1090130>Main
+4 Improve runtime distribution=whats_ne_rtf_1090135>Main
+2 Additional information
+3 Intro - Additional information=whats_ne_rtf_1090921>Main
+1 Key Features of Crystal Reports 8.x
+2 Intro - Key Features of Crystal Reports 8.x=key_feat_rtf_1055690>Main
+2 Report Integration controls for Visual InterDev=key_feat_rtf_1055323>Main
+2 Lotus Domino sample applications=key_feat_rtf_1089631>Main
+2 Enhancements to the Report Designer Component
+3 Intro - Enhancements to the Report Designer Component=key_feat_rtf_1061783>Main
+3 CRPE API=key_feat_rtf_1053883>Main
+3 Report Variables=key_feat_rtf_1056695>Main
+3 Set OLE Object Location=key_feat_rtf_1053922>Main
+3 Save Preview Picture=key_feat_rtf_1054565>Main
+3 Charts=key_feat_rtf_1053935>Main
+3 Creating Reports at runtime using code
+4 Intro - Creating Reports at runtime using code=key_feat_rtf_1053973>Main
+3 Cross-Tab reports
+4 Intro - Cross-Tab reports=key_feat_rtf_1058284>Main
+3 ADO and OLEDB Tables
+4 Intro - ADO and OLEDB Tables=key_feat_rtf_1053989>Main
+3 Data Explorer
+4 Intro - Data Explorer=key_feat_rtf_1053996>Main
+3 Field Explorer
+4 Intro - Field Explorer=key_feat_rtf_1084874>Main
+3 Select Distinct Records
+4 Intro - Select Distinct Records=key_feat_rtf_1054017>Main
+3 Selecting & Editing Embedded Fields
+4 Intro - Selecting & Editing Embedded Fields=key_feat_rtf_1054019>Main
+3 Report Object Events
+4 Intro - Report Object Events=key_feat_rtf_1054021>Main
+4 FieldMapping Event=key_feat_rtf_1058205>Main
+4 NoData Event=key_feat_rtf_1063104>Main
+3 Formatting
+4 Intro - Formatting=key_feat_rtf_1081577>Main
+4 Fractional Point Font Support=key_feat_rtf_1054056>Main
+4 Accounting Conventions=key_feat_rtf_1054059>Main
+3 Formulas
+4 Intro - Formulas=key_feat_rtf_1054062>Main
+4 FormulaSyntax and LastGetFormulaSyntax=key_feat_rtf_1054096>Main
+3 Grouping
+4 Intro - Grouping=key_feat_rtf_1054100>Main
+3 IDE
+4 Intro - IDE=key_feat_rtf_1058229>Main
+2 API Enhancements from Crystal Reports 7 or earlier
+3 Intro - API Enhancements from Crystal Reports 7 or earlier=key_feat_rtf_1055542>Main
+3 Tool Tips=key_feat_rtf_1054123>Main
+3 Show Object Names for Fields=key_feat_rtf_1054126>Main
+3 MTS Support=key_feat_rtf_1054128>Main
+3 OLAP Grid Formatting=key_feat_rtf_1054134>Main
+3 Exporting to Excel 7.0 and 8.0 Formats=key_feat_rtf_1054138>Main
+3 Save As Version 7 Format=key_feat_rtf_1054155>Main
+3 Optimized Group Tree Creation & Deletion=key_feat_rtf_1054161>Main
+3 Printing=key_feat_rtf_1054164>Main
+3 Searching
+4 Intro - Searching=key_feat_rtf_1054170>Main
+3 Summarizing
+4 Intro - Summarizing=key_feat_rtf_1054175>Main
+4 Inserting Running Total=key_feat_rtf_1054183>Main
+4 Percentage Summary Fields=key_feat_rtf_1056933>Main
+3 Viewer
+4 Intro - Viewer=key_feat_rtf_1054196>Main
+3 Web
+4 Intro - Web=key_feat_rtf_1054199>Main
+4 Speed Up Loading of First Page=key_feat_rtf_1054204>Main
+4 Web Support=key_feat_rtf_1054213>Main
+2 A Closer Look at Some of the New Features
+3 Intro - A Closer Look at Some of the New Features=key_feat_rtf_1057038>Main
+3 Report Variables=key_feat_rtf_1057978>Main
+3 Using Report Variables=key_feat_rtf_1056060>Main
+3 Report Creation API=key_feat_rtf_1056074>Main
+3 Using fields that bind to data sources only at runtime=key_feat_rtf_1057077>Main
+3 Thin-client applications and meta-layer data
+4 Intro - Thin-client applications and meta-layer data=key_feat_rtf_1056111>Main
+4 The meta-layer=key_feat_rtf_1056118>Main
+4 The application and the reports=key_feat_rtf_1056121>Main
+4 Web-based thin-client solutions=key_feat_rtf_1057126>Main
+4 Field Mapping=key_feat_rtf_1056949>Main
+4 The FieldMapping event=key_feat_rtf_1056952>Main
+4 The FieldMappingData object=key_feat_rtf_1085084>Main
+1 Integration Methods
+2 Intro - Integration Methods=4intech_rtf_1055582>Main
+2 Overview=4intech_rtf_1055362>Main
+2 Integration methods=4intech_rtf_1055720>Main
+2 The Report Designer Component
+3 Intro - The Report Designer Component=4intech_rtf_1057029>Main
+3 Visual Basic and Office 2000 (VBA) Developers=4intech_rtf_1055108>Main
+3 Visual InterDev Developers=4intech_rtf_1055115>Main
+3 Visual C++ Developers=4intech_rtf_1055824>Main
+3 Evolution of Integration Capabilities of Crystal Reports
+4 Intro - Evolution of Integration Capabilities of Crystal Reports=4intech_rtf_1057154>Main
+4 Crystal Report Print Engine API=4intech_rtf_1055134>Main
+4 The Crystal ActiveX Control (OCX)=4intech_rtf_1057980>Main
+4 Crystal Report Automation Server=4intech_rtf_1055146>Main
+4 Report Designer Component (RDC)=4intech_rtf_1055877>Main
+2 The Best Tool for Your Needs
+3 Intro - The Best Tool for Your Needs=4intech_rtf_1055160>Main
+1 Migrating to the RDC from the OCX
+2 Intro - Migrating to the RDC from the OCX=migratin_rtf_1109926>Main
+2 Overview
+3 Intro - Overview=migratin_rtf_1110299>Main
+3 Summary=migratin_rtf_1107174>Main
+2 OCX
+3 Intro - OCX=migratin_rtf_1107193>Main
+3 OCX and RDC sample application comparison
+4 Intro - OCX and RDC sample application comparison=migratin_rtf_1107208>Main
+4 Sample Application General Description=migratin_rtf_1107216>Main
+3 OCX sample application
+4 Intro - OCX sample application=migratin_rtf_1107244>Main
+3 RDC sample application
+4 Intro - RDC sample application=migratin_rtf_1109710>Main
+1 Introducing the Report Designer Component
+2 Intro - Introducing the Report Designer Component=rdcintro_rtf_1125614>Main
+2 The Report Designer Component
+3 Intro - The Report Designer Component=rdcintro_rtf_1112166>Main
+3 Design time=rdcintro_rtf_1110592>Main
+3 Runtime=rdcintro_rtf_1110599>Main
+3 RDC Architecture
+4 Intro - RDC Architecture=rdcintro_rtf_1109115>Main
+4 Report Designer=rdcintro_rtf_1109117>Main
+4 Automation Server=rdcintro_rtf_1109119>Main
+4 Crystal Report Viewer=rdcintro_rtf_1126716>Main
+4 Embeddable Crystal Reports Designer Control=rdcintro_rtf_1125734>Main
+3 Combinations of RDC Components
+4 Intro - Combinations of RDC Components=rdcintro_rtf_1119548>Main
+3 Adding the RDC to your project
+4 Intro - Adding the RDC to your project=rdcintro_rtf_1109167>Main
+2 How to Get Additional Information
+3 Intro - How to Get Additional Information=rdcintro_rtf_1109176>Main
+3 Crystal Reports Users Guide=rdcintro_rtf_1111960>Main
+3 The Seagate Software Web Site=rdcintro_rtf_1109182>Main
+3 Object Browser=rdcintro_rtf_1109194>Main
+3 Properties Window=rdcintro_rtf_1109196>Main
+3 Sample Reports=rdcintro_rtf_1111969>Main
+3 Sample Applications
+4 Intro - Sample Applications=rdcintro_rtf_1109200>Main
+4 Visual Basic Samples=rdcintro_rtf_1111930>Main
+4 Microsoft Office Samples=rdcintro_rtf_1119036>Main
+3 Report Wizard
+4 Intro - Report Wizard=rdcintro_rtf_1111997>Main
+4 Search and Select Experts=rdcintro_rtf_1112001>Main
+3 Complex Applications
+4 Intro - Complex Applications=rdcintro_rtf_1109305>Main
+4 Xtreme Mountain Bikes=rdcintro_rtf_1109311>Main
+4 Pro Athlete Salaries=rdcintro_rtf_1109314>Main
+4 First Class Hotels=rdcintro_rtf_1109323>Main
+1 Quick Start for using the RDC
+2 Intro - Quick Start for using the RDC=rdcjump_rtf_1108918>Main
+2 Overview=rdcjump_rtf_1108937>Main
+2 Bullet Point Quick Start=rdcjump_rtf_1109963>Main
+2 Open an Existing Report=rdcjump_rtf_1109531>Main
+2 Create and Modify a Report
+3 Intro - Create and Modify a Report=rdcjump_rtf_1109020>Main
+4 Create a UI for users to modify the report at runtime=rdcjump_rtf_1109053>Main
+4 Write the code that does the modifications=rdcjump_rtf_1109055>Main
+1 RDC Data Access
+2 Intro - RDC Data Access=rdcdata_rtf_1109768>Main
+2 Overview=rdcdata_rtf_1120590>Main
+2 The Data Explorer
+3 Intro - The Data Explorer=rdcdata_rtf_1109390>Main
+3 ODBC=rdcdata_rtf_1109393>Main
+2 Active Data Sources
+3 Intro - Active Data Sources=rdcdata_rtf_1109423>Main
+3 DAO=rdcdata_rtf_1109434>Main
+3 RDO=rdcdata_rtf_1109441>Main
+3 Crystal Data Object (CDO)
+4 Intro - Crystal Data Object (CDO)=rdcdata_rtf_1109981>Main
+4 Crystal Data Source Type Library=rdcdata_rtf_1109884>Main
+4 CDO vs. the Crystal Data Source Type Library=rdcdata_rtf_1109891>Main
+2 Data Environments
+3 Intro - Data Environments=rdcdata_rtf_1109870>Main
+3 Report Templates using Unbound Fields=rdcdata_rtf_1109452>Main
+2 Database Drivers
+3 Intro - Database Drivers=rdcdata_rtf_1110065>Main
+3 Crystal Active Data Driver
+4 Intro - Crystal Active Data Driver=rdcdata_rtf_1110069>Main
+4 SetDataSource method=rdcdata_rtf_1110084>Main
+4 When RDC uses the Active Data Driver=rdcdata_rtf_1110088>Main
+4 Determining if the RDC is using the Crystal Active Data Driver=rdcdata_rtf_1110093>Main
+1 Understanding the RDC Object Model
+2 Intro - Understanding the RDC Object Model=rdcunder_rtf_1109619>Main
+2 Overview=rdcunder_rtf_1108512>Main
+2 A high level overview=rdcunder_rtf_1108515>Main
+2 The next level=rdcunder_rtf_1108537>Main
+2 The Primary Objects and Collections=rdcunder_rtf_1109176>Main
+2 The Application object=rdcunder_rtf_1109913>Main
+2 The Report object
+3 Intro - The Report object=rdcunder_rtf_1108556>Main
+3 The Areas collection=rdcunder_rtf_1108559>Main
+3 The Sections collection=rdcunder_rtf_1108562>Main
+3 The ReportObjects collection=rdcunder_rtf_1108573>Main
+3 The FieldDefinitions collection=rdcunder_rtf_1108583>Main
+3 The Subreport Object=rdcunder_rtf_1108592>Main
+2 The Database Object
+3 Intro - The Database Object=rdcunder_rtf_1108597>Main
+3 The DatabaseTables collection=rdcunder_rtf_1108600>Main
+3 The DatabaseFieldDefinitions collection=rdcunder_rtf_1108603>Main
+2 Object Considerations
+3 Intro - Object Considerations=rdcunder_rtf_1117310>Main
+3 The Application Object=rdcunder_rtf_1117064>Main
+3 The Report Object=rdcunder_rtf_1108624>Main
+3 The Field Object=rdcunder_rtf_1108632>Main
+3 The Database and Database Tables Objects=rdcunder_rtf_1108664>Main
+3 The Subreport Object=rdcunder_rtf_1108678>Main
+3 The CrossTabObject=rdcunder_rtf_1108699>Main
+2 Collection Considerations
+3 Intro - Collection Considerations=rdcunder_rtf_1120796>Main
+3 The Sections Collection=rdcunder_rtf_1108753>Main
+2 Event Considerations
+3 Intro - Event Considerations=rdcunder_rtf_1108772>Main
+3 The Format event for the Section object=rdcunder_rtf_1108782>Main
+3 The Visual Basic Initialize and Terminate events=rdcunder_rtf_1108804>Main
+1 RDC Programming
+2 Intro - RDC Programming=rdcasprg_rtf_1115013>Main
+2 Special Considerations=rdcasprg_rtf_1114782>Main
+2 Two Methods to Access an Object in a Report or Subreport
+3 Intro - Two Methods to Access an Object in a Report or Subreport=rdcasprg_rtf_1111163>Main
+2 Runtime Examples
+3 Intro - Runtime Examples=rdcasprg_rtf_1124125>Main
+2 Working with Cross-Tabs
+3 Intro - Working with Cross-Tabs=rdcasprg_rtf_1115801>Main
+3 Modifying a cross-tab at runtime=rdcasprg_rtf_1111356>Main
+2 Working with Data sources
+3 Intro - Working with Data sources=rdcasprg_rtf_1111372>Main
+4 Native connection to PC database=rdcasprg_rtf_1111421>Main
+4 Native connection to SQL database=rdcasprg_rtf_1111437>Main
+4 ODBC connection to a PC or SQL database=rdcasprg_rtf_1111453>Main
+2 Working with Formatting
+3 Intro - Working with Formatting=rdcasprg_rtf_1111547>Main
+3 Formatting a section or report object conditionally
+4 Intro - Formatting a section or report object conditionally=rdcasprg_rtf_1111578>Main
+2 Working with Formulas/Selection Formulas
+3 Intro - Working with Formulas/Selection Formulas=rdcasprg_rtf_1115007>Main
+3 Changing a subreports record selection formula at runtime=rdcasprg_rtf_1115504>Main
+3 Referencing a report formula using the formula name=rdcasprg_rtf_1114157>Main
+2 Working with Grouping
+3 Intro - Working with Grouping=rdcasprg_rtf_1143631>Main
+3 Adding a new group to the report=rdcasprg_rtf_1111749>Main
+3 Adding a group sort field=rdcasprg_rtf_1111784>Main
+3 Modifying a groups sort direction at runtime=rdcasprg_rtf_1115526>Main
+2 Working with parameter fields
+3 Intro - Working with parameter fields=rdcasprg_rtf_1115414>Main
+2 Working with OLE objects
+3 Intro - Working with OLE objects=rdcasprg_rtf_1115551>Main
+2 Working with Sorting
+3 Intro - Working with Sorting=rdcasprg_rtf_1116012>Main
+3 Adding a new sort field to a report=rdcasprg_rtf_1114987>Main
+2 Working with Summary Fields
+3 Intro - Working with Summary Fields=rdcasprg_rtf_1111963>Main
+2 Working with Text Objects
+3 Intro - Working with Text Objects=rdcasprg_rtf_1112018>Main
+3 Changing the contents of a Text Object=rdcasprg_rtf_1112027>Main
+1 Programming the Crystal Report Viewers
+2 Intro - Programming the Crystal Report Viewers=08_svaps_rtf_1006476>Main
+2 Enhancements to the Report Viewer=08_svaps_rtf_1006606>Main
+2 Application Development with Crystal Report Viewers=08_svaps_rtf_1006705>Main
+2 Crystal Report Viewer for ActiveX
+3 Intro - Crystal Report Viewer for ActiveX=08_svaps_rtf_1006564>Main
+3 Adding the Report Viewer to a Visual Basic project=08_svaps_rtf_998235>Main
+3 Using the CRViewer object
+4 Intro - Using the CRViewer object=08_svaps_rtf_998244>Main
+4 Specifying a report=08_svaps_rtf_998249>Main
+4 Working with secure data in reports=08_svaps_rtf_998259>Main
+4 Handling Report Viewer events=08_svaps_rtf_998261>Main
+4 Moving through a report=08_svaps_rtf_998279>Main
+4 Printing the report=08_svaps_rtf_998307>Main
+4 Controlling the appearance of the Report Viewer=08_svaps_rtf_998312>Main
+4 Connecting to the Web Reports Server=08_svaps_rtf_999001>Main
+2 The Crystal Report Viewer Java Bean
+3 Intro - The Crystal Report Viewer Java Bean=08_svaps_rtf_998222>Main
+3 Adding the Report Viewer Bean to the project=08_svaps_rtf_1000538>Main
+3 Creating a simple applet with the Report Viewer
+4 Intro - Creating a simple applet with the Report Viewer=08_svaps_rtf_999698>Main
+1 Programming the Embeddable Crystal Reports Designer Control
+2 Intro - Programming the Embeddable Crystal Reports Designer Control=embeddab_rtf_169723>Main
+2 Overview=embeddab_rtf_151347>Main
+2 Creating a Microsoft Visual Basic sample application with the Embeddable Designer
+3 Intro - Creating a Microsoft Visual Basic sample application with the Embeddable Designer=embeddab_rtf_160571>Main
+4 Step 1: Creating the user interface (Microsoft Visual Basic)=embeddab_rtf_154717>Main
+4 Step 2: Writing the code (Microsoft Visual Basic)=embeddab_rtf_164738>Main
+4 Step 3: Running the Embeddable Designer application (Microsoft Visual Basic)=embeddab_rtf_164755>Main
+2 Creating a Microsoft Visual C++ sample application with the Embeddable Designer
+3 Intro - Creating a Microsoft Visual C++ sample application with the Embeddable Designer=embeddab_rtf_161466>Main
+4 Step 1: Creating the User Interface (Microsoft Visual C++)=embeddab_rtf_151430>Main
+4 Step 2: Adding member variables and member functions (Microsoft Visual C++)=embeddab_rtf_156571>Main
+4 Step 3: Writing the code (Microsoft Visual C++)=embeddab_rtf_159408>Main
+4 Step 4: Running the Embeddable Designer application (Microsoft Visual C++)=embeddab_rtf_151436>Main
+2 Designing reports in the Embeddable Designer
+3 Intro - Designing reports in the Embeddable Designer=embeddab_rtf_151420>Main
+4 Step 1: Adding a data source to the report=embeddab_rtf_157463>Main
+4 Step 2: Adding fields and grouping to the report=embeddab_rtf_157473>Main
+1 Working with Visual C++ and Visual InterDev
+2 Intro - Working with Visual C++ and Visual InterDev=nonvbrdc_rtf_1121048>Main
+2 Overview=nonvbrdc_rtf_1110059>Main
+2 Using the RDC with Visual C++=nonvbrdc_rtf_1110062>Main
+2 Using the RDC with Visual InterDev
+3 Intro - Using the RDC with Visual InterDev=nonvbrdc_rtf_1110136>Main
+4 Adding Reports to the Current Project=nonvbrdc_rtf_1110148>Main
+4 Insert a Report Viewer control (DTC)=nonvbrdc_rtf_1110200>Main
+1 Report Designer Component Object Model
+2 Intro - Report Designer Component Object Model=09_cdcom_rtf_1438298>Main
+2 Overview of the Report Designer Object Model=09_cdcom_rtf_1435202>Main
+2 Unification of the RDC object model=09_cdcom_rtf_1275224>Main
+2 Object Naming Conflicts=09_cdcom_rtf_1425861>Main
+2 Objects and Collections=09_cdcom_rtf_1015198>Main
+2 Application Object
+3 Intro - Application Object=09_cdcom_rtf_1275714>Main
+3 Application Object Methods
+4 Intro - Application Object Methods=09_cdcom_rtf_1435421>Main
+4 CanClose Method (Application Object)=09_cdcom_rtf_1016604>Main
+4 GetVersion Method (Application Object)=09_cdcom_rtf_1320155>Main
+4 LogOffServer Method (Application Object)=09_cdcom_rtf_1320128>Main
+4 LogOnServer Method (Application Object)=09_cdcom_rtf_999132>Main
+4 LogOnServerEx Method (Application Object)=09_cdcom_rtf_1363868>Main
+4 NewReport Method (Application Object)=09_cdcom_rtf_1324846>Main
+4 OpenReport Method (Application Object)=09_cdcom_rtf_1320087>Main
+4 SetMatchLogOnInfo Method (Application Object)=09_cdcom_rtf_1227896>Main
+4 SetMorePrintEngineErrorMessages Method (Application Object)=09_cdcom_rtf_1228096>Main
+2 Area Object
+3 Intro - Area Object=09_cdcom_rtf_999208>Main
+3 Area Object Methods
+4 Intro - Area Object Methods=09_cdcom_rtf_1354696>Main
+4 SetInstanceIDField Method (Area Object)=09_cdcom_rtf_1354702>Main
+4 SetParentIDField (Area Object)=09_cdcom_rtf_1354714>Main
+2 Areas Collection
+3 Intro - Areas Collection=09_cdcom_rtf_1370371>Main
+2 BlobFieldObject Object
+3 Intro - BlobFieldObject Object=09_cdcom_rtf_999539>Main
+2 BoxObject Object
+3 Intro - BoxObject Object=09_cdcom_rtf_1067370>Main
+2 CrossTabGroup Object
+3 Intro - CrossTabGroup Object=09_cdcom_rtf_1307141>Main
+2 CrossTabGroups Collection
+3 Intro - CrossTabGroups Collection=09_cdcom_rtf_1307138>Main
+3 CrossTabGroups Collection Methods
+4 Intro - CrossTabGroups Collection Methods=09_cdcom_rtf_1325767>Main
+4 Add Method (CrossTabGroups Collection)=09_cdcom_rtf_1325771>Main
+4 Delete Method (CrossTabGroups Collection)=09_cdcom_rtf_1325775>Main
+2 CrossTabObject Object
+3 Intro - CrossTabObject Object=09_cdcom_rtf_1307071>Main
+2 Database Object
+3 Intro - Database Object=09_cdcom_rtf_1322219>Main
+3 Database Object Methods
+4 Intro - Database Object Methods=09_cdcom_rtf_1000403>Main
+4 AddADOCommand Method (Database Object)=09_cdcom_rtf_1000413>Main
+4 AddOLEDBSource Method (Database Object)=09_cdcom_rtf_1326294>Main
+4 ConvertDatabaseDriver Method (Database Object)=09_cdcom_rtf_1431268>Main
+4 LogOffServer Method (Database Object)=09_cdcom_rtf_1433446>Main
+4 LogOnServer Method (Database Object)=09_cdcom_rtf_1326508>Main
+4 LogOnServerEx Method (Database Object)=09_cdcom_rtf_1326621>Main
+4 SetDataSource Method (Database Object)=09_cdcom_rtf_1326617>Main
+4 Verify Method (Database Object)=09_cdcom_rtf_1322761>Main
+2 DatabaseFieldDefinition Object
+3 Intro - DatabaseFieldDefinition Object=09_cdcom_rtf_1370258>Main
+2 DatabaseFieldDefinitions Collection
+3 Intro - DatabaseFieldDefinitions Collection=09_cdcom_rtf_1000839>Main
+2 DatabaseTable Object
+3 Intro - DatabaseTable Object=09_cdcom_rtf_1272488>Main
+3 DatabaseTable Object Methods
+4 Intro - DatabaseTable Object Methods=09_cdcom_rtf_1272336>Main
+4 CheckDifferences Method (DatabaseTable Object)=09_cdcom_rtf_1000987>Main
+4 SetDataSource Method (DatabaseTable Object)=09_cdcom_rtf_1326830>Main
+4 SetLogOnInfo Method (DatabaseTable Object)=09_cdcom_rtf_1001015>Main
+4 SetSessionInfo Method (DatabaseTable Object)=09_cdcom_rtf_1001080>Main
+4 SetTableLocation Method (DatabaseTable Object)=09_cdcom_rtf_1317853>Main
+4 TestConnectivity Method (DatabaseTable Object)=09_cdcom_rtf_1317848>Main
+2 DatabaseTables Collection
+3 Intro - DatabaseTables Collection=09_cdcom_rtf_1001131>Main
+3 DatabaseTables Collection Methods
+4 Intro - DatabaseTables Collection Methods=09_cdcom_rtf_1314496>Main
+4 Add Method (DatabaseTables Collection)=09_cdcom_rtf_1314503>Main
+4 Delete Method (DatabaseTables Collection)=09_cdcom_rtf_1327345>Main
+2 ExportOptions Object
+3 Intro - ExportOptions Object=09_cdcom_rtf_1327316>Main
+3 ExportOptions Object Methods
+4 Intro - ExportOptions Object Methods=09_cdcom_rtf_1452082>Main
+4 PromptForExportOptions Method (ExportOptions Object)=09_cdcom_rtf_1122086>Main
+4 Reset Method (ExportOptions Object)=09_cdcom_rtf_1001715>Main
+2 FieldDefinitions Collection
+3 Intro - FieldDefinitions Collection=09_cdcom_rtf_1308113>Main
+3 FieldDefinitions Collection Methods
+4 Intro - FieldDefinitions Collection Methods=09_cdcom_rtf_1327778>Main
+4 Add Method (FieldDefinitions Collection)=09_cdcom_rtf_1363927>Main
+4 Delete Method (FieldDefinitions Collection)=09_cdcom_rtf_1327818>Main
+2 FieldMappingData Object
+3 Intro - FieldMappingData Object=09_cdcom_rtf_1321109>Main
+2 FieldObject Object
+3 Intro - FieldObject Object=09_cdcom_rtf_1321104>Main
+3 FieldObject Object Methods
+4 Intro - FieldObject Object Methods=09_cdcom_rtf_1372524>Main
+4 SetLineSpacing Method (FieldObject Object)=09_cdcom_rtf_1305662>Main
+4 SetUnboundFieldSource Method (FieldObject Object)=09_cdcom_rtf_1305522>Main
+2 FormattingInfo Object
+3 Intro - FormattingInfo Object=09_cdcom_rtf_1305495>Main
+2 FormulaFieldDefinition Object
+3 Intro - FormulaFieldDefinition Object=09_cdcom_rtf_1002461>Main
+3 FormulaFieldDefinition Object Methods
+4 Intro - FormulaFieldDefinition Object Methods=09_cdcom_rtf_1279220>Main
+4 Check Method (FormulaFieldDefinition Object)=09_cdcom_rtf_1279221>Main
+3 FormulaFieldDefinitions Collection
+4 Intro - FormulaFieldDefinitions Collection=09_cdcom_rtf_1272731>Main
+3 FormulaFieldDefinitions Collection Properties
+4 Intro - FormulaFieldDefinitions Collection Properties=09_cdcom_rtf_1002771>Main
+3 FormulaFieldDefinitions Collection Methods
+4 Intro - FormulaFieldDefinitions Collection Methods=09_cdcom_rtf_1335825>Main
+4 Add Method (FormulaFieldDefinitions Collection)=09_cdcom_rtf_1335852>Main
+4 Delete Method (FormulaFieldDefinitions Collection)=09_cdcom_rtf_1335867>Main
+2 GraphObject Object
+3 Intro - GraphObject Object=09_cdcom_rtf_1314597>Main
+2 GroupNameFieldDefinition Object
+3 Intro - GroupNameFieldDefinition Object=09_cdcom_rtf_1307863>Main
+3 GroupNameFieldDefinitions Collection=09_cdcom_rtf_1003424>Main
+2 IFieldDefinition Object
+3 Intro - IFieldDefinition Object=09_cdcom_rtf_1354994>Main
+2 IReportObject
+3 Intro - IReportObject=09_cdcom_rtf_1344813>Main
+2 LineObject Object
+3 Intro - LineObject Object=09_cdcom_rtf_1334481>Main
+2 MapObject Object
+3 Intro - MapObject Object=09_cdcom_rtf_1250195>Main
+2 ObjectSummaryFieldDefinitions Collection
+3 Intro - ObjectSummaryFieldDefinitions Collection=09_cdcom_rtf_1320911>Main
+3 ObjectSummaryFieldDefinitions Collection Methods
+4 Intro - ObjectSummaryFieldDefinitions Collection Methods=09_cdcom_rtf_1335763>Main
+4 Add Method (ObjectSummaryFieldDefinitions Collection)=09_cdcom_rtf_1335958>Main
+4 Delete Method (ObjectSummaryFieldDefinitions Collection)=09_cdcom_rtf_1335979>Main
+2 OlapGridObject Object
+3 Intro - OlapGridObject Object=09_cdcom_rtf_1344205>Main
+2 OleObject Object
+3 Intro - OleObject Object=09_cdcom_rtf_1343038>Main
+3 OleObject Object Methods
+4 Intro - OleObject Object Methods=09_cdcom_rtf_1343262>Main
+4 SetOleLocation Method (OleObject Object)=09_cdcom_rtf_1343269>Main
+2 Page Object
+3 Intro - Page Object=09_cdcom_rtf_1343035>Main
+3 Page Object Methods
+4 Intro - Page Object Methods=09_cdcom_rtf_1004053>Main
+4 RenderEPF Method (Page Object)=09_cdcom_rtf_1173551>Main
+4 RenderHTML Method (Page Object)=09_cdcom_rtf_1004105>Main
+2 PageEngine Object
+3 Intro - PageEngine Object=09_cdcom_rtf_1004227>Main
+3 PageEngine Object Methods
+4 Intro - PageEngine Object Methods=09_cdcom_rtf_1004289>Main
+4 CreatePageGenerator Method (PageEngine Object)=09_cdcom_rtf_1004298>Main
+4 RenderTotallerETF Method (PageEngine Object)=09_cdcom_rtf_1344131>Main
+4 RenderTotallerHTML Method (PageEngine Object)=09_cdcom_rtf_1004406>Main
+2 PageGenerator Object
+3 Intro - PageGenerator Object=09_cdcom_rtf_1307020>Main
+3 PageGenerator Object Methods
+4 Intro - PageGenerator Object Methods=09_cdcom_rtf_1004552>Main
+4 CreateSubreportPageGenerator Method (PageGenerator Object)=09_cdcom_rtf_1004561>Main
+4 DrillOnGraph Method (PageGenerator Object)=09_cdcom_rtf_1344682>Main
+4 DrillOnMap Method (PageGenerator Object)=09_cdcom_rtf_1004593>Main
+4 DrillOnSubreport Method (PageGenerator Object)=09_cdcom_rtf_1251049>Main
+4 Export Method (PageGenerator Object)=09_cdcom_rtf_1344413>Main
+4 FindText Method (PageGenerator Object)=09_cdcom_rtf_1251038>Main
+4 GetPageNumberForGroup Method (PageGenerator Object)=09_cdcom_rtf_1344473>Main
+4 RenderTotallerETF Method (PageGenerator Object)=09_cdcom_rtf_1251191>Main
+4 RenderTotallerHTML Method (PageGenerator Object)=09_cdcom_rtf_1251241>Main
+2 Pages Collection
+3 Intro - Pages Collection=09_cdcom_rtf_1004685>Main
+2 ParameterFieldDefinition Object
+3 Intro - ParameterFieldDefinition Object=09_cdcom_rtf_1004731>Main
+3 ParameterFieldDefinition Object Methods
+4 Intro - ParameterFieldDefinition Object Methods=09_cdcom_rtf_1270843>Main
+4 AddCurrentRange Method (ParameterFieldDefinition Object)=09_cdcom_rtf_1270480>Main
+4 AddCurrentValue Method (ParameterFieldDefinition Object)=09_cdcom_rtf_1270538>Main
+4 AddDefaultValue Method (ParameterFieldDefinition Object)=09_cdcom_rtf_1253095>Main
+4 ClearCurrentValueAndRange Method (ParameterFieldDefinition Object)=09_cdcom_rtf_1300537>Main
+4 DeleteNthDefaultValue Method (ParameterFieldDefinition Object)=09_cdcom_rtf_1253111>Main
+4 GetNthCurrentRange Method (ParameterFieldDefinition Object)=09_cdcom_rtf_1253116>Main
+4 GetNthCurrentValue Method (ParameterFieldDefinition Object)=09_cdcom_rtf_1270698>Main
+4 GetNthDefaultValue Method (ParameterFieldDefinition Object)=09_cdcom_rtf_1290095>Main
+4 SetNthDefaultValue Method (ParameterFieldDefinition Object)=09_cdcom_rtf_1319839>Main
+2 ParameterFieldDefinitions Collection
+3 Intro - ParameterFieldDefinitions Collection=09_cdcom_rtf_1319799>Main
+3 ParameterFieldDefinitions Collection Methods
+4 Intro - ParameterFieldDefinitions Collection Methods=09_cdcom_rtf_1370894>Main
+4 Add Method (ParameterFieldDefinitions Collection)=09_cdcom_rtf_1345396>Main
+4 Delete Method (ParameterFieldDefinitions Collection)=09_cdcom_rtf_1345341>Main
+2 PrintingStatus Object
+3 Intro - PrintingStatus Object=09_cdcom_rtf_1005492>Main
+2 Report Object
+3 Intro - Report Object=09_cdcom_rtf_1387900>Main
+3 Report Object Methods
+4 Intro - Report Object Methods=09_cdcom_rtf_1006091>Main
+4 AddGroup Method (Report Object)RDC Object Model=09_cdcom_rtf_1006104>Main
+4 AddReportVariable Method (Report Object)=09_cdcom_rtf_1304120>Main
+4  AutoSetUnboundFieldSource Method (Report Object)=09_cdcom_rtf_1304424>Main
+4 CancelPrinting Method (Report Object)=09_cdcom_rtf_1304418>Main
+4 DeleteGroup Method (Report Object)=09_cdcom_rtf_1304285>Main
+4 DiscardSavedData Method (Report Object)=09_cdcom_rtf_1006117>Main
+4 Export Method (Report Object)=09_cdcom_rtf_1006130>Main
+4 GetNextRows Method (Report Object)=09_cdcom_rtf_1006154>Main
+4 GetReportVariableValue Method (Report Object)=09_cdcom_rtf_1304217>Main
+4 OpenSubreport Method (Report Object)=09_cdcom_rtf_1253948>Main
+4 PrinterSetup Method (Report Object)=09_cdcom_rtf_1304326>Main
+4 PrintOut Method (Report Object)=09_cdcom_rtf_1304406>Main
+4 ReadRecords Method (Report Object)=09_cdcom_rtf_1006196>Main
+4 SaveAs Method (Report Object)=09_cdcom_rtf_1337488>Main
+4 SelectPrinter Method (Report Object)=09_cdcom_rtf_1304469>Main
+4 SetDialogParentWindow Method (Report Object)=09_cdcom_rtf_1254027>Main
+4 SetReportVariableValue Method (Report Object)=09_cdcom_rtf_1304250>Main
+3 Report Object Events
+4 Intro - Report Object Events=09_cdcom_rtf_1304247>Main
+4 AfterFormatPage Event (Report Object)=09_cdcom_rtf_1349031>Main
+4 BeforeFormatPage Event (Report Object)=09_cdcom_rtf_1349037>Main
+4 FieldMapping Event (Report Object)=09_cdcom_rtf_1349043>Main
+4 NoData Event (Report Object)=09_cdcom_rtf_1349051>Main
+2 ReportAlert Object
+3 Intro - ReportAlert Object=09_cdcom_rtf_1442070>Main
+2 ReportAlerts Collection
+3 Intro - ReportAlerts Collection=09_cdcom_rtf_1443241>Main
+4 Add Method (ReportAlerts Collection)=09_cdcom_rtf_1441730>Main
+4 Delete Method (ReportAlerts Collection)=09_cdcom_rtf_1445781>Main
+2 ReportAlertInstance Object
+3 Intro - ReportAlertInstance Object=09_cdcom_rtf_1441555>Main
+2 ReportAlertInstances Collection
+3 Intro - ReportAlertInstances Collection=09_cdcom_rtf_1446338>Main
+2 ReportObjects Collection
+3 Intro - ReportObjects Collection=09_cdcom_rtf_1441529>Main
+2 RunningTotalFieldDefinition Object
+3 Intro - RunningTotalFieldDefinition Object=09_cdcom_rtf_1254045>Main
+3 RunningTotalFieldDefinition Object Methods
+4 Intro - RunningTotalFieldDefinition Object Methods=09_cdcom_rtf_1254444>Main
+4 SetEvaluateConditionField Method (RunningTotalFieldDefinition Object)=09_cdcom_rtf_1520166>Main
+4 SetNoEvaluateCondition Method (RunningTotalFieldDefinition Object)=09_cdcom_rtf_1349899>Main
+4 SetNoResetCondition Method (RunningTotalFieldDefinition Object)=09_cdcom_rtf_1349904>Main
+4 SetResetConditionField Method (RunningTotalFieldDefinition Object)=09_cdcom_rtf_1349908>Main
+4 SetSecondarySummarizedField Method (RunningTotalFieldDefinition Object)=09_cdcom_rtf_1349912>Main
+4 SetSummarizedField Method (RunningTotalFieldDefinition Object)=09_cdcom_rtf_1349916>Main
+2 RunningTotalFieldDefinitions Collection
+3 Intro - RunningTotalFieldDefinitions Collection=09_cdcom_rtf_1349880>Main
+3 RunningTotalFieldDefinitions Collection Methods
+4 Intro - RunningTotalFieldDefinitions Collection Methods=09_cdcom_rtf_1370977>Main
+4 Add Method (RunningTotalFieldDefinitions Collection)=09_cdcom_rtf_1350374>Main
+4 Delete Method (RunningTotalFieldDefinitions Collection)=09_cdcom_rtf_1350371>Main
+2 Section Object
+3 Intro - Section Object=09_cdcom_rtf_1350358>Main
+3 Section Object Methods=09_cdcom_rtf_1304586>Main
+3 Section Object Events
+4 Intro - Section Object Events=09_cdcom_rtf_1439828>Main
+4 AddBlobFieldObject Method (Section Object)=09_cdcom_rtf_1305674>Main
+4 AddBoxObject Method (Section Object)=09_cdcom_rtf_1304610>Main
+4 AddCrossTabObject Method (Section Object)=09_cdcom_rtf_1304634>Main
+4 AddFieldObject Method (Section Object)=09_cdcom_rtf_1304658>Main
+4 AddGraphObject Method (Section Object)=09_cdcom_rtf_1304682>Main
+4 AddLineObject Method (Section Object)=09_cdcom_rtf_1364128>Main
+4 AddPictureObject Method (Section Object)=09_cdcom_rtf_1304754>Main
+4 AddSpecialVarFieldObject Method (Section Object)=09_cdcom_rtf_1351037>Main
+4 AddSubreportObject Method (Section Object)=09_cdcom_rtf_1351126>Main
+4 AddSummaryFieldObject Method (Section Object)=09_cdcom_rtf_1305751>Main
+4 AddTextObject Method (Section Object)=09_cdcom_rtf_1304803>Main
+4 AddUnboundFieldObject Method (Section Object)=09_cdcom_rtf_1304828>Main
+4 DeleteObject Method (Section Object)=09_cdcom_rtf_1304853>Main
+4 ImportSubreport Method (Section Object)=09_cdcom_rtf_1304877>Main
+3 Section Object Events
+4 Intro - Section Object Events=09_cdcom_rtf_1304583>Main
+4 Format Event (Section Object)=09_cdcom_rtf_1006458>Main
+2 Sections Collection
+3 Intro - Sections Collection=09_cdcom_rtf_1006513>Main
+3 Sections Collection Methods
+4 Intro - Sections Collection Methods=09_cdcom_rtf_1371023>Main
+4 Add Method (Sections Collection)=09_cdcom_rtf_1351941>Main
+4 Delete Method (Sections Collection)=09_cdcom_rtf_1351945>Main
+2 SortField Object
+3 Intro - SortField Object=09_cdcom_rtf_1006559>Main
+2 SortFields Collection
+3 Intro - SortFields Collection=09_cdcom_rtf_1006638>Main
+3 SortFields Collection Methods
+4 Intro - SortFields Collection Methods=09_cdcom_rtf_1254556>Main
+4 Add Method (SortFields Collection)=09_cdcom_rtf_1254562>Main
+4 Delete Method (SortFields Collection)=09_cdcom_rtf_1254563>Main
+2 SpecialVarFieldDefinition Object
+3 Intro - SpecialVarFieldDefinition Object=09_cdcom_rtf_1006682>Main
+2 SQLExpressionFieldDefinition Object
+3 Intro - SQLExpressionFieldDefinition Object=09_cdcom_rtf_1284314>Main
+3 SQLExpressionFieldDefinition Object Methods
+4 Intro - SQLExpressionFieldDefinition Object Methods=09_cdcom_rtf_1352434>Main
+4 Check Method (SQLExpressionFieldDefinition Object)=09_cdcom_rtf_1352446>Main
+2 SQLExpressionFieldDefinitions Collection
+3 Intro - SQLExpressionFieldDefinitions Collection=09_cdcom_rtf_1254964>Main
+3 SQLExpressionFieldDefinitions Collection Methods
+4 Intro - SQLExpressionFieldDefinitions Collection Methods=09_cdcom_rtf_1371144>Main
+4 Add Method (SQLExpressionFieldDefinitions Collection)=09_cdcom_rtf_1352550>Main
+4 Delete Method (SQLExpressionFieldDefinitions Collection)=09_cdcom_rtf_1352568>Main
+2 SubreportLink Object
+3 Intro - SubreportLink Object=09_cdcom_rtf_1305811>Main
+2 SubreportLinks Collection
+3 Intro - SubreportLinks Collection=09_cdcom_rtf_1306162>Main
+3 SubreportLinks Collection Methods
+4 Intro - SubreportLinks Collection Methods=09_cdcom_rtf_1371218>Main
+4 Add Method (SubreportLinks Collection)=09_cdcom_rtf_1352760>Main
+4 Delete Method (SubreportLinks Collection)=09_cdcom_rtf_1352763>Main
+2 SubreportObject Object
+3 Intro - SubreportObject Object=09_cdcom_rtf_1306495>Main
+3 SubreportObject Object Methods
+4 Intro - SubreportObject Object Methods=09_cdcom_rtf_1306232>Main
+4 OpenSubreport Method (SubreportObject Object)=09_cdcom_rtf_1391495>Main
+4 ReImportSubreport Method (Subreport Object)=09_cdcom_rtf_1391476>Main
+2 SummaryFieldDefinition Object
+3 Intro - SummaryFieldDefinition Object=09_cdcom_rtf_1007380>Main
+3 SummaryFieldDefinition Object Methods
+4 Intro - SummaryFieldDefinition Object Methods=09_cdcom_rtf_1372624>Main
+4 SetSecondarySummarizedField Method (SummaryFieldDefinition Object)=09_cdcom_rtf_1364246>Main
+4 SetSummarizedField Method (SummaryFieldDefinition Object)=09_cdcom_rtf_1353320>Main
+2 SummaryFieldDefinitions Collection
+3 Intro - SummaryFieldDefinitions Collection=09_cdcom_rtf_1007754>Main
+3 SummaryFieldDefinitions Collection Methods
+4 Intro - SummaryFieldDefinitions Collection Methods=09_cdcom_rtf_1353448>Main
+4 Add Method (SummaryFieldDefinitions Collection)=09_cdcom_rtf_1353455>Main
+4 Delete Method (SummaryFieldDefinitions Collection)=09_cdcom_rtf_1353467>Main
+2 TableLink Object
+3 Intro - TableLink Object=09_cdcom_rtf_1318746>Main
+2 TableLinks Collection
+3 Intro - TableLinks Collection=09_cdcom_rtf_1337090>Main
+3 TableLinks Collection Methods
+4 Intro - TableLinks Collection Methods=09_cdcom_rtf_1353916>Main
+4 Add Method (TableLinks Collection)=09_cdcom_rtf_1353923>Main
+4 Delete Method (TableLinks Collection)=09_cdcom_rtf_1353927>Main
+2 TextObject Object
+3 Intro - TextObject Object=09_cdcom_rtf_1007798>Main
+3 TextObject Object Methods
+4 Intro - TextObject Object Methods=09_cdcom_rtf_1294633>Main
+4 SetLineSpacing Method (TextObject Object)=09_cdcom_rtf_1305597>Main
+4 SetText Method (TextObject Object)=09_cdcom_rtf_1305591>Main
+2 Enumerated Types
+3 Intro - Enumerated Types=09_cdcom_rtf_1325181>Main
+3 CRAMPMType=09_cdcom_rtf_1329031>Main
+3 CRAreaKind=09_cdcom_rtf_1328236>Main
+3 CRBarSize=09_cdcom_rtf_1327500>Main
+3 CRBindingMatchType=09_cdcom_rtf_1331290>Main
+3 CRBooleanOutputType=09_cdcom_rtf_1348589>Main
+3 CRConvertDateTimeType=09_cdcom_rtf_1328274>Main
+3 CRCurrencyPositionType=09_cdcom_rtf_1345623>Main
+3 CRCurrencySymbolType=09_cdcom_rtf_1328351>Main
+3 CRDatabaseType=09_cdcom_rtf_1328573>Main
+3 CRDateCalendarType=09_cdcom_rtf_1354896>Main
+3 CRDateEraType=09_cdcom_rtf_1328675>Main
+3 CRDateOrder=09_cdcom_rtf_1328737>Main
+3 CRDateWindowsDefaultType=09_cdcom_rtf_1328798>Main
+3 CRDayType=09_cdcom_rtf_1328869>Main
+3 CRDiscreteOrRangeKind=09_cdcom_rtf_1344853>Main
+3 CRDivisionMethod=09_cdcom_rtf_1363481>Main
+3 CRExchangeDestinationType=09_cdcom_rtf_1331554>Main
+3 CRExportDestinationType=09_cdcom_rtf_1355908>Main
+3 CRExportFormatType=09_cdcom_rtf_1355909>Main
+3 CRFieldKind=09_cdcom_rtf_1355910>Main
+3 CRFieldMappingType=09_cdcom_rtf_1331040>Main
+3 CRFieldValueType=09_cdcom_rtf_1345712>Main
+3 CRFormulaSyntax=09_cdcom_rtf_1327921>Main
+3 CRGraphColor=09_cdcom_rtf_1345793>Main
+3 CRGraphDataPoint=09_cdcom_rtf_1332272>Main
+3 CRGraphDataType=09_cdcom_rtf_1332085>Main
+3 CRGraphDirection=09_cdcom_rtf_1332173>Main
+3 CRGraphType=09_cdcom_rtf_1332318>Main
+3 CRGridlineType=09_cdcom_rtf_1363521>Main
+3 CRGroupCondition=09_cdcom_rtf_1331616>Main
+3 CRHierarchicalSummaryType=09_cdcom_rtf_1448994>Main
+3 CRHourType=09_cdcom_rtf_1343730>Main
+3 CRHTMLPageStyle=09_cdcom_rtf_1355137>Main
+3 CRHTMLToolbarStyle=09_cdcom_rtf_1356834>Main
+3 CRImageType=09_cdcom_rtf_1356835>Main
+3 CRLeadingDayPosition=09_cdcom_rtf_1355121>Main
+3 CRLeadingDayType=09_cdcom_rtf_1329245>Main
+3 CRLegendPosition=09_cdcom_rtf_1329246>Main
+3 CRLineSpacingType=09_cdcom_rtf_1333376>Main
+3 CRLineStyle=09_cdcom_rtf_1329731>Main
+3 CRLinkJoinType=09_cdcom_rtf_1331763>Main
+3 CRLinkLookUpType=09_cdcom_rtf_1353629>Main
+3 CRMarkerShape=09_cdcom_rtf_1353780>Main
+3 CRMarkerSize=09_cdcom_rtf_1333469>Main
+3 CRMinuteType=09_cdcom_rtf_1363561>Main
+3 CRMonthType=09_cdcom_rtf_1363566>Main
+3 CRNegativeType=09_cdcom_rtf_1331787>Main
+3 CRNumberFormat=09_cdcom_rtf_1363576>Main
+3 CRObjectKind=09_cdcom_rtf_1343585>Main
+3 CRPaperOrientation=09_cdcom_rtf_1346034>Main
+3 CRPaperSize=09_cdcom_rtf_1345971>Main
+3 CRPaperSource=09_cdcom_rtf_1346035>Main
+3 CRParameterFieldType=09_cdcom_rtf_1347685>Main
+3 CRParameterPickListSortMethod=09_cdcom_rtf_1344940>Main
+3 CRPieLegendLayout=09_cdcom_rtf_1363586>Main
+3 CRPieSize=09_cdcom_rtf_1363591>Main
+3 CRPlaceHolderType=09_cdcom_rtf_1355180>Main
+3 CRPrinterDuplexType=09_cdcom_rtf_1355164>Main
+3 CRPrintingProgress=09_cdcom_rtf_1348000>Main
+3 CRRangeInfo=09_cdcom_rtf_1345498>Main
+3 CRRenderResultType=09_cdcom_rtf_1348838>Main
+3 CRReportFileFormat=09_cdcom_rtf_1348839>Main
+3 CRReportKind=09_cdcom_rtf_1348814>Main
+3 CRReportVariableValueType=09_cdcom_rtf_1345856>Main
+3 CRRotationAngle=09_cdcom_rtf_1348410>Main
+3 CRRoundingType=09_cdcom_rtf_1330669>Main
+3 CRRunningTotalCondition=09_cdcom_rtf_1330037>Main
+3 CRSearchDirection=09_cdcom_rtf_1349289>Main
+3 CRSecondType=09_cdcom_rtf_1355232>Main
+3 CRSliceDetachment=09_cdcom_rtf_1330038>Main
+3 CRSortDirection=09_cdcom_rtf_1333965>Main
+3 CRSpecialVarType=09_cdcom_rtf_1349600>Main
+3 CRSummaryType=09_cdcom_rtf_1351193>Main
+3 CRTableDifferences=09_cdcom_rtf_1349555>Main
+3 CRTextFormat=09_cdcom_rtf_1370009>Main
+3 CRTimeBase=09_cdcom_rtf_1330769>Main
+3 CRTopOrBottomNGroupSortOrder=09_cdcom_rtf_1330772>Main
+3 CRValueFormatType=09_cdcom_rtf_1354590>Main
+3 CRViewingAngle=09_cdcom_rtf_1344018>Main
+3 CRYearType=09_cdcom_rtf_1334076>Main
+1 Report Viewer Object Model
+2 Intro - Report Viewer Object Model=11_svobm_rtf_1014406>Main
+2 Report Viewer/ActiveX Object Model Technical Reference
+3 Intro - Report Viewer/ActiveX Object Model Technical Reference=11_svobm_rtf_1017880>Main
+3 CRFields Collection (CRVIEWERLib)
+4 Intro - CRFields Collection (CRVIEWERLib)=11_svobm_rtf_1026368>Main
+3 CRVEventInfo Object (CRVIEWERLib)
+4 Intro - CRVEventInfo Object (CRVIEWERLib)=11_svobm_rtf_1038561>Main
+3 CRVEventInfo Object Methods
+4 Intro - CRVEventInfo Object Methods=11_svobm_rtf_1030587>Main
+3 CRViewer Object (CRVIEWERLib)
+4 Intro - CRViewer Object (CRVIEWERLib)=11_svobm_rtf_1030321>Main
+3 CRViewer Object Properties
+4 Intro - CRViewer Object Properties=11_svobm_rtf_1016068>Main
+3 CRViewer Object Methods
+4 Intro - CRViewer Object Methods=11_svobm_rtf_1007622>Main
+3 CRViewer Object Events
+4 Intro - CRViewer Object Events=11_svobm_rtf_1050248>Main
+4 ActivateView Method (CRViewer Object)=11_svobm_rtf_1029589>Main
+4 AddView Method (CRViewer Object)=11_svobm_rtf_998846>Main
+4 CloseView Method (CRViewer Object)=11_svobm_rtf_998870>Main
+4 GetCurrentPageNumber Method (CRViewer Object)=11_svobm_rtf_998894>Main
+4 GetViewName Method (CRViewer Object)=11_svobm_rtf_998907>Main
+4 GetViewPath Method (CRViewer Object)=11_svobm_rtf_1036171>Main
+4 PrintReport Method (CRViewer Object)=11_svobm_rtf_1034548>Main
+4 Refresh Method (CRViewer Object)=11_svobm_rtf_999011>Main
+4 SearchByFormula Method (CRViewer Object)=11_svobm_rtf_999048>Main
+4 SearchForText Method (CRViewer Object)=11_svobm_rtf_999061>Main
+4 ShowFirstPage Method (CRViewer Object)=11_svobm_rtf_1024950>Main
+4 ShowGroup Method (CRViewer Object)=11_svobm_rtf_999074>Main
+4 ShowLastPage Method (CRViewer Object)=11_svobm_rtf_999098>Main
+4 ShowNextPage Method (CRViewer Object)=11_svobm_rtf_999111>Main
+4 ShowNthPage Method (CRViewer Object)=11_svobm_rtf_999124>Main
+4 ShowPreviousPage Method (CRViewer Object)=11_svobm_rtf_999148>Main
+4 ViewReport Method (CRViewer Object)=11_svobm_rtf_999174>Main
+4 Zoom Method (CRViewer Object)=11_svobm_rtf_999187>Main
+4 Clicked Event (CRViewer Object)=11_svobm_rtf_1015578>Main
+4 CloseButtonClicked Event (CRViewer Object)=11_svobm_rtf_999271>Main
+4 DblClicked Event (CRViewer Object)=11_svobm_rtf_999295>Main
+4 DownloadFinished Event (CRViewer Object)=11_svobm_rtf_999331>Main
+4 DownloadStarted Event (CRViewer Object)=11_svobm_rtf_999387>Main
+4 DrillOnDetail Event (CRViewer Object)=11_svobm_rtf_999511>Main
+4 DrillOnGraph Event (CRViewer Object)=11_svobm_rtf_999543>Main
+4 DrillOnGroup Event (CRViewer Object)=11_svobm_rtf_1025129>Main
+4 DrillOnSubreport Event (CRViewer Object)=11_svobm_rtf_1025424>Main
+4 ExportButtonClicked Event (CRViewer Object)=11_svobm_rtf_1025261>Main
+4 FirstPageButtonClicked Event (CRViewer Object)=11_svobm_rtf_1013795>Main
+4 GoToPageNClicked Event (CRViewer Object)=11_svobm_rtf_999648>Main
+4 GroupTreeButtonClicked Event (CRViewer Object)=11_svobm_rtf_999676>Main
+4 HelpButtonClicked Event (CRViewer Object)=11_svobm_rtf_1025527>Main
+4 LastPageButtonClicked Event (CRViewer Object)=11_svobm_rtf_1025520>Main
+4 NextPageButtonClicked Event (CRViewer Object)=11_svobm_rtf_999737>Main
+4 OnReportSourceError Event (CRViewer Object)=11_svobm_rtf_999761>Main
+4 PrevPageButtonClicked Event (CRViewer Object)=11_svobm_rtf_999793>Main
+4 PrintButtonClicked Event (CRViewer Object)=11_svobm_rtf_999817>Main
+4 RefreshButtonClicked Event (CRViewer Object)=11_svobm_rtf_999841>Main
+4 SearchButtonClicked Event (CRViewer Object)=11_svobm_rtf_1036489>Main
+4 SearchExpertButtonClicked Event (CRViewer Object)=11_svobm_rtf_1013823>Main
+4 SelectionFormulaBuilt Event (CRViewer Object)=11_svobm_rtf_999893>Main
+4 SelectionFormulaButtonClicked Event (CRViewer Object)=11_svobm_rtf_1019819>Main
+4 ShowGroup Event (CRViewer Object)=11_svobm_rtf_1019847>Main
+4 StopButtonClicked Event (CRViewer Object)=11_svobm_rtf_999977>Main
+4 ViewChanged Event (CRViewer Object)=11_svobm_rtf_1000045>Main
+4 ViewChanging Event (CRViewer Object)=11_svobm_rtf_1000101>Main
+4 ZoomLevelChanged Event (CRViewer Object)=11_svobm_rtf_1025675>Main
+3 CRVTrackCursorInfo Object (CRVIEWERLib)
+4 Intro - CRVTrackCursorInfo Object (CRVIEWERLib)=11_svobm_rtf_1000125>Main
+3 WebReportBroker Object (CRWEBREPORTBROKERLib)
+4 Intro - WebReportBroker Object (CRWEBREPORTBROKERLib)=11_svobm_rtf_1040573>Main
+3 WebReportSource Object (CRWEBREPORTBROKERLib)
+4 Intro - WebReportSource Object (CRWEBREPORTBROKERLib)=11_svobm_rtf_1027216>Main
+3 WebReportSource Object Methods
+4 Intro - WebReportSource Object Methods=11_svobm_rtf_1027742>Main
+4 AddParameter Method (WebReportSource Object)=11_svobm_rtf_1027989>Main
+4 AddParameterEx Method (WebReportSource Object)=11_svobm_rtf_1027744>Main
+2 Enumerated Types - Report Viewer
+3 Intro - Enumerated Types - Report Viewer=11_svobm_rtf_1034584>Main
+4 CRDrillType (CRViewerLib)=11_svobm_rtf_1036058>Main
+4 CRFieldType (CRViewerLib)=11_svobm_rtf_1036056>Main
+4 CRLoadingType (CRViewerLib)=11_svobm_rtf_1034667>Main
+4 CRObjectType (CRViewerLib)=11_svobm_rtf_1034603>Main
+4 CRTrackCursor (CRViewerLib)=11_svobm_rtf_1035472>Main
+2 The Report Viewer/Java Bean Technical Reference
+3 Intro - The Report Viewer/Java Bean Technical Reference=11_svobm_rtf_1029175>Main
+3 The Report Viewer/Java Bean Properties=11_svobm_rtf_1011977>Main
+3 The Report Viewer/Java Bean Methods
+4 Intro - The Report Viewer/Java Bean Methods=11_svobm_rtf_1012158>Main
+4 closeCurrentView=11_svobm_rtf_1012162>Main
+4 exportView=11_svobm_rtf_1012166>Main
+4 printView=11_svobm_rtf_1012203>Main
+4 refreshReport=11_svobm_rtf_1012207>Main
+4 searchForText=11_svobm_rtf_1012211>Main
+4 showLastPage=11_svobm_rtf_1012231>Main
+4 showPage=11_svobm_rtf_1012237>Main
+4 stopAllCommands=11_svobm_rtf_1012247>Main
+3 The Report Viewer/Java Bean Events
+4 Intro - The Report Viewer/Java Bean Events=11_svobm_rtf_1017130>Main
+4 ServerRequestEvent=11_svobm_rtf_1017159>Main
+4 ViewChangeEvent=11_svobm_rtf_1019508>Main
+1 Embeddable Crystal Reports Designer Control Object Model
+2 Intro - Embeddable Crystal Reports Designer Control Object Model=embeddaa_rtf_165333>Main
+2 Overview of the Embeddable Designer=embeddaa_rtf_151855>Main
+2 Application development with the Embeddable Designer=embeddaa_rtf_161175>Main
+2 Distributing the Embeddable Designer=embeddaa_rtf_165182>Main
+2 Properties and methods of the Embeddable Designer
+3 Intro - Properties and methods of the Embeddable Designer=embeddaa_rtf_158181>Main
+3 Embeddable Designer (Properties)
+4 Intro - Embeddable Designer (Properties)=embeddaa_rtf_154092>Main
+3 Embeddable Designer (Methods)
+4 Intro - Embeddable Designer (Methods)=embeddaa_rtf_154646>Main
+1 Active Data
+2 Intro - Active Data=active_d_rtf_149643>Main
+2 Active Data Driver
+3 Intro - Active Data Driver=active_d_rtf_151247>Main
+3 Data Definition Files=active_d_rtf_151278>Main
+3 Using the Active Data Driver
+4 Intro - Using the Active Data Driver=active_d_rtf_151295>Main
+4 Select the design time data source=active_d_rtf_151323>Main
+4 Design the Report=active_d_rtf_151340>Main
+4 Obtain a Recordset from the Runtime Data Source=active_d_rtf_151349>Main
+4 Open the Report=active_d_rtf_151374>Main
+4 Pass the Recordset to the Active Data Driver=active_d_rtf_151387>Main
+4 Print the Report=active_d_rtf_152821>Main
+3 Creating Data Definition Files
+4 Intro - Creating Data Definition Files=active_d_rtf_151402>Main
+4 Database Definition Tool=active_d_rtf_151476>Main
+4 Active Data Driver Functions=active_d_rtf_151494>Main
+3 Using ActiveX Data Sources at Design Time
+4 Intro - Using ActiveX Data Sources at Design Time=active_d_rtf_151507>Main
+4 ODBC with ADO and RDO=active_d_rtf_151524>Main
+4 ADO and OLE DB=active_d_rtf_151540>Main
+4 DAO=active_d_rtf_151552>Main
+2 Crystal Data Object
+3 Intro - Crystal Data Object=active_d_rtf_151566>Main
+3 CDO vs. the Crystal Data Source Type Library=active_d_rtf_151584>Main
+3 Using the Crystal Data Object
+4 Intro - Using the Crystal Data Object=active_d_rtf_151592>Main
+4 Obtain a CDO Rowset Object=active_d_rtf_151618>Main
+4 Add Fields to the Rowset Object=active_d_rtf_151624>Main
+4 Obtain Data as Rows=active_d_rtf_151633>Main
+4 Add Rows to the Rowset Object=active_d_rtf_151642>Main
+3 Crystal Data Object Model
+4 Intro - Crystal Data Object Model=active_d_rtf_151653>Main
+2 Crystal Data Source Type Library
+3 Intro - Crystal Data Source Type Library=active_d_rtf_151660>Main
+3 Creating a new project and class
+4 Intro - Creating a new project and class=active_d_rtf_151686>Main
+4 When to use the Crystal Data Source Type Library=active_d_rtf_151706>Main
+4 Creating a new project=active_d_rtf_151710>Main
+4 Adding a class module to a project=active_d_rtf_151720>Main
+4 Adding a Sub Main() procedure=active_d_rtf_151725>Main
+3 Adding the type library
+4 Intro - Adding the type library=active_d_rtf_151733>Main
+4 Adding a reference to the Crystal Data Source Type Library=active_d_rtf_153221>Main
+4 Viewing in the Object Browser=active_d_rtf_151761>Main
+4 Using Implements in the class declaration=active_d_rtf_151768>Main
+3 Implementing the functions
+4 Intro - Implementing the functions=active_d_rtf_151776>Main
+4 Adding procedures=active_d_rtf_151792>Main
+4 Implementing procedures=active_d_rtf_151800>Main
+4 Compiling the ActiveX DLL=active_d_rtf_151816>Main
+3 Passing the CRDataSource object to the Active Data Driver
+4 Intro - Passing the CRDataSource object to the Active Data Driver=active_d_rtf_151824>Main
+4 Adding a reference to MyDataSourcePrj=active_d_rtf_151831>Main
+4 Creating an instance of MyDataSource=active_d_rtf_151837>Main
+3 Crystal Data Source Projects
+4 Intro - Crystal Data Source Projects=active_d_rtf_151862>Main
+1 Crystal Data Source Object Models
+2 Intro - Crystal Data Source Object Models=10_crds_rtf_1006991>Main
+2 Crystal Data Source Object Models=10_crds_rtf_1006995>Main
+2 Crystal Data Objects=10_crds_rtf_998201>Main
+2 CrystalComObject
+3 Intro - CrystalComObject=10_crds_rtf_998215>Main
+3 CrystalComObject Properties=10_crds_rtf_998219>Main
+3 CrystalComObject Methods
+4 Intro - CrystalComObject Methods=10_crds_rtf_998223>Main
+4 AddField=10_crds_rtf_998227>Main
+4 AddRows=10_crds_rtf_998232>Main
+4 DeleteField=10_crds_rtf_998233>Main
+4 GetColCount=10_crds_rtf_998234>Main
+4 getEOF=10_crds_rtf_998235>Main
+4 GetFieldData=10_crds_rtf_998236>Main
+4 GetFieldName=10_crds_rtf_998237>Main
+4 GetFieldType=10_crds_rtf_998238>Main
+4 MoveFirst=10_crds_rtf_998248>Main
+4 MoveNext=10_crds_rtf_998249>Main
+4 MoveTo=10_crds_rtf_998250>Main
+4 Reset=10_crds_rtf_998301>Main
+2 Crystal Data Source Type Library
+3 Intro - Crystal Data Source Type Library=10_crds_rtf_998203>Main
+3 CRDataSource=10_crds_rtf_998205>Main
+3 CRDataSource Properties=10_crds_rtf_998324>Main
+3 CRDataSource Methods
+4 Intro - CRDataSource Methods=10_crds_rtf_1003077>Main
+4 Bookmark=10_crds_rtf_1001782>Main
+4 EOF=10_crds_rtf_1009143>Main
+4 FieldCount=10_crds_rtf_998327>Main
+4 FieldName=10_crds_rtf_998341>Main
+4 FieldType=10_crds_rtf_998342>Main
+4 FieldValue=10_crds_rtf_998891>Main
+4 RecordCount=10_crds_rtf_998919>Main
+4 MoveFirst=10_crds_rtf_998346>Main
+4 MoveNext=10_crds_rtf_998347>Main
+1 The Crystal Active Data Driver Reference
+2 Intro - The Crystal Active Data Driver Reference=ref_ado_rtf_998843>Main
+2 Overview
+3 Intro - Overview=ref_ado_rtf_998844>Main
+3 CreateFieldDefFile=ref_ado_rtf_998864>Main
+3 CreateReportOnRuntimeDS=ref_ado_rtf_998921>Main
+3 SetActiveDataSource=ref_ado_rtf_1001251>Main
+1 International Office Directory
+2 Intro - International Office Directory=b_suprt_rtf_1012681>Main
+2 International Office Directory=b_suprt_rtf_998746>Main
+2 North and South American Offices
+3 Intro - North and South American Offices=b_suprt_rtf_1002494>Main
+3 Latin America
+4 Intro - Latin America=b_suprt_rtf_998197>Main
+2 Asia/Pacific Offices
+3 Intro - Asia/Pacific Offices=b_suprt_rtf_999027>Main
+3 Hong Kong
+4 Intro - Hong Kong=b_suprt_rtf_999072>Main
+3 Japan
+4 Intro - Japan=b_suprt_rtf_999106>Main
+3 Malaysia
+4 Intro - Malaysia=b_suprt_rtf_1013068>Main
+3 Singapore
+4 Intro - Singapore=b_suprt_rtf_999193>Main
+2 Europe
+3 Intro - Europe=b_suprt_rtf_999105>Main
+3 Austria
+4 Intro - Austria=b_suprt_rtf_1000690>Main
+3 Belgium
+4 Intro - Belgium=b_suprt_rtf_1000249>Main
+3 France - SEMEA. Southern Europe and Middle East Head Office
+4 Intro - France - SEMEA. Southern Europe and Middle East Head Office=b_suprt_rtf_1000330>Main
+3 Ireland
+4 Intro - Ireland=b_suprt_rtf_1000405>Main
+3 Italy
+4 Intro - Italy=b_suprt_rtf_1000497>Main
+3 Spain
+4 Intro - Spain=b_suprt_rtf_1000547>Main
+3 Sweden
+4 Intro - Sweden=b_suprt_rtf_1000540>Main
+3 Switzerland
+4 Intro - Switzerland=b_suprt_rtf_999552>Main
+2 Africa and Middle East
+3 Intro - Africa and Middle East=b_suprt_rtf_999740>Main
+
